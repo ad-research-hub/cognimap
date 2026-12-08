@@ -499,8 +499,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC'
 .adai-tag { font-size:10.5px; color:var(--text-light); background:var(--bg);
   border:1px solid var(--border); border-radius:5px; padding:1px 6px; margin-bottom:4px;
   display:inline-block; }
-.adai-bn { font-size:11px; color:var(--text-light); line-height:1.65; margin-top:7px;
-  padding-top:7px; border-top:1px dashed var(--border); white-space:pre-wrap; }
 .adai-disc { font-size:11px; color:var(--text-light); line-height:1.6; margin-top:10px;
   padding-top:9px; border-top:1px dashed var(--border); white-space:pre-wrap; }
 .adai-dot { display:inline-block; width:6px; height:6px; border-radius:50%;
@@ -10600,6 +10598,7 @@ window.fillModuleDates = function(){
   var hint  = document.getElementById('adaiHint');
   var stEl  = document.getElementById('adaiState');
   var stTxt = document.getElementById('adaiStateTxt');
+  var disc  = card.querySelector('.adai-disc');
   var busy  = false;
 
   function setState(kind, text){
@@ -10686,16 +10685,16 @@ window.fillModuleDates = function(){
       var reader = res.body.getReader();
       var dec = new TextDecoder();
       var acc = '';
+      var gotFirst = false;
       function paint(){
         var p = splitDisc(acc);
+        /* 收到第一段正文就说明链路是通的，哪怕此前探测失败、胶囊写着「离线」 */
+        if (acc && !gotFirst){ gotFirst = true; setState('on', '在线'); }
         bubble.textContent = p.body || '…';
-        if (p.note !== undefined && slot.inner.querySelector('.adai-bn') === null && p.note){
-          var n = document.createElement('div');
-          n.className = 'adai-bn';
-          slot.inner.appendChild(n);
-        }
-        var nb = slot.inner.querySelector('.adai-bn');
-        if (nb) nb.textContent = p.note || '';
+        /* 免责只保留一处：卡片底部那条常驻说明。服务端回的全量脚注更完整
+           （多了「不能替代面诊、不构成用药依据」等几句），到了就替换掉常驻那句。
+           早先版本把脚注另塞进气泡，结果同一段话在卡片里出现两遍。 */
+        if (p.note) disc.textContent = p.note;
         log.scrollTop = log.scrollHeight;
       }
       function pump(){
@@ -10717,6 +10716,8 @@ window.fillModuleDates = function(){
     }).then(function(){
       busy = false;
       btn.disabled = false;
+      /* 示例按钮答完就放回来：问完一个还想问第二个的人，不该被迫手打 */
+      hint.style.display = '';
       input.focus();
     });
   }
