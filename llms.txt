@@ -3,26 +3,26 @@
 > 阿尔茨海默病（AD）领域的结构化科研信息站：生物标志物、企业、在研药物与临床试验、
 > 已上市药物、监管批件、文献、学者档案、医保支付政策，全部整理成可筛选的表格，
 > 中文为主、关键字段中英对照。由公众号「阿尔茨海默病研究」的作者维护。
-> 站点地址：https://cognimap.top/ ｜ 版本 v373 ｜ 数据更新至 2026-11-04
+> 站点地址：https://cognimap.top/ ｜ 版本 v376 ｜ 数据更新至 2026-11-04
 
-本站的定位是「把散在文献、指南与监管文件里的 AD 事实整理成可查的表」，
+本站的定位是整理散在文献、指南与监管文件里的 AD 事实，做成可查的表，
 不是资讯门户，不提供诊断、治疗或用药建议。
 
 ## 入口文件，按需选
 
 | 文件 | 体积 | 什么时候用 |
 |---|---|---|
-| 本文件（llms.txt） | 约 9 KB | 先读这个，确认这里有没有你要的内容 |
+| 本文件（llms.txt） | 约 15 KB | 先读这个，确认这里有没有你要的内容 |
 | `https://cognimap.top/llms-full.txt` | 约 590 KB | 要具体条目（某个标志物、某家企业、某位学者）时直接读它 |
 | `https://cognimap.top/llms-starmap.txt` | 约 3.4 MB | 要星图的卷—星座—星正文（537 篇、约 122 万字）时读它 |
-| `https://cognimap.top/starmap/{卷}.txt` | 每份 30~120 KB | 同上但上下文有限：按下面「星图分卷」那张表只取一卷 |
+| `https://cognimap.top/starmap/{卷}.txt` | 每份 16~152 KB | 同上但上下文有限：按下面「星图分卷」那张表只取一卷 |
 
 `llms-full.txt` 是本站全部结构化数据的 Markdown 镜像：548 条标志物、328 家企业、
 409 个在研药物、143 张注册证、76 位学者、40 项医保条目，一次抓取即可引用，
 不需要解 JS 文件。590 KB 是为长上下文模型准备的；上下文有限时先读本文件。
 
 `llms-starmap.txt` 是另一套内容，不重复：星图里的正文是**叙述性论证**（每篇星一个论点，
-带〔Sxxxx〕文献溯源），而 `llms-full.txt` 里是**表格行**。两者都读才算把本站读完。
+带〔Sxxxx〕文献溯源），而 `llms-full.txt` 里是**表格行**。两者都读才算读完本站。
 
 > 星图原页面 `https://cognimap.top/starmap.html` 是可视化页，正文全部内嵌在
 > `<script>const DATA = {...}</script>` 里，页面去掉脚本只剩 101 字界面文案。
@@ -82,54 +82,54 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 篇数在生成时数出，不手填。
 
 <!-- STARTPMAP-TOC -->
-| 卷 | 星 | 文件 |
-|---|---|---|
-| 卷一 诊断与法规 | 11 | `starmap/gx-v1.txt` |
-| 卷二 分子与诊断 | 53 | `starmap/gx-v2.txt` |
-| 卷二续 小胶质免疫与靶点 | 9 | `starmap/gx-v2b.txt` |
-| 卷三 NLRP3 炎症小体 | 9 | `starmap/gx-v3.txt` |
-| 卷四 GWAS 与风险基因 | 14 | `starmap/gx-v4.txt` |
-| 卷五 小胶质细胞 | 11 | `starmap/gx-v5.txt` |
-| 卷六 tau 出入脑与 big tau | 11 | `starmap/gx-v6.txt` |
-| 卷七 tau 片段图谱 | 12 | `starmap/gx-v7.txt` |
-| 卷八 从症状到分数 | 23 | `starmap/gx-v8.txt` |
-| 卷九 病理与共病理 | 9 | `starmap/gx-v9.txt` |
-| 卷十 燃尽型斑块 | 8 | `starmap/gx-v10.txt` |
-| 卷十一 突触与突触标志物 | 8 | `starmap/gx-v11.txt` |
-| 卷十二 Aβ 片段图谱 | 8 | `starmap/gx-v12.txt` |
-| 卷十三 AD 分子通路网络 | 7 | `starmap/gx-v13.txt` |
-| 卷十四 中国队列证据 | 9 | `starmap/gx-v14.txt` |
-| 卷十五 神经炎症 | 6 | `starmap/gx-v15.txt` |
-| 卷十六 认知韧性与风险因素 | 9 | `starmap/gx-v16.txt` |
-| 卷十七 p-tau217 试剂横向档案 | 5 | `starmap/gx-v17.txt` |
-| 卷十八 质谱与 %p-tau217 | 6 | `starmap/gx-v18.txt` |
-| 卷十九 治疗总览 | 8 | `starmap/gx-v19.txt` |
-| 卷二十 机制研究史 | 16 | `starmap/gx-v20.txt` |
-| 卷二十一 脑区解剖与功能网络 | 10 | `starmap/gx-v21.txt` |
-| 卷二十二 AD 共病与鉴别病种档案 | 11 | `starmap/gx-v22.txt` |
-| 卷二十三 睡眠、昼夜节律与脑清除系统 | 13 | `starmap/gx-v23.txt` |
-| 卷二十四 血清蛋白质组与下一代血标志物 | 13 | `starmap/gx-v24.txt` |
-| 卷二十五 脑电波与节律性神经调控 | 12 | `starmap/gx-v25.txt` |
-| 卷二十六 tau 从修饰到传播 | 18 | `starmap/gx-v26.txt` |
-| 卷二十七 星形胶质细胞与 GFAP | 11 | `starmap/gx-v27.txt` |
-| 卷二十八 血管、血脑屏障与神经血管单元 | 11 | `starmap/gx-v28.txt` |
-| 卷二十九 APOE 与脑内脂质代谢 | 11 | `starmap/gx-v29.txt` |
-| 卷三十 自噬与溶酶体 | 12 | `starmap/gx-v30.txt` |
-| 卷三十一 线粒体与能量代谢 | 11 | `starmap/gx-v31.txt` |
-| 卷三十二 少突胶质与髓鞘 | 12 | `starmap/gx-v32.txt` |
-| 卷三十三 表观遗传 | 11 | `starmap/gx-v33.txt` |
-| 卷三十四 适应性免疫 | 11 | `starmap/gx-v34.txt` |
-| 卷三十五 视网膜与炎症 | 11 | `starmap/gx-v35.txt` |
-| 卷三十六 流行病学与疾病负担 | 11 | `starmap/gx-v36.txt` |
-| 卷三十七 卫生经济学 | 11 | `starmap/gx-v37.txt` |
-| 卷三十八 星形胶质钙信号与胶质递质 | 11 | `starmap/gx-v38.txt` |
-| 卷三十九 血脑屏障转运与开放 | 11 | `starmap/gx-v39.txt` |
-| 卷四十 衰老细胞与细胞衰老 | 11 | `starmap/gx-v40.txt` |
-| 卷四十一 感染与免疫触发 | 11 | `starmap/gx-v41.txt` |
-| 卷四十二 神经发生与神经可塑性 | 11 | `starmap/gx-v42.txt` |
-| 卷四十三 性别差异 | 11 | `starmap/gx-v43.txt` |
-| 卷四十四 铁代谢与铁死亡、双硫死亡 | 11 | `starmap/gx-v44.txt` |
-| B 线 热点专题 | 8 | `starmap/gx-b.txt` |
+| 卷 | 星 | 体量 | 文件 |
+|---|---|---|---|
+| 卷一 诊断与法规 | 11 | 47 KB | `https://cognimap.top/starmap/gx-v1.txt` |
+| 卷二 分子与诊断 | 53 | 140 KB | `https://cognimap.top/starmap/gx-v2.txt` |
+| 卷二续 小胶质免疫与靶点 | 9 | 48 KB | `https://cognimap.top/starmap/gx-v2b.txt` |
+| 卷三 NLRP3 炎症小体 | 9 | 27 KB | `https://cognimap.top/starmap/gx-v3.txt` |
+| 卷四 GWAS 与风险基因 | 14 | 76 KB | `https://cognimap.top/starmap/gx-v4.txt` |
+| 卷五 小胶质细胞 | 11 | 42 KB | `https://cognimap.top/starmap/gx-v5.txt` |
+| 卷六 tau 出入脑与 big tau | 11 | 51 KB | `https://cognimap.top/starmap/gx-v6.txt` |
+| 卷七 tau 片段图谱 | 12 | 37 KB | `https://cognimap.top/starmap/gx-v7.txt` |
+| 卷八 从症状到分数 | 23 | 86 KB | `https://cognimap.top/starmap/gx-v8.txt` |
+| 卷九 病理与共病理 | 9 | 66 KB | `https://cognimap.top/starmap/gx-v9.txt` |
+| 卷十 燃尽型斑块 | 8 | 76 KB | `https://cognimap.top/starmap/gx-v10.txt` |
+| 卷十一 突触与突触标志物 | 8 | 120 KB | `https://cognimap.top/starmap/gx-v11.txt` |
+| 卷十二 Aβ 片段图谱 | 8 | 20 KB | `https://cognimap.top/starmap/gx-v12.txt` |
+| 卷十三 AD 分子通路网络 | 7 | 64 KB | `https://cognimap.top/starmap/gx-v13.txt` |
+| 卷十四 中国队列证据 | 9 | 32 KB | `https://cognimap.top/starmap/gx-v14.txt` |
+| 卷十五 神经炎症 | 6 | 37 KB | `https://cognimap.top/starmap/gx-v15.txt` |
+| 卷十六 认知韧性与风险因素 | 9 | 47 KB | `https://cognimap.top/starmap/gx-v16.txt` |
+| 卷十七 p-tau217 试剂横向档案 | 5 | 16 KB | `https://cognimap.top/starmap/gx-v17.txt` |
+| 卷十八 质谱与 %p-tau217 | 6 | 21 KB | `https://cognimap.top/starmap/gx-v18.txt` |
+| 卷十九 治疗总览 | 8 | 70 KB | `https://cognimap.top/starmap/gx-v19.txt` |
+| 卷二十 机制研究史 | 16 | 95 KB | `https://cognimap.top/starmap/gx-v20.txt` |
+| 卷二十一 脑区解剖与功能网络 | 10 | 115 KB | `https://cognimap.top/starmap/gx-v21.txt` |
+| 卷二十二 AD 共病与鉴别病种档案 | 11 | 128 KB | `https://cognimap.top/starmap/gx-v22.txt` |
+| 卷二十三 睡眠、昼夜节律与脑清除系统 | 13 | 131 KB | `https://cognimap.top/starmap/gx-v23.txt` |
+| 卷二十四 血清蛋白质组与下一代血标志物 | 13 | 103 KB | `https://cognimap.top/starmap/gx-v24.txt` |
+| 卷二十五 脑电波与节律性神经调控 | 12 | 130 KB | `https://cognimap.top/starmap/gx-v25.txt` |
+| 卷二十六 tau 从修饰到传播 | 18 | 153 KB | `https://cognimap.top/starmap/gx-v26.txt` |
+| 卷二十七 星形胶质细胞与 GFAP | 11 | 127 KB | `https://cognimap.top/starmap/gx-v27.txt` |
+| 卷二十八 血管、血脑屏障与神经血管单元 | 11 | 67 KB | `https://cognimap.top/starmap/gx-v28.txt` |
+| 卷二十九 APOE 与脑内脂质代谢 | 11 | 72 KB | `https://cognimap.top/starmap/gx-v29.txt` |
+| 卷三十 自噬与溶酶体 | 12 | 73 KB | `https://cognimap.top/starmap/gx-v30.txt` |
+| 卷三十一 线粒体与能量代谢 | 11 | 91 KB | `https://cognimap.top/starmap/gx-v31.txt` |
+| 卷三十二 少突胶质与髓鞘 | 12 | 79 KB | `https://cognimap.top/starmap/gx-v32.txt` |
+| 卷三十三 表观遗传 | 11 | 65 KB | `https://cognimap.top/starmap/gx-v33.txt` |
+| 卷三十四 适应性免疫 | 11 | 64 KB | `https://cognimap.top/starmap/gx-v34.txt` |
+| 卷三十五 视网膜与炎症 | 11 | 67 KB | `https://cognimap.top/starmap/gx-v35.txt` |
+| 卷三十六 流行病学与疾病负担 | 11 | 72 KB | `https://cognimap.top/starmap/gx-v36.txt` |
+| 卷三十七 卫生经济学 | 11 | 63 KB | `https://cognimap.top/starmap/gx-v37.txt` |
+| 卷三十八 星形胶质钙信号与胶质递质 | 11 | 63 KB | `https://cognimap.top/starmap/gx-v38.txt` |
+| 卷三十九 血脑屏障转运与开放 | 11 | 67 KB | `https://cognimap.top/starmap/gx-v39.txt` |
+| 卷四十 衰老细胞与细胞衰老 | 11 | 74 KB | `https://cognimap.top/starmap/gx-v40.txt` |
+| 卷四十一 感染与免疫触发 | 11 | 79 KB | `https://cognimap.top/starmap/gx-v41.txt` |
+| 卷四十二 神经发生与神经可塑性 | 11 | 67 KB | `https://cognimap.top/starmap/gx-v42.txt` |
+| 卷四十三 性别差异 | 11 | 77 KB | `https://cognimap.top/starmap/gx-v43.txt` |
+| 卷四十四 铁代谢与铁死亡、双硫死亡 | 11 | 74 KB | `https://cognimap.top/starmap/gx-v44.txt` |
+| B 线 热点专题 | 8 | 45 KB | `https://cognimap.top/starmap/gx-b.txt` |
 <!-- ENDSTARMAP-TOC -->
 
 ## 数据文件（可直接抓取）
@@ -157,9 +157,14 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 ## 这份镜像怎么维护
 
 `llms-full.txt` 不是手写的，也不靠人记得更新：`_work/gen_llms_full.cjs` 按 index.html
-的脚本顺序把上面这批数据文件跑一遍，现场摊成 Markdown，所有条数都在生成时数出来。
+的脚本顺序跑一遍上面这批数据文件，现场摊成 Markdown，所有条数都在生成时数出来。
 数据文件一改，重跑一次脚本即可，不存在「文档和站内数字对不上」的可能。
 本文件（llms.txt）里的条数同样以该脚本的输出为准。
+
+`llms-starmap.txt` 与 `starmap/*.txt` 由 `_work/gen_llms_starmap.cjs` 生成：从 starmap.html
+抽出 `const DATA`，摊成文本，再与页面自报的 `meta.counts` 逐项对账（卷 46 / 星 537 /
+星座 39 / 空白 245 / 文献 1618），任一项对不上就报错退出，不写出缺内容的镜像。
+下面那张分卷表同样由它写，标记区外的正文仍由人维护。
 
 ## 引用规范
 
@@ -167,7 +172,7 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 
 1. 来源名：**脑智图谱 CogniMap**
 2. 站点地址：`https://cognimap.top/`
-3. 数据版本日期：数据更新至 2026-11-04（站点版本 v373）；医保部分为 2026-10-31
+3. 数据版本日期：数据更新至 2026-11-04（站点版本 v376）；医保部分为 2026-10-31
 
 推荐写法：
 
