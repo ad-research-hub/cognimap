@@ -4,7 +4,7 @@
 用途：供检索与引用；每篇保留原文链接，引用请回到原文。
 说明：正文为原文纯文本，〔图 n〕表示原文此处有配图，图见站点对应月份页面。
 
-## 盘点那些被阿尔茨海默病夺走记忆的世界名人 原创 已修改
+## 盘点那些被阿尔茨海默病夺走记忆的世界名人
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/IXq5WMt5uGsuOSbX2RtzJQ
@@ -254,7 +254,7 @@ NICE（英国国家医疗保健优化研究所）： 英格兰及威尔士医疗
 
 〔图 1〕
 
-## 卫材在日本提交仑卡奈单抗皮下注射剂型NDA：拓展给药便利性 原创
+## 卫材在日本提交仑卡奈单抗皮下注射剂型NDA：拓展给药便利性
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/X-UGgir1_AIiltHNnq1Wxw
@@ -644,7 +644,7 @@ NICE（英国国家医疗保健优化研究所）： 英格兰及威尔士医疗
 
 〔图 1〕
 
-## Nature Communications：非洲裔美国人群中常见的19bp APOE增强子缺失可抵抗阿尔茨海默病 原创
+## Nature Communications：非洲裔美国人群中常见的19bp APOE增强子缺失可抵抗阿尔茨海默病
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/77_7pXebftrIshaGu_gvog
@@ -712,7 +712,7 @@ keyword：Alzheimer's, APOE ε4, genetic protective factor, African ancestry, gl
 
 〔图 5〕
 
-## 北大Nature Communications：研究揭示MerTK-TGF-β1信号轴是小胶质细胞激活的关键开关 原创
+## 北大Nature Communications：研究揭示MerTK-TGF-β1信号轴是小胶质细胞激活的关键开关
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/OOFqlmAWAvIAk1Cc5zbC-g
@@ -796,7 +796,7 @@ PU.1和IRF8直接靶向并诱导TGF-β1自分泌信号
 
 〔图 9〕
 
-## 大连医科大：低剂量γ-分泌酶抑制剂DAPT，通过Nav1.6/Notch轴显著改善认知功能 原创
+## 大连医科大：低剂量γ-分泌酶抑制剂DAPT，通过Nav1.6/Notch轴显著改善认知功能
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/n3d3lcVkrNXqqjSdq0yRNQ
@@ -858,7 +858,7 @@ keyword: Alzheimer’s, DAPT, γ-secretase inhibitor, Nav1.6, Notch signaling pa
 
 〔图 4〕
 
-## 中年期疾病簇对痴呆风险的影响：ARIC研究 原创
+## 中年期疾病簇对痴呆风险的影响：ARIC研究
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/3GmNifD8m3EpwRZZd6uBgQ
@@ -918,7 +918,7 @@ keyword：Alzheimer‘s, dementia, morbidity cluster, vascular risk factors, mid
 
 〔图 2〕
 
-## 血浆pTau217联合数字记忆评估：精准筛选临床前阿尔茨海默病“快速进展者” 原创
+## 血浆pTau217联合数字记忆评估：精准筛选临床前阿尔茨海默病“快速进展者”
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/vTDY3Zmw7bYvABPmLLvXag
@@ -990,7 +990,7 @@ keyword：Alzheimer‘s, preclinical, clinical trial, digital memory assessment,
 
 〔图 3〕
 
-## 聚焦自动化检测：ABIDE模型升级，精准预测MCI向痴呆转化 原创
+## 聚焦自动化检测：ABIDE模型升级，精准预测MCI向痴呆转化
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/WpX7ixe-qx1S87fsMHd_VQ
@@ -1048,7 +1048,7 @@ keyword：Alzheimer‘s disease, mild cognitive impairment, dementia, prediction
 
 〔图 2〕
 
-## 实时追踪死亡细胞归宿：新技术揭示小胶质细胞清除能力不依赖TREM2/APOE 原创
+## 实时追踪死亡细胞归宿：新技术揭示小胶质细胞清除能力不依赖TREM2/APOE
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/k37atqTQjaESPv_hvMg7cQ
@@ -1124,7 +1124,7 @@ TREM2和APOE是阿尔茨海默病最重要的遗传风险因素，二者构成�
 
 〔图 6〕
 
-## 抗癫痫药左乙拉西坦被证实可预防阿尔茨海默病Aβ产生 原创
+## 抗癫痫药左乙拉西坦被证实可预防阿尔茨海默病Aβ产生
 
 - 日期：2026-04-01
 - 原文：https://mp.weixin.qq.com/s/hKKGEjCL9BBHZ_gqzJpYzw
@@ -1612,7 +1612,7 @@ mRNA疫苗（Aβ+Tau）
 
 〔图 2〕
 
-## 麻省+哈佛Nature Communications：TYK2成为伴有TDP-43病理的阿尔茨海默病精准治疗新靶点 原创
+## 麻省+哈佛Nature Communications：TYK2成为伴有TDP-43病理的阿尔茨海默病精准治疗新靶点
 
 - 日期：2026-04-02
 - 原文：https://mp.weixin.qq.com/s/JuVLZV_niZpQQ6PzymmzQA
@@ -1696,7 +1696,7 @@ CXCL10成为潜在生物标志物，助力未来精准临床试验
 
 〔图 6〕
 
-## 耶鲁Nature Communications共享基因与免疫蓝图：1型糖尿病为何伴随更高的认知与精神疾病风险？ 原创
+## 耶鲁Nature Communications共享基因与免疫蓝图：1型糖尿病为何伴随更高的认知与精神疾病风险？
 
 - 日期：2026-04-02
 - 原文：https://mp.weixin.qq.com/s/dvB6ceWPYF3W2LrGTXGLzQ
@@ -1774,7 +1774,7 @@ Keywords: Alzheimer's disease, Type 1 Diabetes, Genetics, Neuroimmunology, Micro
 
 〔图 6〕
 
-## Nature子刊：新型“闪烁”颗粒技术助力60分钟内完成从癌症到AD的精准诊断 原创
+## Nature子刊：新型“闪烁”颗粒技术助力60分钟内完成从癌症到AD的精准诊断
 
 - 日期：2026-04-02
 - 原文：https://mp.weixin.qq.com/s/KD61EBhbKlnFKyeHLgNUHA
@@ -1832,7 +1832,7 @@ IJP技术原理：利用“闪烁”频率变化实现特异性检测
 
 〔图 2〕
 
-## 福建医科大：逆转阿尔茨海默病风险？靶向Asxl1表观遗传轴或成ApoE4携带者新希望 原创
+## 福建医科大：逆转阿尔茨海默病风险？靶向Asxl1表观遗传轴或成ApoE4携带者新希望
 
 - 日期：2026-04-02
 - 原文：https://mp.weixin.qq.com/s/W2x8lSuYBZqWRA_c6SSM-g
@@ -1908,7 +1908,7 @@ Asxl1是连接核受体LXRα与组蛋白甲基转移酶复合物（MLL/COMPASS�
 
 〔图 5〕
 
-## IFN-γ触发“人类特供”LRRK2上调：帕金森病基因调控的物种屏障解密 原创
+## IFN-γ触发“人类特供”LRRK2上调：帕金森病基因调控的物种屏障解密
 
 - 日期：2026-04-02
 - 原文：https://mp.weixin.qq.com/s/fyQ-fBlP00QACiSc6XVsBw
@@ -1966,7 +1966,7 @@ JAK/STAT1与ATF5构成核心转录调控网络
 
 〔图 1〕
 
-## Aβ“劫持”钾离子通道辅助蛋白Kvβ2，揭秘阿尔茨海默病早期神经元过度兴奋新机制 原创
+## Aβ“劫持”钾离子通道辅助蛋白Kvβ2，揭秘阿尔茨海默病早期神经元过度兴奋新机制
 
 - 日期：2026-04-02
 - 原文：https://mp.weixin.qq.com/s/1T8TcAH6M8emRUQx4ptprg
@@ -2112,7 +2112,7 @@ BMP4-Smad1/5/8直接驱动微glia保护程序
 
 〔图 3〕
 
-## 能量工厂的崩塌——从电子传递链缺陷到突触死亡，线粒体功能障碍驱动阿尔茨海默病的六条核心通路 原创
+## 能量工厂的崩塌——从电子传递链缺陷到突触死亡，线粒体功能障碍驱动阿尔茨海默病的六条核心通路
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/ZG-2sbMx5l2wckRdxnLHZQ
@@ -2388,7 +2388,7 @@ tau聚集抑制剂联合DRP1策略；TOM通路保护
 
 〔图 2〕
 
-## 植物激素逆转记忆损伤？Kinetin展现阿尔茨海默病治疗新潜力 原创
+## 植物激素逆转记忆损伤？Kinetin展现阿尔茨海默病治疗新潜力
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/UfLQM1x4V29j7ruHSqlh4g
@@ -2462,7 +2462,7 @@ Kinetin的多重保护作用与剂量效应
 
 〔图 6〕
 
-## 端粒缩短与DNA损伤如何驱动阿尔茨海默病 原创
+## 端粒缩短与DNA损伤如何驱动阿尔茨海默病
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/WlpXPw0M9208_8FS-dIVbA
@@ -2914,7 +2914,7 @@ LTL与端粒生物学系统综述
 
 〔图 2〕
 
-## 空间转录组学分析揭示阿尔茨海默病伴脑淀粉样血管病的实质与血管微环境的独特特征 原创
+## 空间转录组学分析揭示阿尔茨海默病伴脑淀粉样血管病的实质与血管微环境的独特特征
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/DqdmnqQTfFTp1LMW72iJrA
@@ -2974,7 +2974,7 @@ keyword：Alzheimer's, Cerebral Amyloid Angiopathy, Spatial Transcriptomics, Mic
 
 〔图 2〕
 
-## 四十年：解码ADRC-NACC-阿尔茨海默病协会协作模型如何加速AD研究转化 原创
+## 四十年：解码ADRC-NACC-阿尔茨海默病协会协作模型如何加速AD研究转化
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/WyY-wspyE5h-qDDTNYBhNw
@@ -3034,7 +3034,7 @@ ADRCs项目始于1984年，目前已发展成为覆盖25个州、包含36个中�
 
 〔图 1〕
 
-## 老年人心衰前期,左室重塑与舒张功能障碍，独立预测十年认知下降轨迹 原创
+## 老年人心衰前期,左室重塑与舒张功能障碍，独立预测十年认知下降轨迹
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/E5F7Z6nG_57d4D26QmYXPA
@@ -3088,7 +3088,7 @@ keyword：Alzheimer's, cognitive decline, cardiovascular health, left ventricula
 
 〔图 2〕
 
-## 新型示踪剂[18F]PI-2620揭示PSP脑中tau蛋白的“天花板效应” 原创
+## 新型示踪剂[18F]PI-2620揭示PSP脑中tau蛋白的“天花板效应”
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/Lo7zGPizz7wx7iVksviNcA
@@ -3162,7 +3162,7 @@ tau蛋白的错误聚集和播散是包括阿尔茨海默病（AD）在内的多
 
 〔图 4〕
 
-## 脉络丛-脑室异常：阿尔茨海默病早期预警新窗口 原创
+## 脉络丛-脑室异常：阿尔茨海默病早期预警新窗口
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/_5r-P6Y-3BZlY6BEgCTf-g
@@ -3240,7 +3240,7 @@ LOESS平滑曲线显示，脉络丛-脑室复合评分（紫色线）的异常�
 
 〔图 5〕
 
-## 大脑中的"油脂危机"：脂质代谢异常驱动阿尔茨海默病的六条核心通路综述 原创
+## 大脑中的"油脂危机"：脂质代谢异常驱动阿尔茨海默病的六条核心通路综述
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/Rae9iKRHMFLC9xyBtN0fZw
@@ -3502,7 +3502,7 @@ ABCA7通路上调（研究阶段）；线粒体靶向抗氧化
 
 〔图 2〕
 
-## JAMA：前美式橄榄球运动员认知与精神健康显著受损 原创
+## JAMA：前美式橄榄球运动员认知与精神健康显著受损
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/b7-2Pz33avlVwRgPdqI_bQ
@@ -3562,7 +3562,7 @@ keyword：Alzheimer's disease, repetitive head impacts, chronic traumatic enceph
 
 〔图 3〕
 
-## 中日友好：超越药物，家庭+专业护理联动，为AD患者认知与生活能力护航 原创
+## 中日友好：超越药物，家庭+专业护理联动，为AD患者认知与生活能力护航
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/w4lJE13JatZjbkhcoC5nYQ
@@ -3612,7 +3612,7 @@ keyword：Alzheimer's, continuity of care, family support, cognitive function, s
 
 〔图 1〕
 
-## 感染与自身免疫病史，可能是认知衰退的潜在驱动因素 原创
+## 感染与自身免疫病史，可能是认知衰退的潜在驱动因素
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/B8W6-TrGm9QGXKF919rtBg
@@ -3676,7 +3676,7 @@ ApoE4等位基因的意外角色与潜在机制
 
 〔图 2〕
 
-## 锁定50岁前！研究揭示预防APOE ε4纯合子阿尔茨海默病的关键时机与靶点 原创
+## 锁定50岁前！研究揭示预防APOE ε4纯合子阿尔茨海默病的关键时机与靶点
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/-tfUgWBn3c87IHX-otcZaQ
@@ -3752,7 +3752,7 @@ APOE ε4纯合子：一个亟待深入理解的高危群体
 
 〔图 6〕
 
-## VCP与SRRM2：揭示核内tau病理形成与功能影响的关键蛋白与新通路 原创
+## VCP与SRRM2：揭示核内tau病理形成与功能影响的关键蛋白与新通路
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/XnzJHImvPFIcdiDEMz_pSg
@@ -3834,7 +3834,7 @@ SRRM2为核内播种搭建“桥梁” 核内tau聚集为何特异性地发生�
 
 〔图 7〕
 
-## KAT7如何驱动AD神经炎症？新研究阐明其通过表观遗传调控线粒体免疫的全新机制 原创
+## KAT7如何驱动AD神经炎症？新研究阐明其通过表观遗传调控线粒体免疫的全新机制
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/Hz3bPTX3vBircx2Ifz01Vw
@@ -3922,7 +3922,7 @@ KAT7通过转录激活CMPK2驱动线粒体DNA合成与免疫应答
 
 〔图 7〕
 
-## 未治疗的糖尿病与大脑早期淀粉样蛋白沉积相关，而治疗可消除此风险 原创
+## 未治疗的糖尿病与大脑早期淀粉样蛋白沉积相关，而治疗可消除此风险
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/9Cm0dhOpFJZN7c1TZZiY8Q
@@ -3984,7 +3984,7 @@ keyword：Alzheimer's disease, type 2 diabetes, diabetes treatment, amyloid beta
 
 〔图 3〕
 
-## 每个突变都是一道闸门：罕见基因变异与家族AD机制全景解析 原创
+## 每个突变都是一道闸门：罕见基因变异与家族AD机制全景解析
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/7NjTLF83ai-82IvgbMoGsA
@@ -4362,7 +4362,7 @@ ATP8B4/ABCA1
 
 〔图 2〕
 
-## AD治疗新靶点：USP53敲除显著改善认知功能 原创
+## AD治疗新靶点：USP53敲除显著改善认知功能
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/LnXaXtuvoTSM_knynONZjQ
@@ -4422,7 +4422,7 @@ fig4
 
 〔图 5〕
 
-## 上交+联影：AI模型解码脑-心-肠对话，实现MCI早期诊断新突破 原创
+## 上交+联影：AI模型解码脑-心-肠对话，实现MCI早期诊断新突破
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/XKLrhDNJmZppVoluKKj0mw
@@ -4500,7 +4500,7 @@ keyword：Alzheimer's disease, mild cognitive impairment, whole-body positron em
 
 〔图 6〕
 
-## 静脉抗Aβ免疫疗法快速引发APOE4小鼠CAA与血管损伤 原创
+## 静脉抗Aβ免疫疗法快速引发APOE4小鼠CAA与血管损伤
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/SHDNkhRmZfkMd5nYkCNeiw
@@ -4584,7 +4584,7 @@ CAA的快速形成直接导致了血管损伤。研究人员发现，在治疗�
 
 〔图 8〕
 
-## 血浆P-tau217联合APOE基因型可预测认知下降“时间窗”：来自8000人队列的新证据 原创
+## 血浆P-tau217联合APOE基因型可预测认知下降“时间窗”：来自8000人队列的新证据
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/IA6Y0i07G9WYCYbsnbfE3A
@@ -4642,7 +4642,7 @@ P-tau217是预测未来认知损害的强力风险指标
 
 〔图 3〕
 
-## TRIM32介导的相分离机制为多种TDP-43蛋白病提供共性病理框架 原创
+## TRIM32介导的相分离机制为多种TDP-43蛋白病提供共性病理框架
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/NbariOuqnMLbN-ZRQUSvHQ
@@ -4728,7 +4728,7 @@ UBQLN2与p62调控TRIM32活性并诱导相分离
 
 〔图 5〕
 
-## 活跃双语言，在AD患者中展现更优认知表现与更轻神经炎症 原创
+## 活跃双语言，在AD患者中展现更优认知表现与更轻神经炎症
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/0gHmh5tH7xAyuVSIdQnIbg
@@ -4802,7 +4802,7 @@ keyword：Alzheimer's, bilingualism, biomarker, cognition, resilience, resistanc
 
 〔图 4〕
 
-## 等位基因特异性剪接如何重塑AD蛋白质组与风险 原创
+## 等位基因特异性剪接如何重塑AD蛋白质组与风险
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/GuV-ylDZm2wdmOBZbID0WA
@@ -4870,7 +4870,7 @@ keyword：Alzheimer's, allele-specific alternative splicing, genetic regulation,
 
 〔图 3〕
 
-## 血浆pTau 181/217作为早期药物研发终点的验证 原创
+## 血浆pTau 181/217作为早期药物研发终点的验证
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/yDY3ObtXVQrLFsWj0xEoKg
@@ -4922,7 +4922,7 @@ keyword：Alzheimer's, plasma biomarkers, pTau, proof-of-concept trial, surrogat
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## AT8核内Tau丢失作为神经元老化和阿尔茨海默病进展的标志 原创
+## AT8核内Tau丢失作为神经元老化和阿尔茨海默病进展的标志
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/9Jes3tg0JwgMtAusGpkGaA
@@ -4974,7 +4974,7 @@ tau蛋白在阿尔茨海默病（AD）病理中扮演核心角色，传统认知
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 电针疗法+多组学,揭秘肠脑轴改善阿尔茨海默病认知障碍 原创
+## 电针疗法+多组学,揭秘肠脑轴改善阿尔茨海默病认知障碍
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/CTSD_mwBbWxyO-UYc1M_Yw
@@ -5028,7 +5028,7 @@ keyword：Alzheimer's disease, electroacupuncture, gut-brain axis, multi-omics i
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## DL-3-n-丁基苯酞显著延缓阿尔茨海默病进展 原创
+## DL-3-n-丁基苯酞显著延缓阿尔茨海默病进展
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/j0NQ36Oquuec-Ii1DdrXiQ
@@ -5084,7 +5084,7 @@ keyword：Alzheimer's,DL-3-n-butylphthalide,cognitive function,retrospective coh
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 视网膜成像用于阿尔茨海默病早期检测 原创
+## 视网膜成像用于阿尔茨海默病早期检测
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/qkfRwKkRzyJ7vVksJxmtAA
@@ -5148,7 +5148,7 @@ AD的核心病理包括β-淀粉样蛋白（Aβ）沉积、tau蛋白缠结和脑
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 抗疟药阿莫地喹展现AD治疗潜力，抑制Aβ/Tau病理与神经炎症 原创
+## 抗疟药阿莫地喹展现AD治疗潜力，抑制Aβ/Tau病理与神经炎症
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/LRvAIGxtuBiPKiIuO_Si0Q
@@ -5204,7 +5204,7 @@ keyword：Alzheimer's, Aβ aggregation, Tau aggregation, Amodiaquine, Neuroinfla
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## AI语音分析实现早期阿尔茨海默病高效筛查 原创
+## AI语音分析实现早期阿尔茨海默病高效筛查
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/CubAWQvrJaDLYfpFLQX1kg
@@ -5248,7 +5248,7 @@ keyword：Alzheimer's, speech processing, transformer model, audio augmentation,
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 精胺双靶点调节Tau和α-突触核蛋白，为神经退行性疾病治疗开辟新路径 原创
+## 精胺双靶点调节Tau和α-突触核蛋白，为神经退行性疾病治疗开辟新路径
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/Z5GVWL-w6pifX7sh-1j6zw
@@ -5300,7 +5300,7 @@ keyword：Alzheimer's disease, Tau, alpha-synuclein, phase separation, spermine,
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## Nature Communications革命性追踪技术FidlTrack问世，首次在活细胞中实时捕捉阿尔茨海默病关键酶切过程 原创
+## Nature Communications革命性追踪技术FidlTrack问世，首次在活细胞中实时捕捉阿尔茨海默病关键酶切过程
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/IMnS2uJAATpu0KUtoKfiPQ
@@ -5366,7 +5366,7 @@ FidlTrack方法的核心原理与优势
 
 〔图 4〕
 
-## 五个新指标THOP1， ENO2， DDC， MMP7， ITGB2脑脊液生物标志物组合 原创
+## 五个新指标THOP1， ENO2， DDC， MMP7， ITGB2脑脊液生物标志物组合
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/fwhYXLqmvZBXHZmM3PTJGw
@@ -5422,7 +5422,7 @@ Keyword: Alzheimer's disease, Biomarker, Cerebrospinal fluid, Diagnosis, Dementi
 
 〔图 2〕
 
-## 湘雅及湖南相关团队靶向新视角：音猬因子（SHH）信号通路如何成为CNS疾病治疗的“万能钥匙”？ 原创
+## 湘雅及湖南相关团队靶向新视角：音猬因子（SHH）信号通路如何成为CNS疾病治疗的“万能钥匙”？
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/2l_BkcOFExej9FN-Hy6ruA
@@ -5492,7 +5492,7 @@ SHH信号通路的异常与一系列中枢神经系统疾病的病理过程紧�
 
 〔图 3〕
 
-## 拨动大脑“清道夫”开关：激活小胶质细胞TFEB可逆转AD认知障碍 原创
+## 拨动大脑“清道夫”开关：激活小胶质细胞TFEB可逆转AD认知障碍
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/2tN00XzupVCwIkUXKHJIMA
@@ -5582,7 +5582,7 @@ TFEB过表达恢复自噬-溶酶体功能并抑制NLRP3炎症小体激活
 
 〔图 9〕
 
-## 应用NULISA技术脑脊液蛋白图谱成功解析AD、路易体和血管混合病理 原创
+## 应用NULISA技术脑脊液蛋白图谱成功解析AD、路易体和血管混合病理
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/ukkjjrttK7v287am6cfSeA
@@ -5674,7 +5674,7 @@ keyword：Alzheimer’s Disease, a-Synucleinopathy, Vascular pathology, Mixed pa
 
 〔图 6〕
 
-## 靶向治疗新突破：Leucettinib-21首证可降低唐氏综合征人类神经细胞中异常活跃的DYRK1A 原创
+## 靶向治疗新突破：Leucettinib-21首证可降低唐氏综合征人类神经细胞中异常活跃的DYRK1A
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/gfx94ynBu0gx3NcsdHq1BQ
@@ -5740,7 +5740,7 @@ Leucettinib-21在人类神经祖细胞中的有效性与特异性
 
 〔图 4〕
 
-## 视网膜UCHL1失调与突触易损性共同反映阿尔茨海默病严重程度 原创
+## 视网膜UCHL1失调与突触易损性共同反映阿尔茨海默病严重程度
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/oXXDPDi6SdqmIibaCJaPEg
@@ -5798,7 +5798,7 @@ keyword：Alzheimer's, Retina, UCHL1, Synapse, Biomarker
 
 〔图 3〕
 
-## 单细胞三模态测序技术ME-seq：AD早期，小胶质细胞如何被DNA甲基化“锁死”在炎症状态？ 原创
+## 单细胞三模态测序技术ME-seq：AD早期，小胶质细胞如何被DNA甲基化“锁死”在炎症状态？
 
 - 日期：2026-04-03
 - 原文：https://mp.weixin.qq.com/s/8nCFxsR4ilPBHLuM61V7Xg
@@ -5872,7 +5872,7 @@ IRF1被鉴定为甲基化敏感的DAM激活“看门人”
 
 〔图 3〕
 
-## 宣武等团队：TDP-43功能丧失诱导PKN1异常剪接产生神经毒性 原创
+## 宣武等团队：TDP-43功能丧失诱导PKN1异常剪接产生神经毒性
 
 - 日期：2026-04-09
 - 原文：https://mp.weixin.qq.com/s/se4L7ylp8BoqNl0fv5gcGw
@@ -7480,7 +7480,7 @@ Aβ
 
 〔图 2〕
 
-## 中国团队Nature Aging：糖酵解中间体PEP是机体抵御“炎性衰老”与认知衰退的关键内源性保护因子 原创
+## 中国团队Nature Aging：糖酵解中间体PEP是机体抵御“炎性衰老”与认知衰退的关键内源性保护因子
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/9l38KGhVa-BLAJ2XPQ8RgA
@@ -7566,7 +7566,7 @@ PEP的动态变化是衰老过程中的一种适应性保护反应
 
 〔图 6〕
 
-## 利伐斯的明新解：老药新用，如何通过Sigma受体对抗AD？ 原创
+## 利伐斯的明新解：老药新用，如何通过Sigma受体对抗AD？
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/kjPxn4t5FFj_Wee7gkkhTw
@@ -7634,7 +7634,7 @@ MAMs：连接Sigma受体与AD病理的核心细胞器界面
 
 〔图 3〕
 
-## 敲除APP：逆转遗传性阿尔茨海默病线粒体功能障碍的新钥匙 原创
+## 敲除APP：逆转遗传性阿尔茨海默病线粒体功能障碍的新钥匙
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/UzUuyYwSmjlSAsAtiJZ-3w
@@ -7698,7 +7698,7 @@ APP在线粒体异常积累是导致功能障碍的关键环节
 
 〔图 3〕
 
-## 仑卡奈单抗治疗期间淀粉样PET影像不受干扰——florbetaben与两大抗体共存的体外证据 原创
+## 仑卡奈单抗治疗期间淀粉样PET影像不受干扰——florbetaben与两大抗体共存的体外证据
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/kskwT3uFufQMJN_HEwHLzg
@@ -7782,7 +7782,7 @@ florbetaben的临床监测价值：不仅是"入组工具"
 
 〔图 1〕
 
-## 福建肿瘤医院：靶向纳米囊泡，调节小胶质细胞代谢通路逆转认知衰退 原创
+## 福建肿瘤医院：靶向纳米囊泡，调节小胶质细胞代谢通路逆转认知衰退
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/PX6bEUqmO7mJA7G5g8jjQA
@@ -7864,7 +7864,7 @@ AD治疗困境与小胶质细胞靶向新策略
 
 〔图 6〕
 
-## CK1δ：阿尔茨海默病tau病理下神经耐受性的关键“开关” 原创
+## CK1δ：阿尔茨海默病tau病理下神经耐受性的关键“开关”
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/ZLk7maS4KYxELoh9w31fsg
@@ -7938,7 +7938,7 @@ GVB+神经元拥有对抗蛋白质合成障碍的“法宝”
 
 〔图 4〕
 
-## PacBio Kinnex技术捕捉AD大脑单细胞的RNA异构体动态 原创
+## PacBio Kinnex技术捕捉AD大脑单细胞的RNA异构体动态
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/L0pIlCDUOC961nrR2oHRJg
@@ -8008,7 +8008,7 @@ keyword：Alzheimer's, RNA isoform, Alternative splicing, Long-read sequencing, 
 
 〔图 3〕
 
-## “理性设计”赋能：计算筛选出可抑制AD相关激酶GSK-3β的酪蛋白衍生肽段 原创
+## “理性设计”赋能：计算筛选出可抑制AD相关激酶GSK-3β的酪蛋白衍生肽段
 
 - 日期：2026-04-15
 - 原文：https://mp.weixin.qq.com/s/ippr-wsMMXy_DJOkOxQN2w
@@ -8088,7 +8088,7 @@ GSK-3β蛋白的结构域与关键功能位点示意图，包括ATP结合位点�
 
 〔图 6〕
 
-## 恶性螺旋：睡眠障碍如何驱动阿尔茨海默病病理，AD又如何破坏睡眠结构的系统综述 原创
+## 恶性螺旋：睡眠障碍如何驱动阿尔茨海默病病理，AD又如何破坏睡眠结构的系统综述
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/UIQ2zQCLf9uPIUq1kzWCxg
@@ -8358,7 +8358,7 @@ MT1/MT2受体、SIRT1、NRF2/HO-1
 
 〔图 2〕
 
-## 西安交大：300米内的自然环境可降低53%帕金森病风险，但特定绿色空间或增加62%阿尔茨海默病风险 原创
+## 西安交大：300米内的自然环境可降低53%帕金森病风险，但特定绿色空间或增加62%阿尔茨海默病风险
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/KxIkcrcNeZmBRXwwzN-jCA
@@ -8418,7 +8418,7 @@ keyword：Alzheimer’s disease, Parkinson’s disease, residential greenness, e
 
 〔图 4〕
 
-## 河南中医药：揭示免疫-脂质-AD因果链：CD33+免疫细胞或通过降低多不饱和脂肪酸增加患病风险 原创
+## 河南中医药：揭示免疫-脂质-AD因果链：CD33+免疫细胞或通过降低多不饱和脂肪酸增加患病风险
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/CMMcgpI1KQjF7J8swBkTog
@@ -8476,7 +8476,7 @@ CD33是一种主要表达于髓系细胞表面的免疫抑制性受体，其基�
 
 〔图 2〕
 
-## Tau、Aβ与α-syn协同加剧神经炎症与神经元丢失 原创
+## Tau、Aβ与α-syn协同加剧神经炎症与神经元丢失
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/KRa3gYGMM5wkc9Iv4ZVhfA
@@ -8546,7 +8546,7 @@ T细胞浸润与组织驻留记忆T细胞扩增。适应性免疫反应同样被
 
 〔图 7〕
 
-## 华盛顿大学团队开发出具有快速脑清除特性的σ1受体PET示踪剂 原创
+## 华盛顿大学团队开发出具有快速脑清除特性的σ1受体PET示踪剂
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/2ldz3ciHGirSxZQAAhw7SA
@@ -8602,7 +8602,7 @@ keyword：Alzheimer's disease, sigma-1 receptor, PET imaging, F-18 radiotracers,
 
 〔图 3〕
 
-## 维生素B1如何“切断”阿尔茨海默病关键毒性通路？ 原创
+## 维生素B1如何“切断”阿尔茨海默病关键毒性通路？
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/E-k0wRDmWHMvDVW1bx54OQ
@@ -8676,7 +8676,7 @@ Western blot分析表明，Aβ1-42处理显著增加BACE1和C99蛋白表达。�
 
 〔图 5〕
 
-## 6年追踪：高盐摄入与男性记忆加速衰退显著相关 原创
+## 6年追踪：高盐摄入与男性记忆加速衰退显著相关
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/ISfuUpiN1WDuSrKNcsyUVg
@@ -8746,7 +8746,7 @@ keyword：Alzheimer's, cognitive decline, sodium intake, diet, AIBL study, longi
 
 〔图 3〕
 
-## 磁共振新指标：类淋巴系统功能紊乱是阿尔茨海默病早期预警信号 原创
+## 磁共振新指标：类淋巴系统功能紊乱是阿尔茨海默病早期预警信号
 
 - 日期：2026-04-16
 - 原文：https://mp.weixin.qq.com/s/-15hZkvl4e1AbQMedaTrbQ
@@ -9006,7 +9006,7 @@ Body paragraphs（正文段落）
 
 〔图 2〕
 
-## 大脑真的能长出新神经元逆转AD吗？——成体神经发生60年研究进展 原创
+## 大脑真的能长出新神经元逆转AD吗？——成体神经发生60年研究进展
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/SA7tSDEqTZZz077_qZFBsg
@@ -9306,7 +9306,7 @@ TRL 2—3；制备标准化；大规模分离纯化；有效成分精确鉴定
 
 〔图 2〕
 
-## 应用Fujirebio和C2N检测血浆p-tau217/Aβ42,预测效能存显著性别差异 原创
+## 应用Fujirebio和C2N检测血浆p-tau217/Aβ42,预测效能存显著性别差异
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/Dvu_UcdUJPVvRNvJ7T2ZMQ
@@ -9378,7 +9378,7 @@ keyword：Alzheimer‘s, blood-based biomarkers, sex differences, p-tau217, GFAP
 
 〔图 4〕
 
-## 天坛7TMRI揭示：脑淀粉样血管病中脑铁沉积的分布及认知影响 原创
+## 天坛7TMRI揭示：脑淀粉样血管病中脑铁沉积的分布及认知影响
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/dF48XUiOmPhi9cFbxhzoBg
@@ -9448,7 +9448,7 @@ keyword: Alzheimer's, cerebral amyloid angiopathy, brain iron deposition, quanti
 
 〔图 4〕
 
-## RBFOX1基因与阿尔茨海默病发病年龄的关联性研究 原创
+## RBFOX1基因与阿尔茨海默病发病年龄的关联性研究
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/IpJNnii0v_FO--rJJl6lWw
@@ -9506,7 +9506,7 @@ RBFOX1编码一个神经元特异性的剪接因子，负责调控大量与神�
 
 〔图 2〕
 
-## tVNS特异性调节老年人瞳孔反应，为AD干预提供新思路 原创
+## tVNS特异性调节老年人瞳孔反应，为AD干预提供新思路
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/TPel9w7K57737nQejspV6w
@@ -9582,7 +9582,7 @@ keyword：Alzheimer's, locus coeruleus, transcutaneous auricular vagus nerve sti
 
 〔图 5〕
 
-## 跨越十一国的遗传图谱：首次揭示APOE基因对拉丁美洲阿尔茨海默病的整体影响与国别差异 原创
+## 跨越十一国的遗传图谱：首次揭示APOE基因对拉丁美洲阿尔茨海默病的整体影响与国别差异
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/gYBYrku5O884-ZDYVaCbpw
@@ -9654,7 +9654,7 @@ keyword：Alzheimer's, Apolipoprotein E, Latin America, Meta-analysis, Genetic R
 
 〔图 4〕
 
-## AD血管功能障碍新机制：研究揭示VSMC丢失是脑血管反应性损伤的核心驱动因素 原创
+## AD血管功能障碍新机制：研究揭示VSMC丢失是脑血管反应性损伤的核心驱动因素
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/K5-11AGW9qTd1eXzcRua3A
@@ -9732,7 +9732,7 @@ VSMC缺失足以直接导致CVR损伤
 
 〔图 6〕
 
-## 美国西班牙裔人群中的两个阿尔茨海默病新相关基因 原创
+## 美国西班牙裔人群中的两个阿尔茨海默病新相关基因
 
 - 日期：2026-04-18
 - 原文：https://mp.weixin.qq.com/s/81PMkqU-CB3ZvV2svpdlig
@@ -10066,7 +10066,7 @@ CRO/CDMO企业中从事药物发现、临床前研究、临床试验服务的专
 
 〔图 6〕
 
-## 糖尿病与阿尔茨海默病：大脑的"甜蜜危机"究竟有多深 原创
+## 糖尿病与阿尔茨海默病：大脑的"甜蜜危机"究竟有多深
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/cJ5LNXGV-UcicU7J8voHcA
@@ -10592,7 +10592,7 @@ T2DM代谢标志物（HbA1c↑、C肽↓）与AD神经标志物（p-tau↑、Aβ
 
 〔图 2〕
 
-## Lumipulse vs. ALZpath：血浆p-tau217检测头对头比较，谁更胜一筹？ 原创
+## Lumipulse vs. ALZpath：血浆p-tau217检测头对头比较，谁更胜一筹？
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/SbJ6AbsjhYCFqNnCHF85Cg
@@ -10658,7 +10658,7 @@ Keyword：Alzheimer's disease, plasma p-tau217, clinical cut-points, chronic kid
 
 〔图 3〕
 
-## 宣武、温医大、港中文：视网膜微血管异常如何预警AD 原创
+## 宣武、温医大、港中文：视网膜微血管异常如何预警AD
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/GVHTUgiPL9w-WNA0io23zA
@@ -10724,7 +10724,7 @@ keyword：Alzheimer's, mild cognitive impairment, retinal microvasculature, cere
 
 〔图 3〕
 
-## 全血转录组揭示AD早期认知衰退的性别特异性图谱，超过3000个基因作用各异 原创
+## 全血转录组揭示AD早期认知衰退的性别特异性图谱，超过3000个基因作用各异
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/JhCXeMLvYk_wWXB-Qpbi0A
@@ -10796,7 +10796,7 @@ keyword：Alzheimer‘s, whole blood gene expression, amyloid beta-PET, tau-PET,
 
 〔图 4〕
 
-## 北大医学院等：他汀预防痴呆不再“一刀切”，因果机器学习揭示特定遗传人群显著获益 原创
+## 北大医学院等：他汀预防痴呆不再“一刀切”，因果机器学习揭示特定遗传人群显著获益
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/zgjIp44Bnm-YI5xN9cdfug
@@ -10856,7 +10856,7 @@ keyword：Alzheimer‘s, statins, heterogeneous treatment effects, polygenic ris
 
 〔图 4〕
 
-## 首套专为美国华裔老人验证的阿尔茨海默病普通话认知测试工具问世 原创
+## 首套专为美国华裔老人验证的阿尔茨海默病普通话认知测试工具问世
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/87Z6iXccA3UO0WTHZRxNgQ
@@ -10924,7 +10924,7 @@ keyword：Alzheimer's, cognitive test, Mandarin, Chinese American, validation, h
 
 〔图 4〕
 
-## 胆碱能系统在阿尔茨海默病和唐氏综合征模型系统疾病进展的不同阶段对记忆产生相反作用 原创
+## 胆碱能系统在阿尔茨海默病和唐氏综合征模型系统疾病进展的不同阶段对记忆产生相反作用
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/593NVHG1LbbwOzy6KB_LfA
@@ -10992,7 +10992,7 @@ keyword：Alzheimer's disease, Down syndrome, cholinergic system, memory, diseas
 
 〔图 3〕
 
-## 女性更“伤脑”？高tau负担让女性认知衰退速度远超男性 原创
+## 女性更“伤脑”？高tau负担让女性认知衰退速度远超男性
 
 - 日期：2026-04-19
 - 原文：https://mp.weixin.qq.com/s/j4Clbknh5BywsbMDUmZDvg
@@ -11628,7 +11628,7 @@ TREM2等基因GWAS证据；小胶质细胞失调
 
 〔图 2〕
 
-## Neurology：血浆p-tau181与认知状态，谁才是预测痴呆的“金标准”？ 原创
+## Neurology：血浆p-tau181与认知状态，谁才是预测痴呆的“金标准”？
 
 - 日期：2026-04-21
 - 原文：https://mp.weixin.qq.com/s/TE8qQ-_3gyKyKLetleZEKA
@@ -11698,7 +11698,7 @@ keyword：Alzheimer's, plasma biomarkers, p-tau181, mild cognitive impairment, d
 
 〔图 3〕
 
-## Neurology：大规模队列研究揭示AQP4对脑健康的潜在益处 原创
+## Neurology：大规模队列研究揭示AQP4对脑健康的潜在益处
 
 - 日期：2026-04-21
 - 原文：https://mp.weixin.qq.com/s/Aose3AJd8qCpRnaF3LvuDg
@@ -13916,7 +13916,7 @@ BACE1的酶活性高度依赖于其所在的亚细胞环境。在酸性环境（
 
 〔图 5〕
 
-## 专家：“阿尔茨海默病血液检测站上风口，但我呼吁审慎应用” 原创
+## 专家：“阿尔茨海默病血液检测站上风口，但我呼吁审慎应用”
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/_QCLZoNdcqzuSsxhCKShYg
@@ -13972,7 +13972,7 @@ p-tau217的价值不仅在于诊断，更在于其预测潜力。研究发现，
 
 〔图 2〕
 
-## 贾建平超10万人研究：家庭不满使痴呆风险升高33% 原创
+## 贾建平超10万人研究：家庭不满使痴呆风险升高33%
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/Ch_Xq4OiUurKotWl3ThxoQ
@@ -14024,7 +14024,7 @@ keyword：Alzheimer's, Family Relationships, Friendship, Social Connection, Risk
 
 〔图 2〕
 
-## JAMA子刊：脑龄指数BAI精准预警未来痴呆风险 原创
+## JAMA子刊：脑龄指数BAI精准预警未来痴呆风险
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/KK-JwoL3bP3nV_RoT6TQaA
@@ -14076,7 +14076,7 @@ BAI作为痴呆风险标志物的生物学合理性，源于其与神经生理�
 
 〔图 1〕
 
-## 英国50万人队列重磅发现：睡不好，痴呆与帕金森病风险激增32%！ 原创
+## 英国50万人队列重磅发现：睡不好，痴呆与帕金森病风险激增32%！
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/UB9ZKXoDQhJP8fSahSZ-wQ
@@ -14126,7 +14126,7 @@ keyword: Alzheimer's disease, sleep disorders, neurodegenerative diseases, risk 
 
 〔图 2〕
 
-## 华西：昼夜节律失调是认知下降的“加速器”？中国大型研究锁定高危人群 原创
+## 华西：昼夜节律失调是认知下降的“加速器”？中国大型研究锁定高危人群
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/GpfD2nNVd2V-BsySRpxA2Q
@@ -14196,7 +14196,7 @@ CircS显著增加不良认知轨迹风险
 
 〔图 4〕
 
-## 童年大脑发育轨迹，竟能预测老年阿尔茨海默病风险？ 原创
+## 童年大脑发育轨迹，竟能预测老年阿尔茨海默病风险？
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/IZmR4oeF6ep070wSc3uIIg
@@ -14256,7 +14256,7 @@ keyword：Alzheimer’s, polygenic risk score, child neurodevelopment, brain vol
 
 〔图 2〕
 
-## 阿尔茨海默病早期预警新突破：大脑“相似性”网络精准预测认知衰退 原创
+## 阿尔茨海默病早期预警新突破：大脑“相似性”网络精准预测认知衰退
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/TOZGLX-0gd5pNyopxHXGLg
@@ -14326,7 +14326,7 @@ Keywords: Alzheimer’s disease, Brain Similarity, Preclinical, Cognitive Declin
 
 〔图 5〕
 
-## 新研究锁定AD与精神症状共有的TMEM106B、ACE和ERC2基因 原创
+## 新研究锁定AD与精神症状共有的TMEM106B、ACE和ERC2基因
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/psPCLZ1kfEgqHiS4q-v4yQ
@@ -14396,7 +14396,7 @@ keyword：Alzheimer’s, Genetic correlation, Psychiatric disorder, TMEM106B, AC
 
 〔图 5〕
 
-## 抗淀粉样蛋白疗法：一场针对阿尔茨海默病诊疗体系的“压力测试” 原创
+## 抗淀粉样蛋白疗法：一场针对阿尔茨海默病诊疗体系的“压力测试”
 
 - 日期：2026-04-24
 - 原文：https://mp.weixin.qq.com/s/Wa_XtHuIJP50BKjkzq5oxA
@@ -15066,7 +15066,7 @@ EV更敏感地捕捉AD相关早期病理信号
 
 〔图 6〕
 
-## AAN 2026确认p-tau217联合Aβ42/40血检可支持AD"排入/排出"双阈值决策，PET和腰穿或将退居二线 原创
+## AAN 2026确认p-tau217联合Aβ42/40血检可支持AD"排入/排出"双阈值决策，PET和腰穿或将退居二线
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/Z6KmXPIxCk9zEEVrh34q-Q
@@ -15400,7 +15400,7 @@ Siemens Healthineers、Spear Bio、LifeArc、UK DRI
 
 〔图 1〕
 
-## 诺和诺德AAN 2026发布：司美格鲁肽降低AD相关tau与神经颗粒蛋白，但认知获益成谜 原创
+## 诺和诺德AAN 2026发布：司美格鲁肽降低AD相关tau与神经颗粒蛋白，但认知获益成谜
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/yNeYEJ9CZHlYgtuFa-Pw_w
@@ -15452,7 +15452,7 @@ evoke与evoke+是目前全球规模最大的GLP-1类药物AD III期试验，共�
 
 〔图 1〕
 
-## 血液一滴，早知AD：AAN 2026聚焦p-tau217等血检标志物，诊断革命正在基层蔓延 原创
+## 血液一滴，早知AD：AAN 2026聚焦p-tau217等血检标志物，诊断革命正在基层蔓延
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/kL-uW5_iOx4wH0KssVyDHw
@@ -15518,7 +15518,7 @@ p-tau217是目前证据最充分的血液AD生物标志物，其对脑内淀粉�
 
 〔图 1〕
 
-## 德国G-BA裁定阿杜那单抗"无附加获益"：礼来AD旗舰产品欧洲准入再遭重挫 原创
+## 德国G-BA裁定阿杜那单抗"无附加获益"：礼来AD旗舰产品欧洲准入再遭重挫
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/zxLd778DsIz4C9FYqzmkow
@@ -15592,7 +15592,7 @@ DZNE（德国神经退行性疾病研究中心）：德国联邦政府资助的�
 
 〔图 1〕
 
-## 40Hz深神经刺激改善AD认知，Nexalin Technology加速布局FDA申请，中美双线战略提速 原创
+## 40Hz深神经刺激改善AD认知，Nexalin Technology加速布局FDA申请，中美双线战略提速
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/UkvAGRM7PExYb_McGC8uWw
@@ -15658,7 +15658,7 @@ FDA Q-Submission（申请前沟通程序）：美国FDA为医疗器械开发者�
 
 〔图 1〕
 
-## 读书、写作、学外语——终身认知活跃者患MCI风险低36%，AAN 2026认知储备证据再获强化 原创
+## 读书、写作、学外语——终身认知活跃者患MCI风险低36%，AAN 2026认知储备证据再获强化
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/6Q-hgZqKNBgk6Q-kHKSBYA
@@ -15726,7 +15726,7 @@ US POINTER试验：美国针对认知衰退高风险老年人（50–79岁）的
 
 〔图 1〕
 
-## Quest Diagnostics在AAN 2026亮相：血浆Aβ42/40联合p-tau217真实世界数据，AD血检商业化进入新阶段 原创
+## Quest Diagnostics在AAN 2026亮相：血浆Aβ42/40联合p-tau217真实世界数据，AD血检商业化进入新阶段
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/w8CV6PoLF-0sgCY8U33Lmw
@@ -15808,7 +15808,7 @@ p-tau217（磷酸化tau蛋白217）：目前证据最充分的AD血液生物标�
 
 〔图 1〕
 
-## ALZ-801口服AD新药AAN 2026亮相，ARIA减少35%，安全性成抗Aβ赛道核心差异化优势 原创
+## ALZ-801口服AD新药AAN 2026亮相，ARIA减少35%，安全性成抗Aβ赛道核心差异化优势
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/ZcGsZttImplyvonheI43CQ
@@ -15878,7 +15878,7 @@ ARIA（淀粉样蛋白相关影像学异常）：是抗Aβ疗法最具代表性�
 
 〔图 1〕
 
-## 心脑同病，负担不均：AAN 2026研究呼吁AD全病程管理纳入心血管健康监测 原创
+## 心脑同病，负担不均：AAN 2026研究呼吁AD全病程管理纳入心血管健康监测
 
 - 日期：2026-04-26
 - 原文：https://mp.weixin.qq.com/s/Qr4REvAsTNxgkbihh0gp2A
@@ -15950,7 +15950,7 @@ CMS（美国医疗保险和医疗补助服务中心）：负责管理Medicare和
 
 〔图 1〕
 
-## 通过mTOR通路治疗AD的药物及研究汇总 原创
+## 通过mTOR通路治疗AD的药物及研究汇总
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/6SROgunea5u-4WMC-IjPYg
@@ -16146,7 +16146,7 @@ PI3K-AKT抑制剂（联合策略）
 
 〔图 2〕
 
-## 病毒感染导致AD？带状疱疹疫苗如何降低29%痴呆风险 原创
+## 病毒感染导致AD？带状疱疹疫苗如何降低29%痴呆风险
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/EPHOiwfilUdv4N7gNsh3ow
@@ -16304,7 +16304,7 @@ Prevnar/Pneumovax接种AD风险降低25~30%
 
 〔图 2〕
 
-## 西京医院：围绝经期女性AD/痴呆负担激增，高血糖成首要元凶 原创
+## 西京医院：围绝经期女性AD/痴呆负担激增，高血糖成首要元凶
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/XjrIYAu-v6ofKRAUdcfaSQ
@@ -16382,7 +16382,7 @@ keyword：Alzheimer's disease, other dementias, postmenopausal, epidemiology, gl
 
 〔图 5〕
 
-## 从患者神经元到根源性修复：SGK1靶向治疗展现AD早期干预潜力 原创
+## 从患者神经元到根源性修复：SGK1靶向治疗展现AD早期干预潜力
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/AGbadZEkFFc8ZGYxPerqXg
@@ -16452,7 +16452,7 @@ SGK1：连接细胞应激与神经元通讯缺陷的关键节点
 
 〔图 4〕
 
-## 山葵衍生物突破Tau病变治疗，激活大脑“清道夫”PP2A，显著降低血液p-tau217水平 原创
+## 山葵衍生物突破Tau病变治疗，激活大脑“清道夫”PP2A，显著降低血液p-tau217水平
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/gkzU9oRPwMNjsvj6QSjVtA
@@ -16534,7 +16534,7 @@ HXN绕开激酶抑制，直接激活关键磷酸酶PP2A
 
 〔图 6〕
 
-## IL-8显著降低关联APOE4与淀粉样蛋白 原创
+## IL-8显著降低关联APOE4与淀粉样蛋白
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/z54WWmj_SIMcnYdUzESLZA
@@ -16600,7 +16600,7 @@ PDGF-AB/BB与IL-12p40：潜在的疾病调节因子
 
 〔图 4〕
 
-## 多奈单抗长期疗效再审视：专家来信呼吁关注现实挑战与非药物疗法价值 原创
+## 多奈单抗长期疗效再审视：专家来信呼吁关注现实挑战与非药物疗法价值
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/t52LRr9CSXbHJGLpuHZW1g
@@ -16654,7 +16654,7 @@ Keyword：Alzheimer's, donanemab, long-term efficacy, Souvenaid, non-pharmacolog
 
 〔图 1〕
 
-## 线粒体遗传背景并非路易体病中线粒体损伤的关键驱动因素 原创
+## 线粒体遗传背景并非路易体病中线粒体损伤的关键驱动因素
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/-YFloQ2IwUQsN5Jr6zhIsQ
@@ -16716,7 +16716,7 @@ mtDNA内部特征揭示潜在生物学联系
 
 〔图 3〕
 
-## 干细胞精准阿尔茨海默病治疗前景 原创
+## 干细胞精准阿尔茨海默病治疗前景
 
 - 日期：2026-04-27
 - 原文：https://mp.weixin.qq.com/s/gsmoR0k2VmtZMZW-044rMw
@@ -16790,7 +16790,7 @@ SSEA3/CD105阳性率与治疗效力直接相关
 
 〔图 3〕
 
-## 罗氏造了一辆"脑内快递车"——特罗替奈单抗如何用28周做到仑卡奈需要18个月的事？ 原创
+## 罗氏造了一辆"脑内快递车"——特罗替奈单抗如何用28周做到仑卡奈需要18个月的事？
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/j-oGb0j8s-UcZ7oYZE49XQ
@@ -17028,7 +17028,7 @@ Phase III结果读出，申请FDA审批
 
 〔图 2〕
 
-## 郭起浩、谢芳等：深入解析血浆GFAP与P-tau217：不同淀粉样蛋白负荷下的病理关联与临床预测价值 原创
+## 郭起浩、谢芳等：深入解析血浆GFAP与P-tau217：不同淀粉样蛋白负荷下的病理关联与临床预测价值
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/khN1VJyHvduLUG2NXvG32g
@@ -17088,7 +17088,7 @@ GFAP与P-tau217介导了Aβ向Tau病理的传递
 
 〔图 2〕
 
-## 暨南大学：NeuroD1基因疗法在猴脑AD模型中实现功能性脑修复，为临床转化带来希望 原创
+## 暨南大学：NeuroD1基因疗法在猴脑AD模型中实现功能性脑修复，为临床转化带来希望
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/ghxJjs939x_Vub8FqIVR6g
@@ -17152,7 +17152,7 @@ AD治疗新范式的迫切需求
 
 〔图 3〕
 
-## 靶向GLUT1的lncRNA疗法，从罕见病成功走向AD等广泛神经系统疾病 原创
+## 靶向GLUT1的lncRNA疗法，从罕见病成功走向AD等广泛神经系统疾病
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/TFPtBcdd7qFfRGpbVeyEyw
@@ -17214,7 +17214,7 @@ AAV递送lncRNA实现持久且安全的疾病缓解
 
 〔图 3〕
 
-## 家里就能自测AD？9种认知量表全解析——从MMSE到手机AI，哪个最准？ 原创
+## 家里就能自测AD？9种认知量表全解析——从MMSE到手机AI，哪个最准？
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/Aib6fz36hwk7cyYVsuinKA
@@ -17396,7 +17396,7 @@ AI语音分析
 
 〔图 2〕
 
-## 高AD生物标志物个体中，蓝斑核改变如何加剧脑萎缩与低代谢？ 原创
+## 高AD生物标志物个体中，蓝斑核改变如何加剧脑萎缩与低代谢？
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/gz6LXgl1eUCdu3WRYd-YFQ
@@ -17460,7 +17460,7 @@ AD生物标志物放大蓝斑核与大脑健康关联
 
 〔图 3〕
 
-## 长期新冠患者的认知警报：四年随访揭示MCI风险激增四倍 原创
+## 长期新冠患者的认知警报：四年随访揭示MCI风险激增四倍
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/zcHQpsBtk3LqFg-H_GFC1g
@@ -17510,7 +17510,7 @@ keyword: Alzheimer's, Long-COVID, mild cognitive impairment, cumulative incidenc
 
 〔图 2〕
 
-## 为华裔老年人“量体裁衣”：ENHANCE项目如何破解AD研究中的语言与文化障碍 原创
+## 为华裔老年人“量体裁衣”：ENHANCE项目如何破解AD研究中的语言与文化障碍
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/Psp2u0d_ZQpy1L0nk_DkOA
@@ -17562,7 +17562,7 @@ ENHANCE项目的意义远不止于开发几套评估工具。它为实现AD研�
 
 〔图 1〕
 
-## 精准“测绘”大脑地形：首次揭示TDP-43在老年性tau病中的独特破坏模式 原创
+## 精准“测绘”大脑地形：首次揭示TDP-43在老年性tau病中的独特破坏模式
 
 - 日期：2026-04-28
 - 原文：https://mp.weixin.qq.com/s/xIHIi8haefjvmid7MD3-qg
@@ -18312,7 +18312,7 @@ Keyword: Alzheimer's disease, Tau protein, Oligomers, Synaptotoxicity, Timeline,
 
 〔图 2〕
 
-## Axsome AXS-05推进AD激越症上市申报，FDA优先审评PDUFA日期2026年4月30日 原创
+## Axsome AXS-05推进AD激越症上市申报，FDA优先审评PDUFA日期2026年4月30日
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/aH0GO8Ov4c3HGv5My9kPsw
@@ -18404,7 +18404,7 @@ AD，Axsome Therapeutics, Inc.，AXSM，AXS-05，AUVELITY®，dextromethorphan�
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 【51快乐】喝酒变傻计算器，酒神来算一算何时会变傻 原创
+## 【51快乐】喝酒变傻计算器，酒神来算一算何时会变傻
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/OZej1RiIpywC3NrFvuwFKA
@@ -18576,7 +18576,7 @@ Reference list（参考文献列表）
 
 〔图 3〕
 
-## 【tau专题】血检p-tau217永远无法反应脑内tau蛋白真实情况 原创
+## 【tau专题】血检p-tau217永远无法反应脑内tau蛋白真实情况
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/FWHl4_Q8xZWG7gRSQV5wvg
@@ -18726,7 +18726,7 @@ tau PET
 
 〔图 2〕
 
-## 【tau专题】六种病理tau横截面模拟结构、聚集四步流程 原创
+## 【tau专题】六种病理tau横截面模拟结构、聚集四步流程
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/2nlZlpkVl6lxAeocMdxtdQ
@@ -18884,7 +18884,7 @@ DS-tau（唐氏综合征）
 
 〔图 2〕
 
-## 【tau专题】3R-tau/4R-tau有不同出现时间、不同聚集和成核速率、不同空间分布，但是同时存在于纤维丝中 原创
+## 【tau专题】3R-tau/4R-tau有不同出现时间、不同聚集和成核速率、不同空间分布，但是同时存在于纤维丝中
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/7O6YBuPA61AOfRisxtpuZQ
@@ -19044,7 +19044,7 @@ PSP、CBD、GGT
 
 〔图 2〕
 
-## 【tau专题】解离→回形针→LLPS→成核→寡聚→螺旋→缠结，病理tau蛋白七步成“织” 原创
+## 【tau专题】解离→回形针→LLPS→成核→寡聚→螺旋→缠结，病理tau蛋白七步成“织”
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/CAeCdmnxrtpCUBswqpzMrQ
@@ -19188,7 +19188,7 @@ PHF（扭转）与SF（直）并存
 
 〔图 2〕
 
-## 【tau专题】tau蛋白其中多聚体形状如何形成和维持 原创
+## 【tau专题】tau蛋白其中多聚体形状如何形成和维持
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/yoUcdMnTzXCQGQiVyE2TrQ
@@ -19322,7 +19322,7 @@ PHF原丝几何角度变体
 
 〔图 2〕
 
-## 【tau专题】tau蛋白有哪些冷知识，N端没闲着，在微管上被切割，掉落后不致病 原创
+## 【tau专题】tau蛋白有哪些冷知识，N端没闲着，在微管上被切割，掉落后不致病
 
 - 日期：2026-04-30
 - 原文：https://mp.weixin.qq.com/s/QXyR7g-dNLv7rk9xMIA30A

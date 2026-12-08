@@ -278,7 +278,7 @@ AA001 的价值在于提出了一个不同的问题：免疫治疗失败，可�
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## 维生素D防AD：观察数据说降四成，四项随机试验全部落空 原创
+## 维生素D防AD：观察数据说降四成，四项随机试验全部落空
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/kEitn--3SuFp475kDZpD9g
@@ -600,7 +600,7 @@ Vida Ventures 领投，说明机构愿意为"机制清晰、适应症聚焦、�
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## Nature子刊：小胶质把 tau 单体吞进去，十五分钟后又吐了出来 原创
+## Nature子刊：小胶质把 tau 单体吞进去，十五分钟后又吐了出来
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/07AHm-4qEpXxNhOOKCC3dA
@@ -654,7 +654,7 @@ AD, Tau（tau 蛋白）, Microglia（小胶质细胞）, LRP1, Heparan Sulfate P
 
 〔图 4〕
 
-## 中大附一：MemTrax 数字筛查工具对阿尔茨海默病与帕金森病轻度认知障碍的验证 原创
+## 中大附一：MemTrax 数字筛查工具对阿尔茨海默病与帕金森病轻度认知障碍的验证
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/lsmuTRN5cMZ0luy1gPAVmw
@@ -708,7 +708,7 @@ AD, Mild Cognitive Impairment（轻度认知障碍）, Digital Cognitive Screeni
 
 〔图 4〕
 
-## 同一个 TREM2，在 AD 里只踩刹车，到了胶质瘤刹车油门一起踩 原创
+## 同一个 TREM2，在 AD 里只踩刹车，到了胶质瘤刹车油门一起踩
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/W13DEWpem_HyNQTkAnhm2Q
@@ -762,7 +762,7 @@ AD, TREM2（髓样细胞触发受体 2）, Glioma（胶质瘤）, Microglia（�
 
 〔图 4〕
 
-## 尾状核里的 AD 病理是另一副样子 原创
+## 尾状核里的 AD 病理是另一副样子
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/-8jRQLz00JNDt9rOcw-wNg
@@ -820,7 +820,7 @@ AD, Caudate Nucleus（尾状核）, Single-Nucleus RNA Sequencing（单核 RNA �
 
 〔图 4〕
 
-## 刘军教授团队：中国真实世界队列中仑卡奈单抗治疗血浆蛋白组变化 原创
+## 刘军教授团队：中国真实世界队列中仑卡奈单抗治疗血浆蛋白组变化
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/_ostw0HqUCdAD67Zh5l0BQ
@@ -882,7 +882,7 @@ AD, Lecanemab（仑卡奈单抗）, p-tau217（磷酸化 tau217）, Plasma Prote
 
 〔图 5〕
 
-## tau 使腹侧被盖区多巴胺神经元内在过度兴奋，却无法维持爆发式放电 原创
+## tau 使腹侧被盖区多巴胺神经元内在过度兴奋，却无法维持爆发式放电
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/TL_Amy_3Gkl5_btQhIo3YQ
@@ -940,7 +940,7 @@ AD, Ventral Tegmental Area（腹侧被盖区）, Dopamine Neuron（多巴胺神�
 
 〔图 4〕
 
-## tau泛素化与缠结相关，可作为治疗靶点 原创
+## tau泛素化与缠结相关，可作为治疗靶点
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/jH1_MS2ntmFVZGsRlnfrzw
@@ -998,7 +998,7 @@ AD, Tau（tau 蛋白）, Ubiquitination（泛素化）, Phosphorylation（磷酸
 
 〔图 4〕
 
-## 南亚人群中血液pTau217双阈值确定 原创
+## 南亚人群中血液pTau217双阈值确定
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/qB8Wx9G1yxEzjt_PnJNjZA
@@ -1056,7 +1056,7 @@ AD, p-tau217（磷酸化 tau 217）, Neurofilament Light（神经丝轻链）, F
 
 〔图 4〕
 
-## Nature Communications：四家eMTBR-tau243 用于AD分期和预后标志物，罗氏、礼来、C2N等参与 原创
+## Nature Communications：四家eMTBR-tau243 用于AD分期和预后标志物，罗氏、礼来、C2N等参与
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/ikpx_9ZPdmM5Zsh3OZLrrw
@@ -1114,7 +1114,7 @@ AD, eMTBR-tau243（内源性切割微管结合区 tau243）, p-tau205（苏氨�
 
 〔图 4〕
 
-## 首医：嗜麦芽窄食单胞菌反应减轻线虫模型 Aβ 聚集 原创
+## 首医：嗜麦芽窄食单胞菌反应减轻线虫模型 Aβ 聚集
 
 - 日期：2026-12-01
 - 原文：https://mp.weixin.qq.com/s/eReApBq4wmsBilx0rVDIMg
@@ -1172,7 +1172,7 @@ AD, Stenotrophomonas maltophilia（嗜麦芽窄食单胞菌）, Caenorhabditis e
 
 〔图 4〕
 
-## 北京化工：手性材料识别与抑制Aβ 聚集，D 型比 L 型更管用 原创
+## 北京化工：手性材料识别与抑制Aβ 聚集，D 型比 L 型更管用
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/e5_MmABa3qCAl1HtQNxIQg
@@ -1230,7 +1230,7 @@ AD, Chirality（手性）, Amyloid-β Aggregation（Aβ 聚集）, Conformation 
 
 〔图 4〕
 
-## 外囊泡与AD中国发文 741 篇排第二，前十单位中国占四席 原创
+## 外囊泡与AD中国发文 741 篇排第二，前十单位中国占四席
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/gIs4duTvOOva2QnJ92Kocw
@@ -1470,7 +1470,7 @@ NLRP3 属于第三类——不改病理蛋白，改的是病理造成的环境�
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## Nature子刊：Aβ聚集路上有两类毒中间体，只有一类会变成斑块 原创
+## Nature子刊：Aβ聚集路上有两类毒中间体，只有一类会变成斑块
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/JQUFnczX7veE-Oot8C7i8w
@@ -1528,7 +1528,7 @@ AD, Aβ Intermediate（Aβ 中间体）, Single-Aggregate Assay（单聚集体�
 
 〔图 4〕
 
-## 这个动物模型牛：只打一针 AAV，两个月后小鼠海马就长出 tau 缠结 原创
+## 这个动物模型牛：只打一针 AAV，两个月后小鼠海马就长出 tau 缠结
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/r7FI_XjI_aSoOjuSkLF-oQ
@@ -1586,7 +1586,7 @@ AD, Tau Filament（tau 丝）, Cryo-EM（冷冻电镜）, AAV-PHP.eB（穿血脑
 
 〔图 4〕
 
-## Neuron：AD 小鼠全脑蛋白组图谱分析 原创
+## Neuron：AD 小鼠全脑蛋白组图谱分析
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/sxSx1LtE0qUhvx4GM2f10Q
@@ -1644,7 +1644,7 @@ AD, Proteomics（蛋白组学）, Cell-type Resolution（细胞类型分辨）, 
 
 〔图 4〕
 
-## 淀粉样阳性的记忆门诊人群里，28% 符合很可能脑淀粉样血管病标准 原创
+## 淀粉样阳性的记忆门诊人群里，28% 符合很可能脑淀粉样血管病标准
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/cXv9-m2_qsPuQyh8HmGK0g
@@ -1702,7 +1702,7 @@ AD, Cerebral Amyloid Angiopathy（脑淀粉样血管病）, Boston Criteria（�
 
 〔图 4〕
 
-## 巨噬细胞按昼夜节律清除淀粉样蛋白并调控血管病理 原创
+## 巨噬细胞按昼夜节律清除淀粉样蛋白并调控血管病理
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/B8S7UnO4a3O7LehV78evmA
@@ -1760,7 +1760,7 @@ AD, Border-Associated Macrophages（边界相关巨噬细胞）, Circadian Rhyth
 
 〔图 4〕
 
-## 深圳先进院等：不加酶也不加氧化剂，Aβ 纤维放六十天自己交联出了二聚体 原创
+## 深圳先进院等：不加酶也不加氧化剂，Aβ 纤维放六十天自己交联出了二聚体
 
 - 日期：2026-12-02
 - 原文：https://mp.weixin.qq.com/s/m63G67y6nnJNKXoZeMUbdw
@@ -1818,7 +1818,7 @@ AD, Amyloid β（β-淀粉样蛋白）, Dimer（二聚体）, Isopeptide Bond（
 
 〔图 4〕
 
-## 中国医科大：海马PTEN通过双AKT通路调控GPX4抑制AD神经元铁死亡 原创
+## 中国医科大：海马PTEN通过双AKT通路调控GPX4抑制AD神经元铁死亡
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/fan1iA1UoPlgxN13eaqhGQ
@@ -1862,7 +1862,7 @@ AD，ferroptosis（铁死亡），GPX4（谷胱甘肽过氧化物酶4），Nrf2�
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 激光捕获显微切割分离纯缠结神经元完成定量质谱分析Aβ缠结蛋白质组对比研究 原创
+## 激光捕获显微切割分离纯缠结神经元完成定量质谱分析Aβ缠结蛋白质组对比研究
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/z5IpKjnrn-hyZ_f67rvDGA
@@ -1906,7 +1906,7 @@ AD，tau（微管相关蛋白tau），Aβ（β淀粉样蛋白），neurofibrilla
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 溶酶体功能紊乱通过MITF/TFE塑造疾病相关小胶质细胞转录表观特征 原创
+## 溶酶体功能紊乱通过MITF/TFE塑造疾病相关小胶质细胞转录表观特征
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/yFwi43P5QXlXUGz2KcyqwQ
@@ -1948,7 +1948,7 @@ AD，microglia（小胶质细胞），lysosomal dysfunction（溶酶体功能障
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## DNMT3a稳态是改善AD小鼠认知的必需条件 原创
+## DNMT3a稳态是改善AD小鼠认知的必需条件
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/DbdzXZEixxpzRn-2hmXizg
@@ -2468,7 +2468,7 @@ ONO-2020 给了一个现实样本：总体未达、亚组达标的情况下，�
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## Neuron：星形胶质细胞自己不吃突触，只分泌 MFG-E8 招呼小胶质细胞来 原创
+## Neuron：星形胶质细胞自己不吃突触，只分泌 MFG-E8 招呼小胶质细胞来
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/4MeMCwlMB7mGyKsuh8_W1Q
@@ -2530,7 +2530,7 @@ AD, MFG-E8（乳脂球表皮生长因子 8）, Astrocyte（星形胶质细胞）
 
 〔图 4〕
 
-## 刚报道低剂量放疗治AD临床失败，这又来一个有效的：看来投稿之前也没料到 原创
+## 刚报道低剂量放疗治AD临床失败，这又来一个有效的：看来投稿之前也没料到
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/U2zimIGTMvzRfjfFeYp0jg
@@ -2580,7 +2580,7 @@ AD, Radiotherapy（放射治疗）, Whole-Brain Irradiation（全脑照射）, A
 
 〔图 2〕
 
-## JAMA：过去18 个月里 AD 血液检测的开单暴涨，p-tau和Aβ谁开的多？ 原创
+## JAMA：过去18 个月里 AD 血液检测的开单暴涨，p-tau和Aβ谁开的多？
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/ccUW8MxRDInXLxmpgHBn0w
@@ -2634,7 +2634,7 @@ AD, BBM（血液标志物）, p-tau217（磷酸化 tau 217）, Amyloid（淀粉�
 
 〔图 2〕
 
-## Aβ 越多脑电越慢：阿尔茨海默病连续谱症状期脑电生理改变与 Aβ、tau 病理 原创
+## Aβ 越多脑电越慢：阿尔茨海默病连续谱症状期脑电生理改变与 Aβ、tau 病理
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/z-c2uN5uRhchN5Fgufp8Zg
@@ -2688,7 +2688,7 @@ AD, Resting-State EEG（静息态脑电）, Theta Power（theta 功率）, Beta 
 
 〔图 4〕
 
-## 3.3 Å 的一个界面，把血脑屏障撬开一条缝，实现可逆BBB透过性调节 原创
+## 3.3 Å 的一个界面，把血脑屏障撬开一条缝，实现可逆BBB透过性调节
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/IpnGx1JkjlBeIL_xQaQV-A
@@ -2742,7 +2742,7 @@ AD, Blood-Brain Barrier（血脑屏障）, Nanobody（纳米抗体）, JAM-1（�
 
 〔图 4〕
 
-## 生成式模型把单核与空间转录组对齐后，可推演 AD 进展中的基因表达 原创
+## 生成式模型把单核与空间转录组对齐后，可推演 AD 进展中的基因表达
 
 - 日期：2026-12-03
 - 原文：https://mp.weixin.qq.com/s/jCVTX4hIJ0l_K0-JzSlxzA
@@ -2800,7 +2800,7 @@ AD, Generative Model（生成式模型）, Spatial Transcriptomics（空间转�
 
 〔图 4〕
 
-## JAMA子刊：79.9 万美国医保老人里，六成三年没做过一次年度健康访视 原创
+## JAMA子刊：79.9 万美国医保老人里，六成三年没做过一次年度健康访视
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/zpTmuIDAQ2TAy3BLuLpsHQ
@@ -2854,7 +2854,7 @@ AD, Annual Wellness Visit（年度健康访视）, Medicare（美国联邦医疗
 
 〔图 4〕
 
-## 宁波大学：多组学联合机器学习筛出 ACO2 作为 AD 氧化应激相关候选标志物 原创
+## 宁波大学：多组学联合机器学习筛出 ACO2 作为 AD 氧化应激相关候选标志物
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/10lKpKSvLIiAVFuRW8ADKg
@@ -2912,7 +2912,7 @@ AD, ACO2（乌头酸酶 2）, Oxidative Stress（氧化应激）, WGCNA（加权
 
 〔图 4〕
 
-## 山东中医药：涡虫泡 48 小时就能筛一批药，50 µM 氯化铝诱导涡虫模型 原创
+## 山东中医药：涡虫泡 48 小时就能筛一批药，50 µM 氯化铝诱导涡虫模型
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/KfISItXFzsVeg11UUMQT_w
@@ -3366,7 +3366,7 @@ Duma 团队在《Cytotherapy》发表了全球首例经脑室注射 Wnt 激活�
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## Nature Communications：阿尔茨海默病及相关痴呆人小脑的单核多组学图谱 原创
+## Nature Communications：阿尔茨海默病及相关痴呆人小脑的单核多组学图谱
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/rIqVu3rkwEtqRdvhWInZdw
@@ -3428,7 +3428,7 @@ AD, Cerebellum（小脑）, Multiome（单核多组学）, Granule（颗粒细�
 
 〔图 4〕
 
-## APOE 基督城突变、上帝保佑之人：Aβ 斑块多，tau 和 α-syn 却不聚集 原创
+## APOE 基督城突变、上帝保佑之人：Aβ 斑块多，tau 和 α-syn 却不聚集
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/pLuGfRcROwV-nROfvmsPiQ
@@ -3486,7 +3486,7 @@ AD, APOE Christchurch（APOE 基督城突变）, Alpha-Synuclein（α-突触核�
 
 〔图 4〕
 
-## 痴呆患者高学历诅咒：受教育越长寿命越短，丹麦 199 万人统计 原创
+## 痴呆患者高学历诅咒：受教育越长寿命越短，丹麦 199 万人统计
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/cmLjv7EpmkfOZUje0tjlcA
@@ -3540,7 +3540,7 @@ AD, Dementia（痴呆）, Education（教育程度）, Mortality（死亡率）,
 
 〔图 4〕
 
-## 记忆门诊轻度认知障碍患者血浆囊泡蛋白组反映 AD 病理改变 原创
+## 记忆门诊轻度认知障碍患者血浆囊泡蛋白组反映 AD 病理改变
 
 - 日期：2026-12-04
 - 原文：https://mp.weixin.qq.com/s/soIO_Dx1zGw5ydUF4x-rzA
@@ -4552,7 +4552,7 @@ p-tau217 站到了最前面，但别把名字当通行证
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## Neuron：颈部淋巴结清扫损害脑淋巴清除与突触蛋白稳态 原创
+## Neuron：颈部淋巴结清扫损害脑淋巴清除与突触蛋白稳态
 
 - 日期：2026-12-05
 - 原文：https://mp.weixin.qq.com/s/B52mPvUOpSSpKULQGG8SWQ
@@ -4608,7 +4608,7 @@ AD, lymphadenectomy（淋巴结清扫）, lymphatic clearance（淋巴清除）,
 
 〔图 4〕
 
-## 同样打仑卡奈单抗，体弱的老人认知多恶化 1.52 分，输液反应风险高 4.75 倍 原创
+## 同样打仑卡奈单抗，体弱的老人认知多恶化 1.52 分，输液反应风险高 4.75 倍
 
 - 日期：2026-12-05
 - 原文：https://mp.weixin.qq.com/s/_Zp6yax7JbLFaR3l2VKOKA
@@ -4662,7 +4662,7 @@ AD, Physical Frailty（身体衰弱）, Sarcopenia（肌少症）, Lecanemab（�
 
 〔图 4〕
 
-## YTHDF 蛋白调控 AD 脑基因特征 原创
+## YTHDF 蛋白调控 AD 脑基因特征
 
 - 日期：2026-12-05
 - 原文：https://mp.weixin.qq.com/s/aFdt2q5THxxNNpigVYnVFg
@@ -4718,7 +4718,7 @@ AD, YTHDF（YTH 结构域家族蛋白）, m6A（N6-甲基腺苷）, RNA binding 
 
 〔图 4〕
 
-## 兴奋抑制失衡连接Aβ、tau和病理到认知的传递 原创
+## 兴奋抑制失衡连接Aβ、tau和病理到认知的传递
 
 - 日期：2026-12-05
 - 原文：https://mp.weixin.qq.com/s/IM1ELFzGoQKNuqg5itLh_Q
@@ -4774,7 +4774,7 @@ AD, excitation-inhibition balance（兴奋-抑制平衡）, resting-state fMRI�
 
 〔图 4〕
 
-## 颜宁的成绩毋庸置疑，但到处挂名，不认疏漏，略输一阵 原创
+## 颜宁的成绩毋庸置疑，但到处挂名，不认疏漏，略输一阵
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/m6Ohe1DpPJkLx5MiigGWkg
@@ -4948,7 +4948,7 @@ CBD 两图的对照值三十三个一格不差
 
 〔图 10〕
 
-## Neurology：多种感染与阿尔茨海默病相关 原创
+## Neurology：多种感染与阿尔茨海默病相关
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/cB4KnxM1Ljls8WJh6gAqJQ
@@ -5002,7 +5002,7 @@ AD, infection（感染）, serology（血清学）, pathogen burden（病原负�
 
 〔图 4〕
 
-## 云南大学：穿血脑屏障的近红外探针检测三种脑损伤 原创
+## 云南大学：穿血脑屏障的近红外探针检测三种脑损伤
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/4cF7dW7LVu8o9FqcS_6hgA
@@ -5060,7 +5060,7 @@ AD, hydrogen peroxide（过氧化氢）, near-infrared fluorescent probe（近�
 
 〔图 5〕
 
-## 天津中医药，糖尿病的确诊时相与病程和老年人新发痴呆：一项前瞻性队列研究 原创
+## 天津中医药，糖尿病的确诊时相与病程和老年人新发痴呆：一项前瞻性队列研究
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/3U7JBBaZx6YuIksE0YQc_A
@@ -5362,7 +5362,7 @@ MCI转痴呆与五年死亡都高出四分之一
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## 华西+卡罗琳斯卡：糖吃的多，最高可导致认知障碍提升 23% 原创
+## 华西+卡罗琳斯卡：糖吃的多，最高可导致认知障碍提升 23%
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/rq-xv5Z7Yg5x5ygW1SQuRg
@@ -5416,7 +5416,7 @@ AD, Dietary Sugar（膳食糖）, Cognitive Disorders（认知障碍）, Sugar-s
 
 〔图 4〕
 
-## 39 项多域干预研究里 5 项连样本库都没有，标准不统一和资源浪费 原创
+## 39 项多域干预研究里 5 项连样本库都没有，标准不统一和资源浪费
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/eRgkddh4dncZl6clpUqM7w
@@ -5474,7 +5474,7 @@ AD, Biorepository（生物样本库）, World-Wide FINGERS（世界范围 FINGER
 
 〔图 4〕
 
-## 深大：HDAC7 不靠酶活，只当支架把 GSK3β 和 tau 绑在一起 原创
+## 深大：HDAC7 不靠酶活，只当支架把 GSK3β 和 tau 绑在一起
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/mgKhBYQornKPTBQRbknu_Q
@@ -5532,7 +5532,7 @@ AD, HDAC7（组蛋白去乙酰化酶 7）, GSK3（糖原合成酶激酶 3）, Ta
 
 〔图 4〕
 
-## 贵州医科大：天麻素联合多奈哌齐改善 AD 小鼠认知与线粒体功能 原创
+## 贵州医科大：天麻素联合多奈哌齐改善 AD 小鼠认知与线粒体功能
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/b185JWEsA-WLLfEq5s3dHw
@@ -5590,7 +5590,7 @@ AD, Gastrodin（天麻素）, Donepezil（多奈哌齐）, SIRT3（线粒体去�
 
 〔图 4〕
 
-## Neurology：血浆 p-tau217 水平可预测路易体病谱系患者的认知功能下降与痴呆转化 原创
+## Neurology：血浆 p-tau217 水平可预测路易体病谱系患者的认知功能下降与痴呆转化
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/amf5dDl7_pCnc1WfYRf-Eg
@@ -5648,7 +5648,7 @@ AD, p-tau217（磷酸化 tau217）, Lewy Body Disease（路易体病）, Plasma 
 
 〔图 4〕
 
-## 北京中医药：天麻在神经系统疾病中应用综述，至少说明了证据等级低 原创
+## 北京中医药：天麻在神经系统疾病中应用综述，至少说明了证据等级低
 
 - 日期：2026-12-06
 - 原文：https://mp.weixin.qq.com/s/Oy2EMOKpZpbKF_dN2kEtqw
@@ -5702,7 +5702,7 @@ AD, Gastrodia elata（天麻）, Gastrodin（天麻素）, Neuroinflammation（�
 
 〔图 3〕
 
-## 清华Nature子刊：SpatialZoomer框架——分析空间转录组的多尺度特征 原创
+## 清华Nature子刊：SpatialZoomer框架——分析空间转录组的多尺度特征
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/u20-4s7Twf2tVUNc5vnIvA
@@ -5756,7 +5756,7 @@ AD, spatial transcriptomics（空间转录组）, multi-scale analysis（多尺�
 
 〔图 4〕
 
-## 血浆 p-tau181 还可用于判断血管风险管理 原创
+## 血浆 p-tau181 还可用于判断血管风险管理
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/eo6UdmMzgwwB6L_CVUz9Qw
@@ -5806,7 +5806,7 @@ AD, p-tau181（磷酸化 tau181）, atherosclerotic cardiovascular disease（动
 
 〔图 3〕
 
-## 左乙拉西坦在兴奋性神经元 Vps35 缺失后恢复 GABA 能功能与网络稳态 原创
+## 左乙拉西坦在兴奋性神经元 Vps35 缺失后恢复 GABA 能功能与网络稳态
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/8GtEDiOvpm8bozTrIYcrlw
@@ -6106,7 +6106,7 @@ AI在数千份人脑样本里找出一组特征基因
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## Nature Communications：锁定二十四个与 Lewy 体病理相关的甲基化位点 原创
+## Nature Communications：锁定二十四个与 Lewy 体病理相关的甲基化位点
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/Q4qogVoGuPgGqy9KDdfvWw
@@ -6160,7 +6160,7 @@ AD, Lewy body pathology（Lewy 体病理）, DNA methylation（DNA 甲基化）,
 
 〔图 4〕
 
-## 中山三院：规律运动减轻认知损伤 原创
+## 中山三院：规律运动减轻认知损伤
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/zhECjz75wMfbKji_HoD1_w
@@ -6218,7 +6218,7 @@ AD, physical exercise（运动）, lipophagy（脂自噬）, lipid droplet（脂
 
 〔图 5〕
 
-## 安徽医科大：PEG链接人参皂苷 Rg1 改善小鼠认知 原创
+## 安徽医科大：PEG链接人参皂苷 Rg1 改善小鼠认知
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/ietOhYEU-dub5UinqeuCkA
@@ -6276,7 +6276,7 @@ AD, ginsenoside Rg1（人参皂苷 Rg1）, brain-targeted delivery（脑靶向�
 
 〔图 5〕
 
-## Nature Aging健康老龄化与 AD 研究的五项共识 原创
+## Nature Aging健康老龄化与 AD 研究的五项共识
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/gpF0aAuW5pE42H4Fk6j6jQ
@@ -6334,7 +6334,7 @@ AD, Exposome（暴露组）, Healthy Aging（健康老龄化）, Life Course（�
 
 〔图 4〕
 
-## 天坛：香豆雌酚经 INO80E 与 LACTB 双靶点干预阿尔茨海默病 原创
+## 天坛：香豆雌酚经 INO80E 与 LACTB 双靶点干预阿尔茨海默病
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/CqlAOzsgkpXQ5MTTSIUwqg
@@ -6392,7 +6392,7 @@ AD, Coumestrol（香豆雌酚）, Transcriptome-wide Association Study（转录�
 
 〔图 4〕
 
-## 老药氟哌噻吨经 AMPK 与 DRP1改善AD病理 原创
+## 老药氟哌噻吨经 AMPK 与 DRP1改善AD病理
 
 - 日期：2026-12-07
 - 原文：https://mp.weixin.qq.com/s/o0ngb8s1xmjSmw0GdyBHZg
@@ -6454,7 +6454,7 @@ AD, Mitophagy（线粒体自噬）, Endogenous Tagging（内源标记）, High-T
 
 〔图 4〕
 
-## 华西：以死亡风险训练的脑影像脑龄加速与痴呆发病的性别特异性关联 原创
+## 华西：以死亡风险训练的脑影像脑龄加速与痴呆发病的性别特异性关联
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/wUc9d-JGhz6WbsUknS8u2Q
@@ -6520,7 +6520,7 @@ AD,brain age acceleration（脑龄加速）,mortality（死亡风险）,MRI（�
 
 〔图 5〕
 
-## 消费级相机加双光源的断面荧光成像可量化小鼠全脑报告基因表达 原创
+## 消费级相机加双光源的断面荧光成像可量化小鼠全脑报告基因表达
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/ipHlkX92mkM8_STpGsFV5w
@@ -6636,7 +6636,7 @@ TREM2 在 AD 领域并不陌生，它的罕见变异是已知的强风险因素�
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## pTau217 阳性老年人的早期功能影像改变 原创
+## pTau217 阳性老年人的早期功能影像改变
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/hgngdg2k27x6eNb6kb6UwA
@@ -6902,7 +6902,7 @@ Hodes 在博客中说明，这份战略规划参考了 NIA 工作组的指导，
 
 [2]https://ad-research-hub.github.io/cognimap/
 
-## 温附二等：血浆 C16 神经酰胺升高关联认知下降与 p-Tau181 原创
+## 温附二等：血浆 C16 神经酰胺升高关联认知下降与 p-Tau181
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/nvFS46g-vdChwDw3E9h59w
@@ -6964,7 +6964,7 @@ AD, C16-ceramide（C16 神经酰胺）, GRAP2（GRB2 相关接头蛋白 2）, PP
 
 〔图 4〕
 
-## 上海科大：星形胶质 Hopx 下调削弱小鼠脑内 Aβ 清除，并推动亚群向致毒型偏移 原创
+## 上海科大：星形胶质 Hopx 下调削弱小鼠脑内 Aβ 清除，并推动亚群向致毒型偏移
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/RjjA5N8bCikaIBGIwM1hqw
@@ -7030,7 +7030,7 @@ AD,Hopx（同源域蛋白 X）,astrocyte（星形胶质细胞）,Aβ clearance�
 
 〔图 5〕
 
-## 王延江团队：APOE4 携带者单核细胞淀粉样蛋白摄取缺陷及其转录组重编程特征 原创
+## 王延江团队：APOE4 携带者单核细胞淀粉样蛋白摄取缺陷及其转录组重编程特征
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/I3QXK5OuC4nSaNZljb4vew
@@ -7088,7 +7088,7 @@ AD, APOE4（载脂蛋白 E ε4 等位基因）, Monocyte（单核细胞）, Amyl
 
 〔图 4〕
 
-## 北大等：理论指导多组分运动改善养老院 MCI 老人认知与整体健康结局 原创
+## 北大等：理论指导多组分运动改善养老院 MCI 老人认知与整体健康结局
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/8oErBdKAsyX_Z_6D5EUZzg
@@ -7146,7 +7146,7 @@ AD, Multicomponent Exercise（多组分运动）, Mild Cognitive Impairment（�
 
 〔图 4〕
 
-## 浙大+邵逸夫：灵敏度差 5000 倍，改的不是抗体，是发光分子离电极多远 原创
+## 浙大+邵逸夫：灵敏度差 5000 倍，改的不是抗体，是发光分子离电极多远
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/QEZ2g8wNzXcXrG3cgGK1bg
@@ -7204,7 +7204,7 @@ AD, Electrochemiluminescence（电化学发光）, Rolling Circle Amplification�
 
 〔图 4〕
 
-## 注射神经干细胞，使认知、Aβ40 沉积、星形胶质活化与蛋白谱上一致向好 原创
+## 注射神经干细胞，使认知、Aβ40 沉积、星形胶质活化与蛋白谱上一致向好
 
 - 日期：2026-12-08
 - 原文：https://mp.weixin.qq.com/s/9AeXUZPmeuXv8qetraXTUg
