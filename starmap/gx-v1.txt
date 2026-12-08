@@ -1,0 +1,344 @@
+# 卷一 诊断与法规（脑智图谱 CogniMap · 星图分卷）
+
+> 谁有证、测得准不准、能不能预测
+> 
+> 本卷 11 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 小胶质：数量≠状态（稳态→DAM→吞噬→清 99% 也不痴呆）
+
+##### 8 机制链条：一个突触如何被自身的补体—小胶质系统拆掉
+
+Braak 1991 的 83 例尸检里能分期的是缠结与神经毡细丝，淀粉样的分布与密度帮不上
+
+这一节回答的是「为什么 p-tau217 能反映早期病变」的生物学基础，也是机制图（AD探索_机制图解_突触丢失 5 步级联.pptx 与黑白双版对照）的底稿。完整讲稿见 附录C。
+8.1 起点：Braak 分期告诉我们病变从哪开始
+Braak & Braak 1991 在 83 例尸检脑（含痴呆与非痴呆）上同时观察淀粉样沉积与神经原纤维改变，结论有 2 条，第 2 条常被忽略：
+· 淀粉样沉积的分布与密度对分期帮助有限，神经炎性斑的分布在构筑区内和个体间都差异很大。
+· 真正能分期的是神经原纤维缠结 + 神经毡细丝，二者呈现特征性分布，据此分出6 期：Ⅰ–Ⅱ 经内嗅区（transentorhinal，Pre-α 层轻/重度改变）→ Ⅲ–Ⅳ 边缘系统（limbic，经内嗅区与内嗅皮层本部 Pre-α 层均受累，并轻度累及 Ammon 角第一区）→ Ⅴ–Ⅵ 新皮层（isocortical，几乎所有新皮层联络区被破坏）[S0106]。
+〔这里有个必须点出的细节〕神经毡细丝（neuropil threads）本身就是 Braak 分期的判据之一，不是后来才发现的附属现象。「突触前线先出问题」这件事，在 1991 年就被写进了分期标准。这为第 8.2 节的链条提供了病理学起点。
+〔必须分清〕Braak 分期描述的是胞体内的缠结（NFT）与突起内的细丝。而最早出问题的部位在突触，离胞体很远。这条链要讲的就是这段「胞体还没事、突触先坏」的过程。
+8.2 5 步链条：从 Aβ 沉积到突触丢失
+① 神经毡细丝形成 tau 是轴突内结合微管的蛋白。AD 早期，tau 在远端轴突和树突。也就是突触前线、离胞体最远的那一端，异常磷酸化并聚集，形成丝状沉积，即神经毡细丝（neuropil threads）。
+术语陷阱：神经毡细丝 ≠ 神经丝（neurofilament）。神经丝是细胞骨架中间丝蛋白，是另一套东西；血里的 NfL 测的是后者，不是 tau。这 2 个词在中文里只差一个字，但指向完全不同的生物标志物。写材料时务必写全称。
+② 微管塌陷 tau 正常功能是稳定微管。一旦 tau 被过度磷酸化并从微管上脱落，微管失去稳定、轴突运输中断，线粒体和受体运不到突触前末梢。这一步是「能量与物质断供」的开始。
+③ mPTP 异常开放，局部 ATP 崩盘线粒体运不过来 + 局部能量需求高，导致线粒体膜通透性转换孔（mPTP）异常开放，突触局部的 ATP 供应崩溃。突触变成一个「有结构但没电」的部件。
+④ tau 错位到突触后致密区，搅乱 NMDA 信号 tau 在树突侧异常分布，进入突触后致密区（PSD），干扰 NMDA 受体下游信号。此时突触后侧的信号整合已经不正常。
+⑤ 突触前囊泡释放失效，补体标记，小胶质吞噬囊泡释放跟着坏，突触功能彻底丧失。接着补体 C1q / C3 把「坏突触」标记出来，小胶质细胞通过补体受体把它们当垃圾吃掉。
+补体依赖的突触修剪有 2 篇奠基文献，注意分工别记混：
+· Stevens 等 2007（Cell）：出生后神经元在未成熟星形胶质细胞诱导下表达 C1q （经典补体级联的起始蛋白），并定位于出生后 CNS 与视网膜的突触； C1q 或 C3 缺失小鼠出现突触消除的持续缺陷（视网膜膝状体投射的解剖精修失败、外侧膝状体神经元保留过多视网膜支配）。该研究提出的模型是「不需要的突触被补体标记以便清除」，并推测这一过程在神经退行性疾病中可能被异常再激活 [S0107]。
+· Hong 等 2016（Science）：在小鼠模型中证明补体与小胶质介导 AD 早期突触丢失。 C1q 在明显斑块沉积之前即升高并与突触结合；抑制 C1q、C3 或小胶质补体受体 CR3，可减少吞噬性小胶质数量、减轻早期突触丢失；C1q 是可溶性 Aβ 寡聚体对突触与海马 LTP 产生毒性作用的必要条件；成体小胶质在可溶性 Aβ 寡聚体作用下以 CR3 依赖方式吞噬突触材料 [S0108]。
+〔分工要点〕C3/CR3 介导小胶质吞噬这一步是 Hong 2016 的结论，不是 Stevens 2007 的。 Stevens 2007 讲的是「补体在发育期标记不需要的突触、C1q/C3 缺失导致消除缺陷」，机制落点在补体标记；把 CR3 吞噬算到 2007 那篇头上，是把 2 篇的贡献混在一起了。（本条是回原文核对时改正的错误，原件写作「Stevens 2007 证明 C3 通过 CR3 介导小胶质吞噬」，已按摘要更正。）
+〔我方推断 †〕合起来看：突触丢失独立于神经元死亡，且可被补体通路调控，并且发生在疾病很早期。这解释了为什么血液 p-tau217 在 MCI 甚至临床前期就升高，它反映的可能是这段早期突触病理，而不是「神经元已经死了多少」。「反映的是突触病理」这一层是推断，2 篇文献本身没有直接测 p-tau217。
+8.3 抗 tau 治疗落在 MCI 窗口的原因：此时神经元尚未大量死亡
+把上面 5 步按时间排开就能看出来：
+· 步骤 ①②③ 发生在胞体尚未形成缠结时，此时突触还能被保住；
+· 步骤 ④⑤ 一旦走到补体标记与小胶质吞噬，突触是被清除的，不是被修复的；
+· 等到 Braak Ⅴ–Ⅵ（新皮层胞体缠结满布）[S0106]，可挽救的突触已经不剩多少。
+所以抗 tau 抗体的有效窗口在 MCI（甚至临床前期），而不是等到痴呆期。这也正是 p-tau217 作为入组筛选标志物的价值所在：它能在结构性损伤不可逆之前把人分出来。
+〔标注〕8.3 这段的推论属我方推断（†），依据是 8.2 的机制证据与 Braak 分期的时间顺序；文献本身没有直接做「抗 tau 治疗窗口」的对照试验结论。对外引用时必须分开表述。
+8.4 与 NIA-AA 生物学定义的关系
+NIA-AA Research Framework（Jack 等 2018）把 AD 定义为生物学概念，用 Aβ（A）、tau（T）、神经变性（N）3 个维度做 AT(N) 分组，不再要求必须有临床症状 [S0109]。这是本档案用「生物学定义」而不是「临床诊断」作为讨论框架的依据：血液 p-tau217 测的是 T 这一维，可以在症状出现前就分类。
+
+〔引用〕S0106、S0107、S0108、S0109
+
+#### 星座 · 检测的三条轴（诊断 A/T→分期 Core1/2 与 Centiloid→监测 NfL/GFAP/p-tau 速率）
+
+##### 0 这份档案的 3 种读法与各自的入口
+
+怎么用这份档案
+
+〔溯源〕➖　本节是使用说明，不引文献。表里指向的 3 个位置（sources/编号对照表.md、附录A、附录B）都是本仓库内的文件，可直接打开核对，不需要外部来源。
+3 种读法，对应 3 种目的：
+| 你要做什么 | 读哪里 |
+| 了解「p-tau217 血液检测现在到什么程度」 | 第 5、6、7 节 |
+| 核对「某个数字是从哪篇文献的哪句话来的」 | 先查 sources/编号对照表.md 找到 S 号，再到 附录A/B 找该 S 号对应的原表行 |
+| 往下做（写文章、做 PPT、回答客户问题） | 第 3 节（分级规则）+ 第 9 节（口径）+ 第 10 节（哪些话不能说） |
+档案里所有带 [Sxxxx] 的地方都可回溯。 没带编号的句子，是我对已核实事实的组织性陈述（例如「这 3 个数字方向一致」），不构成新的证据主张。凡属我方推断，标 †。
+
+##### 1 本卷回答的问题与不作答的边界
+
+问题与边界
+
+〔溯源〕➖　本节是本卷的范围声明，不引文献。3 个子问题分别落在第 5 节（谁有证，依据是注册批件）、第 6 节（测得准不准，依据是效能数据）、第 7 节（能不能预测，依据是纵向随访）；「不做什么」4 条是写作口径，不是文献结论。
+1.1 主问题：p-tau217 血检现在到什么程度
+血液 p-tau217 能不能替代 PET/CSF 做 AD 的生物学定义？落到产业上，拆成 3 个可验证的子问题：
+· 谁有证，NMPA / FDA / CE 各自批了哪些血液 p-tau217 试剂，什么类别，什么时间。
+· 测得准不准，同一诊断分组（AD vs 对照、MCI、SCD、PD、DLB 等）下各自的 AUC / 灵敏度 / 特异度 / PPV 是多少，样本量与分组如何。
+· 能不能预测，纵向随访里，基线 p-tau217 对「转化」的预测能力（时程、AUC、PPV）。
+1.2 边界（明确不做）
+· 不评价治疗。仑卡奈单抗、多奈单抗的疗效证据不在本档案范围；只在「治疗筛选场景的 PPV」这一处被引用，因为 PPV 随用药人群患病率变化。
+· 不做荟萃分析。任务二里的「合并」是同口径分层相加，不是效应量合并。任何形如「合并 AUC = 0.93」的表述都必须带「加权/算术相加，非荟萃」的限定。
+· 不给临床建议。切点、灰区、复检策略只复述原文，不推荐。
+· 不比较绝对浓度。各厂家无国际参考品，浓度与切点不可跨厂家移植。
+1.3 这个题目值得长期跟踪的 3 条理由
+p-tau217 是第一个在多国、多队列、多平台上反复达到 AUC 0.90 以上的血液标志物，也是第一个真正进入监管批准阶段的血检（Fujirebio 的 Lumipulse G pTau 217/β-Amyloid 1-42 Plasma Ratio 于 2025-05 获 FDA 510(k) 清关，K242706）[S0096]。同时，中国 NMPA 在 2024–2026 年间批了 14 张 p-tau217 相关注册证 [S0001–S0014]，但有证不等于有数据。这一点是产业界最常被混淆的地方，也是本档案反复要拆开的结。
+
+〔引用〕S0096、S0014
+
+##### 2 语料范围与检索方法
+
+语料与检索
+
+〔溯源〕➖　本节记录检索过程与取数口径（检索式、命中数、筛选规则、摘要存档路径），不引文献，也不构成任何证据主张。这一节的用途是让第 5–7 节的每个数字都能被追到一篇具体的摘要。
+2.1 检索过程（可复现）
+| 项 | 内容 |
+| 数据库 | PubMed（E-utilities：esearch / efetch） |
+| 检索式 | 18 组主检索式 + 7 组补充检索式，另有针对科美、Quanterix 的定向核查 |
+| 候选量 | 753 篇 |
+| 筛选 | 逐条读摘要，只保留「摘要明确写出该厂家 p-tau217 试剂」的原始研究（2020 年后、同行评议优先） |
+| 最终 | 52 篇纳入主数据（对应 89 条记录），33 篇附注（有信息量但不进主表） |
+| 检索截止 | 2026-10-24 |
+| 摘要存档 | raw/abstracts/<PMID>.txt，现存 105 个文件 |
+2.2 信息粒度：89 条记录里的数字多取自摘要，不是全文
+89 条记录里的数字，绝大多数取自 PubMed 摘要，不是全文。只有 3 篇为确定试剂厂家查过 PMC 全文方法学（PMID 37013174、37078495、37653254）。这个取数口径有一个直接后果：
+· 摘要没报的指标一律留空，全表 322 个空值，没有做任何插值或推算。
+· 部分关键信息（如纵向预测是否用时间依赖 AUC）摘要根本不交代，只能标「原文未说明」，不能猜。参见第 7 节。
+〔修订提示〕这条限制应当读成使用前提，而非缺陷说明。任何从本档案引出的数字，都要能接受「它可能只是摘要里的一个点估计」这个前提。
+2.3 后续可深挖的语料
+2 个 ima 知识库合计约 7.3 0 篇 AD 文献全文（155 GB）：
+· 阿尔茨海默病文献库 ima_kb_h7nVkzad（26504 条 / 80 GB），其中「3 公众号已解读文献」文件夹有 2198 篇 PDF 原文
+· 阿尔茨海默病历史文献库 ima_kb_PnSszk3b（46973 条 / 75 GB）
+本档案目前的 52 篇只是这个语料池的一个切片。凡遇到「摘要没说、需要全文」的场合，应先去这 2 个库里找 PDF，而不是换一篇论文替代。
+
+##### 3 来源分级与登记制度（摘要）
+
+6 级分级是自定约定、学界没有这套分类；L1 只能撑「某产品某日取得某证」，绝不能撑任何效能数值
+
+〔溯源〕➖　本节是本档案内部的登记规则，完整版在 memory/00_规则.md，不引文献。6 级分级属我方自定的约定，学术界没有这套通行分类；定它的目的是让「哪句话能用哪种证据撑」可执行。
+完整规则见 memory/00_规则.md。这里只留判断时要用的部分。
+3.1 6 级来源分级与各自的引用规则
+| 级别 | 是什么 | 能单独支撑什么 | 绝不能用来支撑什么 |
+| L1 | 法定注册与批准（NMPA 证号、FDA K 号、CE） | 「某产品在某辖区某日取得某证」这类状态性事实 | 任何效能数值（AUC/Se/Sp/PPV） |
+| L2 | 同行评议原始研究 | 单个研究的效能数值、队列特征、方法学结论 | 「已被证实」这类总结论（除非 ≥2 篇独立研究同向） |
+| L3 | 指南、共识、标准、权威框架、注册产品 IFU | 「应该如何报告」这类规范性主张；IFU 的性能范围（须标「厂商声明」） | 独立效能证据 |
+| L4 | 2 次加工：综述、会议摘要、厂商白皮书/官网、新闻稿 | 仅背景与现状 | 具体效能数值；不得与 L2 并列计数 |
+| L5 | 弱证据：预印本、媒体 | 预印本可引但须标「未经同行评议」 | 单独支撑任何结论 |
+| L0 | 我方推断 | 无 | 不得作为唯一支撑，须与 L1–L3 并列，正文带 † |
+3.2 3 条已经在用的硬规则
+规则一：证号与效能必须分开引。「科美有证」引 L1（沪械注准20262400149，[S0011]）；「科美 AUC 0.92」引 L2（对应研究）。把两者写成一句话（「科美获证，AUC 0.92」）会让读者以为是 NMPA 审评过 0.92， NMPA Ⅱ类证不审临床效能，这是错的。
+规则二：厂商页只引信息，不引结论。 S0102（科美产品页）与 S0011（科美注册证）指向同一张证。获证陈述只引 S0011， S0102 只在需要「光激化学发光 LiCA 平台」这类产品信息时引。同现象见 S0101/S0013（英诺特）、 S0105/S0004（宇测）。
+规则三：编号只追加，不复用。 S 号绑 id_key（pmid: / doi: / nmpa:<证号> / fda:510k: / web:<归一化URL>），不绑顺序。新号取 sources/alloc_log.tsv 的 max(seq)+1，作废号记入 sources/void_ledger.tsv 永不补发。
+
+〔引用〕S0011、S0102、S0101、S0105
+
+##### 4 平台辨析：本档案最容易出错的地方
+
+Simoa 是 Quanterix 的平台不是厂家，ALZpath、Janssen、Lilly 部分试剂都跑在它上面；能同时排除人群与金标准差异的头对头只有 2 项
+
+〔溯源〕✔　本节的平台归属逐条取自 附录A 的「平台」列：52 篇纳入文献里，每一格都在摘要或方法学段写明了自己用的是哪个平台、抗体来自哪里，本节只做归类，不引入新事实。能同时排除人群差异与金标准差异的头对头证据有 2 项：10 种检测同队列比较 [S0020]、9 种检测同批血样比较 [S0054]；跨平台互换性的直接验证见 [S0060]；国产全自动化学发光的分析性能见 [S0052]。7 类的分组方式是我方归类〔L0〕，不是任何一篇文献的分类表；「不得跨平台合并」这条限制来自 [S0020] 与 [S0054] 的实测差异，不是推论。
+先把一个概念钉死：Simoa 是 Quanterix 的检测平台，不是厂家。 ALZpath、Janssen、Lilly 的部分试剂都在 Simoa 上跑；把它们当成「Simoa 厂家的试剂」会算错厂家数。
+| 平台 | 性质 | 谁在上面跑 | 能否跨平台合并效能 |
+| Simoa（HD-X / HD-1） | Quanterix 的单分子阵列平台 | Quanterix 自有盒、ALZpath 抗体自建、Janssen、Lilly（部分） | 同平台内也要看抗体来源，不能一概合并 |
+| 化学发光（CLEIA / ECLIA / LiCA） | 全自动化学发光 | Fujirebio（Lumipulse G）、Roche（Elecsys）、科美（LiCA 光激化学发光） | 不同发光体系不可合并 |
+| 质谱（LC-MS/MS） | 靶向定量 | C2N（PrecivityAD2，%p-tau217 + APS2 算法）、WashU | 与免疫法原理不同，只可同批样本头对头比 |
+| 流式荧光（CBA） | 多指标同管 | 赛基（Aβ1-42/Aβ1-40/p-Tau181/p-Tau217 联合检测） | 不可与单项 p-tau217 直接比 |
+| NULISA | Alamar 的核酸连接免疫夹心 | Alamar（BD-pTau217） | 不可与 Simoa 合并 |
+| 国产自研单分子 | 各厂自建 | 彩科（Lychix）、格物致和（iomicsBio）、宇测（AstraBio SMID） | 同为「单分子免疫」但不是 Simoa，严禁并入 Simoa 组 |
+最后一行是实践中最常见的错误：「单分子免疫」是方法学描述，「Simoa」是具体平台商标。两者不能互换。本档案里凡是提到 Simoa 的地方，都指 Quanterix 平台。
+〔已核实〕Simoa 组共 20 条：Quanterix 13（一条 CLEAR-AD 自有盒 + 12 条用 ALZpath 抗体在 HD-X 上自建）、Janssen 6、Lilly 1。国产自研单分子另计 6 条（彩科 / 格物致和 / 宇测）。依据：附录A 的「Simoa 平台数据」表与「T1-明细长表」，逐条带平台字段。
+
+〔引用〕S0020、S0054、S0060、S0052
+
+##### 5 法规分布：审批路径与证件类型
+
+法规地图
+
+5.1 NMPA 侧：14 张注册证分布在 12 家企业
+均为Ⅱ类医疗器械，由省局发证（不是国家局 3 类）。这是理解中国 p-tau217 格局的第一个关键： Ⅱ类意味着不需要多中心临床试验审批，也意味着证号不代表效能经过审评。
+| S 号 | 证号 | 注册人 | 备注 |
+| S0001 | 粤械注准20262400411 | 广东唯实生物技术 | |
+| S0002 | 皖械注准20262400153 | 安徽慧众同康生物科技 | |
+| S0003 | 冀械注准20252400228 | 优抵生物技术（石家庄） | |
+| S0004 | 苏械注准20262400803 | 苏州宇测生物科技 | 宇测第 1 张 |
+| S0005 | 湘械注准20242400296 | 湖南诺唯赞医疗科技 | 诺唯赞第 1 张 |
+| S0006 | 湘械注准20252400780 | 湖南诺唯赞医疗科技 | 诺唯赞第 2 张 |
+| S0007 | 粤械注准20262400455 | 深圳伯杰医疗科技 | |
+| S0008 | 湘械注准20262400163 | 湖南永和阳光生物科技 | |
+| S0009 | 赣械注准20262400153 | 江西彩科生物科技 | |
+| S0010 | 粤械注准20262400546 | 深圳市光与生物科技 | |
+| S0011 | 沪械注准20262400149 | 科美博阳诊断技术（上海） | |
+| S0012 | 湘械注准20262400221 | 湖南超亟检测技术 | |
+| S0013 | 京械注准20262400321 | 北京英诺特生物技术 | |
+| S0014 | 渝械注准20252400299 | 重庆宇测生物科技 | 宇测第 2 张 |
+14 张证 / 12 家：诺唯赞（S0005、S0006）与宇测（S0004、S0014）各 2 张。
+5.2 FDA 侧：一项认定，来自 Fujirebio
+Lumipulse G pTau 217/β-Amyloid 1-42 Plasma Ratio，K242706，2025-05-16 510(k) 清关 [S0096]。适用人群：50 岁及以上、专科机构、有认知衰退症状者。双切点策略： ≤0.00370 判阴性、≥0.00738 判阳性、之间为不确定区（约 20%）。验证 n=499，PPV 92%、NPV 97% （〔注意〕这 2 个数出自 FDA 新闻稿，属 L1 文件内的厂商提交数据，引用时须标「厂商提交」，不能当作独立研究结论）。
+5.3 CE：本档案没有逐条核验
+现状：只有厂商口径称「已获 CE」，未在 EUDAMED 逐条查证。因此本档案不把任何「已获 CE」当作已核实事实。 需要用时，写「厂商称已获 CE，未核」。这属于第 10 节「未核实清单」，不是可以模糊处理的地方。
+5.4 2 家：有证号，但只有厂商公告，已降级
+| S 号 | 证号 | 企业 | 处置 |
+| S0015 | 赣械注准20262400183 | 赛基生物 | L4，待复核。NMPA 库未检索到该证号，唯一来源是公司公告 |
+| S0016 | 川械注准20252400009 | 格物致和 | L4，待复核。唯一来源是公司官网发展历程 |
+〔修订 2026-10-26〕这 2 条原按 L1 登记，是错的。L1 的规则是「官方库可查」，而我手上只有厂商单方声明。宁可少 2 家获证，也不能留假阳性。复核方法：到 NMPA 医疗器械查询库按证号检索（注意该站有反爬，脚本直连返回 HTTP 412，需人工用浏览器查）。复核到即回升 L1，并记入 sources/change_log.tsv。
+5.5 一句必须守住的措辞
+罗氏、富士瑞必欧、ALZpath、贝克曼、西门子在中国的注册状态，本档案的写法是「未检索到公开获批信息」，不是「未注册」。两者差别很大：前者是检索结果，后者是对事实的断言。凡在对外材料里写「未注册」，都是越界。
+同理，迈瑞的 p-tau217 只有媒体口径称「仍处科研使用阶段」（[S0017]，L5，citable=0），本档案不把它写成「迈瑞在研发 p-tau217 试剂」。
+5.6 证照分布与效能证据的重叠情况
+这是最实用的一张判断表（依据 附录B 要点速览第 11 条及 附录A 的 NMPA 获证清单）：
+· 有证且有独立数据：科美、宇测、彩科、诺唯赞（4 家）
+· 有证但本表无数据：唯实、慧众同康、优抵、伯杰、永和阳光、光与生物、超亟、英诺特（8 家）
+· 有数据但无 NMPA 证：Fujirebio（有 FDA）、Roche、C2N、Quanterix、Janssen、Lilly、 Beckman、Siemens、Alamar（9 家/平台）
+〔判读要点〕「有证无数据」的 8 家不等于性能差，只说明没有公开的同行评议效能报告。在没有数据的情况下评价它们，就是在编。
+
+〔引用〕S0001、S0002、S0003、S0004、S0005、S0006、S0007、S0008、S0009、S0010、S0011、S0012、S0013、S0014、S0096、S0015、S0016、S0017
+
+##### 6 诊断效能版图（11 条已核实要点）
+
+Fujirebio 8 篇合并 0.900–0.970、Simoa 7 篇 0.914–0.970，跨 PET 与 CSF 两种金标准复现，是全库证据最厚的一档
+
+〔溯源〕✔　本节 11 个要点的数字全部来自 附录B 的「要点速览」，逐格导出、未改写，按 PMID 可回到 附录A 的对应行。其中 6.2 与 6.5 是同批样本头对头，对应 [S0054]（9 种检测、431 例）与 [S0020]（10 种检测、135 例 MCI）；6.6 的 2 组 Roche 数字来自该厂家 2 项独立的切点研究。加权 AUC 是我方按「区间中值 × 样本量」算的趋势参考〔L0〕，不是合并效应量，这一点在 6.1 已标明。
+以下 11 条全部由交付数据算出，可逐条回查。每条注明证据确定性与回查位置。数字来源是 附录B 的「要点速览」，逐格导出未改写；这里只做组织与限定词补充。
+6.1 横断面 Aβ 判定：Fujirebio 与 Simoa 组同处一档
+D3（AD vs 非 AD）/ 临床队列 / 单项 p-tau217：Fujirebio 8 篇合并 AUC 0.900–0.970（加权 0.933）； Simoa 组 7 篇 0.914–0.970（加权 0.953）。2 家在多国、多金标准（PET 与 CSF）下反复复现，是本档案证据最厚的一档。确定性：高（多研究、多国家、跨金标准一致）。〔口径提醒〕加权 0.933 / 0.953 是「区间中值 × 样本量」的趋势参考，不是合并效应量。
+6.2 9 家同批血样头对头（CLEAR-AD）：前 7 家并列，后 2 家偏低
+431 例、中心实验室盲法、同批样本同金标准。AUC 排序：
+Quanterix 0.930 > Beckman 0.929 > 彩科 Lychix 0.922 > Fujirebio 0.920 > 格物致和 0.916 > 赛基 0.901 > 诺唯赞 0.899；另有 2 家应厂家要求匿名的国产厂商仅 0.773、0.550。
+单项最优：彩科灵敏度 90.2%、NPV 83.2% 最高；Beckman 特异度 93.5% 最高； Quanterix 灰区最小（2.8%）。确定性：高（同批样本、同金标准、盲法中心实验室）。
+〔这是全档案最有价值的一条〕因为它是唯一能排除人群差异与金标准差异的比较。其他跨研究比较，都要先扣掉这 2 个混杂。
+6.3 Simoa 单独成组：20 条，同平台内也有分层
+Quanterix 13 / Janssen 6 / Lilly 1。同平台内 AUC 0.81–0.97：社区人群 Janssen 最低（0.81–0.86），MCI/门诊 0.91–0.97。确定性：中高，同平台可比，但抗体与校准品来源不同（ALZpath 抗体自建 vs 自有盒），不能视为同一检测。
+6.4 NULISA（Alamar）单列：2 条，脑源性 p-tau217 表现最好
+脑血管病人群 n=213：BD-pTau217 AUC 0.965、PPV 90% / NPV 97%、中间区仅 7%； Aβ+ 人群中识别 tau 阳性 0.89（总 p-tau217 0.78）。确定性：中（仅 2 项研究，其中一项为脑血管病人群，不可外推到社区）。 NULISA 是平台，无中国注册证，故不占厂家证照位。
+6.5 同一批样本内的排序：质谱法 > Lilly 免疫法 > Janssen 免疫法
+同一 135 例 MCI 队列内：WashU 质谱法 0.947（Aβ）/ 0.932（进展）；Lilly 0.886–0.889； Janssen 0.835–0.872。差异在同一批血样上产生，排除了人群差异。确定性：高（同队列头对头），但仅一个队列，外推需谨慎。
+6.6 Roche 的公开数字不能与其他厂家直接比
+Elecsys pTau217 2 项研究 AUC 0.878–0.930。但其中一个公布的是排除用单切点：灵敏度 98.98%、特异度 29.17%、NPV 92.51%；另一个是常规双切点：AUC 0.93、中间区 27%。
+〔判读红线〕把 29% 特异度当成 Roche 试剂的能力，是严重误判。它的设计目标是「高灵敏排除」，不是「高特异确诊」。切点策略不同的 2 组数字不可并列。确定性：高（原文切点定位明确）。
+6.7 纵向预测能算 AUC，前提是先把随访时程统一
+D7 现有 5 条，时程都在 4–5 年。同一时程内：Lilly 2 篇合并 0.830–0.889、Fujirebio 0.876、 WashU 0.932、Janssen 0.835–0.872，普遍低于横断面 0.93–0.97。 3 篇摘要均未说明是否使用时间依赖 AUC，故只能作粗比较；跨时程（2 年 vs 6 年）不可比。确定性：中（5 条、3 个队列；统计口径原文未交代）。详见第 7 节。
+6.8 预测场景的 PPV 是有的，但跨度极大：43% → 82%
+ADNI 的 MCI 高危层对「转化」PPV 82.2%、NPV 84.9%；BALTAZAR 双切点下阳性组转化率 56.8%、阴性组 9.7%；社区队列（SNAC-K，2148 例，10 年）p-tau217 单项 PPV 低，联合 NfL/GFAP 才到 43%， NPV > 90%；CU 人群 10 年 NPV 92.2%。差异全部由人群转化率驱动，不是试剂差异。确定性：中高（6 条，但多为单队列；3 条未载明厂家）。
+6.9 PPV 由人群阳性率决定，社区场景会「掉档」
+社区队列：Janssen PPV 50%、NPV 94%（n=441，Aβ 阳性率 14.9–24.7%）； Roche 认知未受损人群 NPV 98.60%、特异度 50.72%；记忆门诊/治疗筛选人群 PPV 可达 88–99%。确定性：高（同一指标在不同场景差异极大，方向完全一致）。
+〔这是本档案最该被市场部同事记住的一条〕同一个试剂，换个人群，PPV 从 50% 变到 99%。对外讲 PPV 不带人群定义，等于没讲。
+6.10 比值（p-tau217/Aβ42）没有稳定增益，反而扩大灰区
+CLEAR-AD 同批比较：6 个平台加 Aβ42 后 5 个 AUC 下降（Fujirebio 0.910 vs 0.920、彩科 0.895 vs 0.922、赛基 0.878 vs 0.901、诺唯赞 0.870 vs 0.899），仅格物致和在痴呆亚组由 0.900 升至 0.907； 90/90 灰区多数平台反而变大。确定性：高（同批样本内部对照）。
+〔产业含义〕「比值更好」这个通行直觉，在 CLEAR-AD 这批数据上不成立。但注意：APS2（C2N 的 %p-tau217 + Aβ42/40 算法积分）是另一回事，不能拿这条否定质谱法比值。
+6.11 国产格局：14 张证，效能分化明显
+见第 5.6 节的四象限。已核证号且有数据：科美（沪20262400149，n=1254，AUC 0.92）、宇测（苏20262400803 / 渝20252400299，湘雅 668 例，0.95）、彩科（赣20262400153，CLEAR-AD 0.922）、诺唯赞（湘20242400296，CLEAR-AD 0.899）。
+〔修订 2026-10-26〕原表述把格物致和（川20252400009，CLEAR-AD 0.916）与赛基（赣20262400183，0.901）也列入「已核证号」，现已降为待复核（见 5.4）。注意区分两件事：它们的效能数据（CLEAR-AD 的 0.916、0.901）来自同批头对头研究，仍属 L2 可引；只是证号未在 NMPA 库核到。数据与证照是 2 条线，不要一起否掉。
+
+〔引用〕S0054、S0020
+
+##### 7 纵向预测与 PPV：口径问题比数字问题大
+
+同 135 例 MCI 随访 4.9 年给出 4 行转化数字；社区队列加 NfL 与 GFAP 之后 PPV 只剩 43%
+
+〔溯源〕✔　7.2 的 4 行同队列数字来自 [S0020]（同一批 135 例 MCI，10 种检测，随访平均 4.9 年）；7.3 的「治疗筛选人群 82.8% 阳性率、PPV 88–99%」来自 [S0058]（初级保健与 2 级保健 2 套人群对照）；「社区 10 年、联合 NfL 与 GFAP 后 PPV 43%」来自 [S0066]（SNAC-K 社区队列 2148 例）。「MCI 高危层（ADNI）转化 PPV 82.2%」这一行本轮没有定位到已登记来源，引用前须另行核对。7.1 的 3 条前提是我方口径〔L0〕，不是文献结论。
+7.1 「纵向预测会有 AUC 吗」，会，但有 3 个前提
+· 必须绑定时间窗口。AUC 随时间窗变化，2 年与 6 年的 AUC 没有可比性。本档案的 D7 记录全部强制标注时程，未标的判不合格。
+· 必须区分统计口径。固定时程 ROC（如「4 年转化」）与时间依赖 AUC（survival 框架下的累积/ incidents/dynamic AUC）以及 C-index 是 3 种东西。摘要不交代口径时，只能写「原文未说明」，不能假定。
+· 必须区分预测对象。预测「Aβ 状态」与预测「临床转化」不是同一个终点。预测 Aβ 状态属于横断面金标准问题，预测临床转化才是真正的纵向预后问题。
+现状：D7 共 5 条，时程 4–5 年（固定 4 年 / 平均 56 个月 / 平均 4.9 年）。
+7.2 时程内可比的那 1 组数字
+| 检测 | 预测 AUC | 时程/口径 |
+| WashU 质谱 | 0.932 | 同队列（135 例 MCI） |
+| Fujirebio | 0.876 | 平均 4.9 年 |
+| Lilly（2 篇合并） | 0.830–0.889 | 固定 4 年 |
+| Janssen | 0.835–0.872 | 平均 56 个月 |
+〔读法〕全部低于横断面 0.93–0.97 档。原因在预测任务本身更难，试剂性能没有变：转化是概率事件，受竞争风险、随访脱落、判据变更影响。
+7.3 PPV 的可比性风险（写进任何对外材料前的检查）
+| 场景 | 人群 Aβ 阳性率 | 观察到的 PPV | 结果 |
+| 社区队列 | 14.9–24.7% | 50% | 一半阳性是假的 |
+| 治疗筛选人群 | 82.8% | 88–99% | 绝大多数阳性是真的 |
+| MCI 高危层（ADNI） | — | 82.2% | 转化 PPV |
+| 社区 10 年（SNAC-K） | — | 43%（联合 NfL/GFAP） | 单项更低 |
+结论一句话：p-tau217 的 PPV 属于「试剂 × 人群」的属性，单看试剂定不了。引用 PPV 不带人群定义，是不可接受的。
+
+〔引用〕S0020、S0058、S0066
+
+##### 9 方法学结论（写数字前必须过的口径）
+
+合并要 5 项同口径（分组、队列、金标准、指标口径、比较组），26 个单元全部满足；n 合计是算术相加，不能拿来算合并 CI
+
+〔溯源〕➖　本节是取数与合并的操作规则（5 项相同才合并、n 合计是算术相加、区间中值不自造），不引文献。这一节的每一条都对应第 6 节里一个曾经出错过的地方，规则本身由第 10 节的复现路径保证可查。
+这一节是「不瞎编」在技术层面的落地。每一条都是踩过的坑。
+9.1 合并的条件：人群、金标准与阈值三处同源
+任务二的「合并」是同口径分层相加，必须同时满足 5 项相同：疾病分组、队列类型、金标准同类、指标口径（单项 / 比值 / 算法积分）、比较组。任一不同即拆行，不合并。26 个合并单元全部满足，其中 11 个单元含 ≥2 篇研究。
+9.2 n 合计是算术相加，不是荟萃
+「n 合计」= 各研究总样本量算术和（同研究只计 1 次）。 n 合计不是合并样本量，不能用来算合并效应量的置信区间。
+9.3 AUC 区间取中点这一做法的偏差
+部分研究以区间报告 AUC（如 0.92–0.96）。加权 AUC 按「区间中值 × 样本量」估算，仅为趋势参考，不是合并效应量。真正要下结论时，回到逐研究的点估计与区间。
+9.4 时间依赖 AUC vs 固定时程 ROC vs C-index
+三者不可混写。固定时程 ROC 的 AUC 依赖选的时程；时间依赖 AUC 在生存框架下随时间变化，报告必须带时间点；C-index 是排序一致性，不能与 AUC 直接换算。
+9.5 双切点 vs 单切点
+双切点（阴性 / 不确定 / 阳性）的灵敏度与特异度是设定值，不是实测值，因为不确定区的人被排除了。单切点的灵敏度/特异度才是该点上的实测。把两者放进同一张表比大小，必然得出错误结论（见 6.6 的 Roche 案例）。
+9.6 金标准的选择与它带来的偏倚
+PET 与 CSF 互为参照但不完全等价；尸检队列是最硬的但样本量小、偏倚大（选择做尸检的人不同）。跨金标准的 AUC 不可直接比，除非同批样本双测。
+9.7 切点不可跨厂家移植
+各厂家无国际参考品，绝对浓度与切点不可通用。只比效能指标，不比浓度。 APS2 这类算法积分更是完全不可移植（它是 C2N 专有的模型输出）。
+9.8 空值不填：缺失值在本表里的处置
+摘要未报告的字段一律留空（全表 322 个空值），不做插值、不做推算、不用同类研究平均。看到空值就说明「原文没说」，不是「我没有去查」，若真需要，去 2.3 的语料库找全文。
+
+##### 10 诚实清单：本卷没有做到的部分
+
+NMPA 14 张 p-tau217 注册证、12 家企业、全为Ⅱ类，可逐张查；NMPA 库有反爬，脚本直连不通，只能浏览器检索
+
+〔溯源〕✔　本节是自查表，不是知识节：左边一列写「已核实到哪一步」，右边一列写「怎么复现」，两列都能落到具体文件或批件编号。注册证部分对应 [S0001]–[S0014]，FDA 清关部分对应 [S0096]；条目本身的判断由 sources/registry.csv 的 verify_status 列承担，本节只是它的可读版本。
+10.1 已核实（可复现）
+| 事项 | 依据 | 怎么复现 |
+| NMPA 14 张 p-tau217 注册证、12 家企业、均为Ⅱ类 | [S0001]–[S0014] | 到 NMPA 医疗器械查询库按证号检索（需浏览器，脚本直连被反爬挡） |
+| Fujirebio FDA 510(k) K242706 | [S0096] | FDA 新闻稿页 / accessdata.fda.gov 按 K 号查 |
+| 52 篇纳入文献的题录与卷期页 | sources/参考文献_GBT7714.md | 按 DOI/PMID 回查；卷期页由 Crossref 元数据补全并比对过标题 |
+| 89 条记录的数字来自摘要原文 | 附录A/B 全量导出 | 取任一记录 → 用 PMID 打开 PubMed → 比对摘要 |
+| 9.1–9.8 的口径 | 附录B「合并规则与不合并说明」 | 直接在表内查规则文本 |
+10.2 未核实（明确列出，不要在外面说成已核实）
+· CE 状态：全部只有厂商口径，未在 EUDAMED 逐条查证。
+· 赛基（S0015）、格物致和（S0016）的证号：仅有厂商公告/官网，NMPA 库未检索到。
+· 英诺特（S0017 之外的媒体口径）：迈瑞 p-tau217 仅媒体称「科研阶段」，无官方来源。
+· 纵向预测的统计口径：5 条 D7 记录中 3 条摘要未说明是否用时间依赖 AUC。
+· 多数记录的全文细节：只读了摘要；除 3 篇外未核全文方法学。
+· NDA/审评细节：NMPA Ⅱ类证的审评资料不公开，本档案不掌握任何企业的注册申报数据。
+· Roche / Fujirebio / ALZpath / Beckman / Siemens 的中国注册状态：只能写「未检索到公开获批信息」。
+10.3 已知偏差与风险
+| 风险 | 后果 | 缓解 |
+| 只读摘要 | 灵敏度/特异度可能被摘选举例性引用，真实值有偏 | 引用时标「摘要值」；关键结论回全文（语料库有 PDF） |
+| 加权 AUC 用区间中点 | 倾向把分布拉向中间，掩盖异质性 | 只作趋势；下结论用逐研究数据 |
+| 头对头研究只有 CLEAR-AD 1 个 | 排序结论可能不普适 | 6.2 的排序限定「该批样本」；不外推 |
+| 检索截止 2026-10-24 | 之后的新文献未纳入 | 每次续做先补检索，并在变更记录写日期 |
+| 中文厂商名混用简称（科美/科美博阳） | 同一实体 2 种写法 | 以证号上的注册人为准 |
+10.4 本轮（2026-10-26）新增的两处更正
+更正一：L1 从 17 条降为 15 条。原因：S0015（赛基）、S0016（格物致和）只有厂商公告，NMPA 库未检索到证号。处置：降 L4、verify_status=needs_manual、url 指向厂商公告本身并说明「非官方注册库」。影响：对外表述从「17 家获证」改为「NMPA 14 张证 / 12 家 + FDA一项，另 2 家厂商单方声明待复核」。旧成品（任务一 Excel）里的 17 家口径已被此更正覆盖，见 溯源说明_旧交付物.md。
+更正二：S0056、S0059 是预印本，不是已发表文献。原因：2 条的 DOI 前缀是 10.1101/*（medRxiv），登记时按 PubMed 记录误记为 L2 已发表。处置：Crossref 的 is-preprint-of 关系找到正式版，新增 S0110（Brain 2025;148(2):416-431，Warmenhoven 等）与 S0111（npj Dementia 2025;1(1):23，Coppinger 等）；原预印本降 L5、status=superseded，不再单独支撑效能结论。影响：任务二里引自这 2 条的数字，后续引用应改为引 S0110 / S0111。
+
+〔引用〕S0001、S0014、S0096、S0015、S0016、S0017、S0056、S0059、S0110、S0111
+
+## 本卷参考文献
+
+[S0001] 广东唯实生物技术. 磷酸化tau-217蛋白(p-tau217)检测试剂盒: 粤械注准20262400411[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0002] 安徽慧众同康生物科技. 磷酸化Tau 217蛋白(p-Tau 217)检测试剂盒: 皖械注准20262400153[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0003] 优抵生物技术（石家庄）. 磷酸化Tau-217蛋白检测试剂盒（单分子免疫…）: 冀械注准20252400228[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2025[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0004] 苏州宇测生物科技. 磷酸化tau-217蛋白测定试剂盒（单分子免疫荧光法）: 苏械注准20262400803[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0005] 湖南诺唯赞医疗科技. 磷酸化Tau 217蛋白(p-Tau 217)检测试剂盒: 湘械注准20242400296[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2024[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0006] 湖南诺唯赞医疗科技. 非磷酸化Tau 217蛋白(np-Tau 217)检测试剂盒: 湘械注准20252400780[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2025[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0007] 深圳伯杰医疗科技. 磷酸化tau 217蛋白(p-Tau 217)测定试剂盒（化学发光免疫分析法）: 粤械注准20262400455[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0008] 湖南永和阳光生物科技. 磷酸化Tau-217蛋白(p-Tau-217)测定试剂盒（磁微粒化学发光法）: 湘械注准20262400163[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0009] 江西彩科生物科技. 磷酸化Tau-217蛋白(p-Tau-217)检测试剂盒（单分子免疫）: 赣械注准20262400153[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0010] 深圳市光与生物科技. 磷酸化tau-217蛋白检测试剂盒（磁微粒免疫荧光法）: 粤械注准20262400546[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0011] 科美博阳诊断技术（上海）. 磷酸化tau217蛋白(p-tau217)检测试剂盒（光激化学发光法）: 沪械注准20262400149[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0012] 湖南超亟检测技术. 人磷酸化Tau 217蛋白(p-Tau 217)检测试剂盒: 湘械注准20262400221[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0013] 北京英诺特生物技术. 磷酸化Tau 217蛋白(p-Tau 217)检测试剂盒: 京械注准20262400321[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0014] 重庆宇测生物科技. 磷酸化tau-217蛋白(p-tau-217)测定试剂盒: 渝械注准20252400299[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2025[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0015] 赛基生物 CellGene. AD联合检测试剂盒 Aβ1-42/Aβ1-40/p-Tau181/p-Tau217（流式荧光）: 赣械注准20262400183[EB/OL]. 赛基生物（CellGene）公司公告, 2026[2026-10-26]. https://cell-genebio.com/article/5774724455258685. https://cell-genebio.com/article/5774724455258685
+[S0016] 格物致和 iomicsBio. 人磷酸化Tau217蛋白检测试剂盒（单分子免疫）: 川械注准20252400009[EB/OL]. 格物致和（iomicsBio）官网·发展历程, 2025[2026-10-26]. https://www.iomicsbio.com/about. https://www.iomicsbio.com/about
+[S0017] 迈瑞医疗. p-tau217 化学发光（科研阶段）[EB/OL]. m.toutiao.com[2026-10-26]. https://m.toutiao.com/article/7688915957024113167. https://m.toutiao.com/article/7688915957024113167
+[S0020] JANELIDZE S, BALI D, ASHTON NJ, et al. Head-to-head comparison of 10 plasma phospho-tau assays in prodromal Alzheimer's disease[J]. Brain, 2023, 146(4): 1592-1601. https://pubmed.ncbi.nlm.nih.gov/36087307/
+[S0052] CHEN X, JIANG W, WANG L, et al. Analytical validation and clinical performance of a chemiluminescence immunoassay panel for plasma biomarkers in Alzheimer's disease: a preliminary study[J]. Clin Chim Acta, 2027, 593: 121300. https://pubmed.ncbi.nlm.nih.gov/42668129/
+[S0054] LV X, SHEN K, ZHAO Q, et al. Head-to-head comparison of plasma biomarker assays across platforms for amyloid pathology in a multicenter cohort[J]. Sci Bull (Beijing), 2026, 71(17): 4506-4515. https://pubmed.ncbi.nlm.nih.gov/42633973/
+[S0056] WARMENHOVEN N, SALVADÓ G, JANELIDZE S, et al. A Comprehensive Head-to-Head Comparison of Key Plasma Phosphorylated Tau 217 Biomarker Tests[J/OL]. medRxiv [Preprint], 2025[2026-10-26]. DOI: 10.1101/2024.07.02.24309629. https://pubmed.ncbi.nlm.nih.gov/39006421/
+[S0058] PALMQVIST S, TIDEMAN P, MATTSSON-CARLGREN N, et al. Blood Biomarkers to Detect Alzheimer Disease in Primary Care and Secondary Care[J]. JAMA, 2024, 332(15): 1245-1257. https://pubmed.ncbi.nlm.nih.gov/39068545/
+[S0059] COPPINGER J, WEST T, KIRMESS KM, et al. Independent validation of the PrecivityAD2(™) blood test to identify presence or absence of brain amyloid pathology in individuals with cognitive impairment[J/OL]. medRxiv [Preprint], 2025[2026-10-26]. DOI: 10.1101/2025.04.05.25325203. https://pubmed.ncbi.nlm.nih.gov/40297425/
+[S0060] WANG Y, CUI L, PAN FF, et al. Validation of the robustness of blood-based biomarkers for predicting amyloid-β positivity in Chinese populations[J]. Front Aging Neurosci, 2025, 17: 1660755. https://pubmed.ncbi.nlm.nih.gov/41415888/
+[S0066] GRANDE G, VALLETTA M, RIZZUTO D, et al. Blood-based biomarkers of Alzheimer's disease and incident dementia in the community[J]. Nat Med, 2025, 31(6): 2027-2035. https://pubmed.ncbi.nlm.nih.gov/40140622/
+[S0096] Fujirebio 富士瑞必欧. Lumipulse G pTau 217/β-Amyloid 1-42 Plasma Ratio（CLEIA，G1200全自动）: K242706[EB/OL]. fda.gov, 2026[2026-10-26]. https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease. https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease
+[S0101] 英诺特 Innovita（中国）. p-Tau 217 检测试剂盒（Simoa单分子免疫，iHD-X/iSR-X平台）: 京械注准20262400321[EB/OL]. vbdata.cn, 2026[2026-10-26]. https://www.vbdata.cn/newsDetail/e4615c24a76c11f19f1f00163e034e34. https://www.vbdata.cn/newsDetail/e4615c24a76c11f19f1f00163e034e34
+[S0102] 科美博阳 / 科美诊断 Chemclin（中国）. 磷酸化tau217蛋白(p-tau217)检测试剂盒（光激化学发光法，LiCA®低丰度蛋白平台）: 沪械注准20262400149[EB/OL]. frontiersin.org, 2026[2026-10-26]. https://www.frontiersin.org/articles/10.3389/fnagi.2025.1660755/full. https://www.frontiersin.org/articles/10.3389/fnagi.2025.1660755/full
+[S0105] 宇测生物 AstraBio（中国）. 磷酸化tau-217蛋白测定试剂盒（单分子免疫荧光法，SMID 平台；全自动 AST-Sc-Lite / AST-DxSMD）: 苏械注准20262400803[EB/OL]. astra-biotech.com, 2026[2026-10-26]. http://www.astra-biotech.com/development. http://www.astra-biotech.com/development
+[S0106] BRAAK H, BRAAK E. Neuropathological stageing of Alzheimer-related changes[J]. Acta Neuropathol, 1991, 82(4): 239-59. https://pubmed.ncbi.nlm.nih.gov/1759558/
+[S0107] STEVENS B, ALLEN NJ, VAZQUEZ LE, et al. The classical complement cascade mediates CNS synapse elimination[J]. Cell, 2007, 131(6): 1164-78. https://pubmed.ncbi.nlm.nih.gov/18083105/
+[S0108] HONG S, BEJA-GLASSER VF, NFONOYIM BM, et al. Complement and microglia mediate early synapse loss in Alzheimer mouse models[J]. Science, 2016, 352(6286): 712-716. https://pubmed.ncbi.nlm.nih.gov/27033548/
+[S0109] JACK CR, BENNETT DA, BLENNOW K, et al. NIA-AA Research Framework: Toward a biological definition of Alzheimer's disease[J]. Alzheimers Dement, 2018, 14(4): 535-562. https://pubmed.ncbi.nlm.nih.gov/29653606/
+[S0110] WARMENHOVEN N, SALVADÓ G, JANELIDZE S, et al. A comprehensive head-to-head comparison of key plasma phosphorylated tau 217 biomarker tests[J]. Brain, 2025, 148(2): 416-431. https://doi.org/10.1093/brain/awae346
+[S0111] COPPINGER J, WEST T, KIRMESS KM, et al. Independent validation of the PrecivityAD2™ blood test to identify presence or absence of brain amyloid pathology in individuals with cognitive impairment[J]. npj Dementia, 2025, 1(1): 23. https://doi.org/10.1038/s44400-025-00026-y

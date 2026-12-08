@@ -1,0 +1,291 @@
+# B 线 热点专题（脑智图谱 CogniMap · 星图分卷）
+
+> 学习计划里的 8 个候选专题，尚未撰写
+> 
+> 本卷 8 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 淀粉样先于 tau（APP→Aβ42→斑块+血管壁→ARIA 的解剖学前提）
+
+##### 三 脑穿梭：把"进脑比例"从 0.1% 抬上去
+
+脑穿梭把入脑比例从 0.1% 抬上去；trontinemab 92% 见 CL 骤降、ARIA-E<5%
+
+3.1 问题有多严重
+一个常规 IgG 抗体，血浆到 CSF 的浓度比大约 0.1%。 这个比例有实测支撑，来源如下：
+[S0358]（E2814/etalanetug 1 期，健康人）：血清/CSF 浓度比，单次给药约 0.1–0.3%，多次给药约 1%。
+99.9% 的药留在血里，只有千分之一进到中枢。 所有抗 Aβ 抗体的剂量都在为那 0.1% 服务，代价是"为了那 0.1% 而把全身泡在高浓度里"。这直接导致 2 个后果：
+· 剂量必须给得很大 → 成本高；
+· 外周暴露高 → 血管壁 Aβ 被清、ARIA 风险上升。
+ARIA 的机制解释（本项目卷二已建立）：抗体清除脑内斑块时，血管壁上的 Aβ 也被一起清掉，导致血管通透性改变 → 水肿（ARIA-E）或微出血（ARIA-H）。而血管是全身暴露最容易达到的地方。所以"提高脑内比例、降低全身暴露"这件事，理论上同时能提效和降 ARIA。
+3.2 trontinemab 的结果：剂量、斑块清除幅度与安全性
+设计：把抗 Aβ 抗体接到抗转铁蛋白受体（TfR） 的抗体片段上，利用 TfR 介导的跨 BBB 转运（Brainshuttle 技术）。[S0134] 是其在非人灵长类的递送验证（MAbs 2023;15(1):2261509, PMID 37823690）。
+临床数据（Brainshuttle AD，1b/2a 期，NCT04639050），以下来自会议报告与 2 级报道（L4/L5，未见正式论文）：
+| 指标 | 数值 |
+| 剂量 | 3.6 mg/kg 为最高剂量 |
+| 28 周时淀粉样 PET < 24 CL | 92%（3.6 mg/kg） |
+| 3.6 mg/kg 均值清除 | 107 CL（第 84 天）；合并两部分后均值 99 CL |
+| 1.8 mg/kg 均值清除 | 84 CL（第 84 天）；75% < 24 CL |
+| < 11 CL（深度清除） | 约 71–72%（3.6 mg/kg） |
+| 无应答者（3.6 mg/kg） | 0 |
+| ARIA-E | < 5%（2 个剂量队列） |
+| ARIA 合计（最高剂量） | 约 4.1% |
+| 常见不良事件 | 输注相关反应（IRR）、贫血 |
+一个必须一起说的安全事件：1.8 mg/kg 队列有 1 例致死性出血，78 岁女性，第 44 天右额叶出血；其筛查显示浅表铁质沉积（superficial siderosis）与遗传因素，属很可能脑淀粉样血管病（probable CAA）。试验方案此后修订，排除浅表铁质沉积者。
+这条例子的意义远大于"一个不良事件"：它说明脑穿梭没有消除 ARIA 风险，只是降低了频率。而它给出的排除标准（浅表铁质沉积），对其他抗 Aβ 药物的用药前筛查也有参考价值。这一点在中文报道里几乎完全看不到。我做产品资料时必须写上。
+最新延展数据（会议，L4）：开放标签延展纳入 126 例（22 例原安慰剂 + 104 例原用药）。原安慰剂组转入用药后斑块被清除、p-tau217 大幅下降；原用药组 p-tau217 维持低值、GFAP 继续下降。延展期出现 2 例轻度 ARIA-E。
+注意一个设计细节：延展期把剂量从 1.8 上调到 3.6 mg/kg，且两阶段间隔在 4–772 天之间大幅波动。这意味着延展数据不能当"连续治疗"来解读，做引用时要加限定。
+3.3 III 期与预防试验的状态（L1，ClinicalTrials.gov 实时）
+| NCT | 内容 | 状态 |
+| NCT07170150 | III 期：trontinemab 用于早期症状性 AD（TRONTIER 之一） | ACTIVE, NOT RECRUITING |
+| NCT07717411 | III 期：trontinemab 用于认知未受损高危人群（预防） | RECRUITING |
+（[S0355]、[S0354]）
+NCT07717411 是整卷最关键的一条试验记录。PrevenTRON 把"战场前移到临床前"从口号变成了一个正在招募的 III 期研究。
+PrevenTRON 的入组设计（会议报道 + 官方新闻稿，L4）：在认知未受损、但有高进展风险的人群中招募，用 Elecsys pTau217 血液检测帮助识别潜在受试者。
+[L0] 这一句话，是 IVD 行业在 AD 领域最大的一笔生意。依据：一个 III 期预防试验需要成千上万的认知未受损者，而 PET 和腰穿在这个人群里几乎不可能做（无症状的人不会接受有创检查）。只有血检能承担这个筛选量。量的估计（[L0]，粗算，不要当结论）：如果入组需要筛 1 0 人、每人 1 次血检，按中国市场价格量级，这是一个 10000000 级人民币的单项收入。而这只是一个试验。含义：血检的商业价值在"试验服务"这条线上，可能大于"临床诊断"。而这条线的客户是药企，不是医院。
+
+〔引用〕S0358、S0134、S0355、S0354
+
+#### 星座 · tau 从磷酸化到认知（tau→磷酸化 217/181/231→聚集→播散→突触丢失→认知）
+
+##### 一 tau 蛋白作为治疗靶点的 4 个约束：定位、表位、终点与分布
+
+四个约束里只有分布约束能同时解释脑脊液占位与临床无效
+
+1.0 本章要解决的问题与本章定位
+为什么单列一章。 tau 蛋白 6 条治疗路线全部没有取得临床获益，这个事实需要一个解释，否则本篇后面逐条讲试验只是在堆积阴性结果。领域内通行的解释给出 3 个结构性原因：tau 蛋白位于细胞内、tau 蛋白的表位难以选择、tau 试验的临床终点不敏感。本章逐条核对这 3 个原因，并补上第 4 个原因，即药物在突触间隙的暴露量。这 4 个约束的性质并不相同。前 3 个约束是设计约束，研究者更换设计方案就可以绕开前 3 个约束。第 4 个约束是物理约束，研究者只调整剂量绕不开第 4 个约束。这个区别决定本篇后面评价 tau 蛋白 6 条治疗路线的方式。
+本章回答 4 个问题：① 抗体能够结合到哪一种 tau 蛋白，抗体为什么只能结合到这一种；② 表位选择在客观上有多少种可能性需要排除；③ tau 试验的临床终点为什么比 Aβ 试验的临床终点更难检出效应；④ 分布约束的具体数值是多少、这个数值由什么方法算出、它能够推出什么与不能够推出什么。
+本章用哪些材料：本章核对第 4 个约束时使用 [S0361] 的模型结果（Scientific Reports 2023，PMID 37658103）；本章核对前 3 个约束时使用 tau 蛋白的分子生物学事实与 tau 蛋白 6 条治疗路线的试验设计作为反证，不引入新的实验数据。
+读者读完本章可以拿走 3 条结论：① 前 3 个约束各自能够解释一部分失败，但是这 3 个约束都不能同时解释脑脊液占位达到 99% 与临床结果无效这 1 组合；② 4 个约束当中只有分布约束能够同时解释这两件事；③ 分布约束是模型计算的结果，不是在任何 1 位患者体内直接测到的数值，因此它的证据等级是 L4（模型），达不到 L2。
+1.1 定位约束：抗体只能结合被释放到细胞外的 tau 蛋白，因此靶点由给药方式决定
+要解决的问题。 抗 tau 抗体结合的究竟是哪一部分 tau 蛋白。这个问题决定「抗 tau 抗体」这一说法在药理学上的含义：抗 tau 抗体不可能是清除细胞内 tau 蛋白的抗体。
+材料与方法。 本节的内容是药理学约束的整理，不包含实验数据。本节依据 2 条事实。第一条事实，tau 蛋白在生理状态下是轴突内的微管结合蛋白，tau 蛋白在病理状态下过度磷酸化并聚成神经原纤维缠结，这 2 个形态都位于细胞内。第 2 条事实，免疫球蛋白G的分子量约为150kDa，免疫球蛋白G不能穿过完整的细胞膜。这 2 条事实都是既成事实，不属于任何单一研究的结果，因此本节把结论标记为整理（非文献结论）。
+结果。 抗体能够接触到的 tau 蛋白只有被释放到细胞外的那一部分，这一部分主要是可溶的 tau 蛋白与酶切之后的 tau 片段。细胞内的神经原纤维缠结、细胞内的 tau 寡聚体与细胞内的全长 tau 蛋白，抗体都接触不到。
+作者的结论。 tau 蛋白 6 条治疗路线当中，第①②④条路线的抗 tau 抗体全部以细胞外的 tau 蛋白为靶点。抗体选择细胞外的 tau 蛋白作为靶点，取决于抗体在细胞外能够接触到哪一部分 tau 蛋白；哪一种 tau 形态最致病，并没有参与这个决定。
+能证明什么、不能证明什么。 能证明的事情是：抗 tau 抗体的作用环节必然发生在细胞外；任何宣称抗 tau 抗体能够清除胞内缠结的说法，都与这种抗体的给药形式不符。不能证明的事情是：细胞外的 tau 蛋白就是主要的致病形态。细胞外的 tau 蛋白之所以成为靶点，是因为它是抗体唯一能够接触到的部分。可及性与致病性是 2 个不同的问题，读者如果把这 2 个问题等同起来，就会把一个技术限制读成一个生物学结论。
+1.2 表位约束：6 个异构体、数十个修饰位点与多种聚集体形态并存，选错表位等于选了不存在的靶
+要解决的问题。 研究者在 tau 蛋白上选择一个表位，需要排除多少种可能性。这个问题的答案决定读者应当把第一代 N 端抗体全部失败这一结果读作执行层面的失误，还是读作表位选择上的失误。
+材料与方法。 本节的内容是分子生物学的整理，依据是 tau 蛋白的基因结构与翻译后修饰的既成事实，不包含实验数据。本节的对照对象是 Aβ 蛋白：Aβ 蛋白由淀粉样前体蛋白经过 2 次切割产生，它的主要种类为 Aβ40 与 Aβ42。
+结果。 4 个维度上的可能性数量差别很大。
+| 维度 | Aβ | tau |
+| 异构体数量 | 少数，以 Aβ40 与 Aβ42 为主 | 6 个，由 MAPT 外显子 2、3、10 的可变剪接产生 |
+| 修饰种类 | 少 | 磷酸化位点数以十计，另有乙酰化、截断、糖基化、O-GlcNAc 修饰 |
+| 聚集体形态 | 单体、寡聚体、纤维 | 寡聚体、配对螺旋丝、直丝；不同 tau 病的构象不同 |
+| 领域内对哪种形态最致病的共识程度 | 相对集中（N3pG、焦谷氨酸化、原纤维） | 不集中 |
+作者的结论。 tau 侧的表位选择需要排除的可能性数量，比 Aβ 侧高出一个量级。研究者如果让选择依据偏离实际的致病形态与传播路径，抗体结合得再好也不会产生治疗作用。
+能证明什么、不能证明什么。 能证明的事情是：表位选择是tau侧的一个客观困难，表位选择不属于执行层面的疏忽。不能证明的事情是：第一代 N 端抗体失败的原因就是选错了表位。研究者要证明这一点，需要做一项在同一抗体上比较不同表位的对照实验，本卷没有检索到这样的研究；第一章第 4 节给出的分布约束是另一个候选解释，并且这个解释有数值支持。
+1.3 终点约束：早期人群的 tau 负荷低、晚期人群可挽救的组织少，tau 试验处在两端都不敏感的位置
+要解决的问题。 tau 试验的临床终点为什么比 Aβ 试验的临床终点更难检出效应。这个问题的答案决定读者应当把 2 期阴性结果读作药物无效，还是读作终点测不出效应。
+材料与方法。 本节的内容是依据 Braak 分期与 tau PET 动态特性做出的推理，本节不包含针对这个问题的专门研究（本卷没有检索到这样的研究）。因此本节的判断属于我方推断（L0），这个判断不属于文献结论。
+结果。 本节给出 3 条具体机制。第一条机制，早期 tau 沉积（Braak I–II 期）对认知的影响很小，此时研究者即使完全阻止 tau 蛋白进展，CDR-SB 的年变化也很小，试验期内难以与安慰剂组区分。第 2 条机制，患者到了症状明显时 tau 负荷已经很高、可挽救的组织已经很少，药物即使有效，能保住的功能也有限。第 3 条机制，tau PET 作为替代终点有 3 个技术限制：变化速率慢、动态范围小、可及性差（需要示踪剂与专用设备）。
+作者的结论。 tau 试验处在一个两端都不敏感的位置：早期人群的终点不敏感，晚期人群的治疗窗口已经错过。这个结构性困难与药物本身无关。
+能证明什么、不能证明什么。 能证明的事情是：读者把 2 期阴性结果直接读作靶点无效，这个读法在方法学上不成立，因为终点本身可能测不出效应。不能证明的事情是：本卷无法给出这一不敏感程度的定量幅度。研究者要量化这个幅度，需要同一人群的自然史数据（安慰剂组的年变化率）与最小临床重要差异做对照，本卷没有取得这 2 项数据。
+1.4 分布约束：定量药理学模型算出突触间隙的靶点占位只有 1%–3%，对寡聚 tau 摄取的影响不到 1%
+要解决的问题。 研究者假定靶点在细胞外可及、表位也选择正确，抗体是否就能在作用部位达到足够浓度。前 3 节都没有回答这个问题，而这个问题是 4 个约束当中唯一有定量答案的一个。
+材料与方法。 Geerts 等人在 2023 年的 Scientific Reports 上报告了这项研究 [S0361]。这项研究采用定量系统药理学（QSP）建模：研究者把「突触内释放 tau → 扩散至突触间隙 → 抗体结合 → 突触后膜受体结合 → 内化」这一整条链路建成动力学模型，再用基于生理的药代动力学（PBPK）模型把动物剂量换算成人用剂量，最后回算 gosuranemab、tilavonemab 与 semorinemab 3 项真实试验的靶点占位。这项研究不产生新的实验数据，它的输入是既有文献的参数。
+结果。 这项研究给出的单体 tau 最大靶点占位率如下。
+| 部位 | 最大占位率 |
+| 脑脊液 | 45%（semorinemab）至 99%（gosuranemab） |
+| 组织间液 | 30% 至 99% |
+| 突触间隙 | 1% 至 3% |
+| 对寡聚 tau 摄取的净影响 | 减少不到 1% |
+作者的结论。 这项模型的结论是：抗 tau 抗体在脑脊液中可以达到饱和，但是抗 tau 抗体在突触间隙的暴露量不足以显著减少寡聚 tau 的摄取；这个分布限制可以解释靶点结合良好与临床结果无效为什么同时出现。tau 蛋白的细胞间传播发生在突触间隙，因此抗体在突触间隙的暴露不足，意味着这项干预没有落在关键位置。
+能证明什么、不能证明什么。 能证明的事情是：这个模型给出了一个可以核算的机制，并且这个机制与 3 项试验的剂量- 反应模式一致（semorinemab 从 1500 mg 增至 8100 mg，CDR-SB 的升高值从 2.36 变为 2.41，未见剂量相关改善，见 §2.1）。不能证明的事情是：这个结果属于直接测量。1%–3%是模型的输出值，不是在人体内测到的浓度；模型的参数取值、结构假设与物种换算都会影响这个数值。这个模型也不能证明抗 tau 抗体一定无效：模型说明的是已测试抗体在已用剂量下突触间隙暴露不足，研究者如果改变分子形式（Fab、单链抗体、纳米抗体）并改善组织分布，结论需要重新计算。这一条是本篇最值得追踪的可检验预测，本篇把它记为空洞 VOID-B7-04（见 §6.1）。
+本节有一个推论必须一并写出（我方推断，L0）。 研究者提高剂量不能解决这个问题，依据是模型显示 gosuranemab 的脑脊液占位已经达到 99%。研究者继续加量只能提高外周的药物暴露，因为瓶颈落在「药物从脑脊液扩散到突触间隙」这一步的几何与动力学限制上。这个推论正是 semorinemab 高剂量组没有优于低剂量组的可能解释。这个推论可能错在哪里：如果某一款抗体的脑脊液占位远未饱和，研究者加量仍然可能有效；本卷没有取得 3 项试验各自的占位实测值，因此这个推论只适用于模型已经覆盖的那三款抗体。
+
+〔引用〕S0361
+
+#### 星座 · 从位点到风险评分（致病基因→APOE→风险位点→PRS 解释力有限）
+
+##### 二 身份②：病理放大器，ε4/ε4 是不是一种"独立疾病"
+
+ε4 压缩时间轴不改变终点；ARIA 分层 45/19/13 是 lecanemab 口径
+
+〔溯源〕✔　本节数字全部来自 [S0349]（Nat Med 2024，病理 3297 例加临床 10039 例）：55 岁起标志物分离、65 岁几乎全部 CSF Aβ 异常、7 成五淀粉样 PET 阳性、平均发病年龄 65.1 岁、接近完全外显、痴呆期各基因型之间的淀粉样与 tau PET 没有差异。题名里的 homo‑zygozity 是期刊原文的拼写错误，题录照录不改。「独立疾病」是原文标题的说法，不是本卷的结论，这一提法的争议见 §2.4。
+出处：[S0349]｜Fortea J, et al. APOE4 homozygozity represents a distinct genetic form of Alzheimer's disease. Nat Med 2024. PMID 38710950.
+（注：原文题名里 "homozygozity" 是拼写错误，期刊原文如此，题录照录。）
+2.1 数据规模：研究数、样本量与人群来源
+· 病理研究 n = 3 297，临床研究 n = 10 039。
+· 数据来自美国国家阿尔茨海默病协调中心（NACC）+ 5 个有 AD 标志物的大型队列。
+2.2 4 项发现与各自的效应量
+| 发现 | 具体表述 |
+| 几乎全部 ε4/ε4 都有 AD 病理 | "almost all APOE4 homozygotes exhibited AD pathology" |
+| 标志物分离的起点 | 55 岁起，ε4/ε4 的 AD 标志物水平显著高于 ε3/ε3 |
+| 65 岁时的状态 | 几乎全部 CSF Aβ 异常；75% 淀粉样 PET 阳性 |
+| 外显率 | "near-full penetrance"（接近完全外显） |
+| 平均发病年龄 | 65.1 岁，且 95% 预测区间比 ε3/ε3 更窄 |
+| 变化序列 | 与常染色体显性 AD 和唐氏综合征的模式相似 |
+2.3 反直觉的那一条
+「in the dementia stage, there were no differences in amyloid or tau positron emission tomography across haplotypes」
+翻译：到了痴呆阶段，不同基因型的淀粉样 PET 与 tau PET 没有差别。
+这条为什么重要：它说明 ε4 的作用是"让你更早开始、更快到达"，而不是"让你最终病理更重"。 ε4 改变的是时间轴，终点没有变。推论（[L0]）：如果 ε4 只是加速时间轴，那么针对 ε4 的干预应该在最早期做，而不是在已经痴呆时做。因为到那时病理负荷与 ε3 携带者已经一样了。这与 B1 的 [L0] 完全同构：那个说的是"标志物→临床的传导系数取决于剩余可救组织"，这个说的是"ε4 只压缩时间不改变终点"。2 条拼在一起，指向同一个结论：时间窗就是一切。如果我错了：如果分组时未校正年龄（痴呆阶段 2 组年龄可能不同），这条可能是统计假象。这是队列研究的常见问题，标为待核。
+2.4 「独立疾病」这个提法的争议
+原文结论是「ε4/ε4 代表一种遗传形式的 AD」，并主张需要个体化的预防、试验与治疗。
+这个提法有争议，必须说清：
+· 支持方：外显率接近完全、发病年龄可预测、标志物序列像常染色体显性 AD，3 条都符合"遗传型"的特征。
+· 反对方：ε4 是风险等位基因，不是致病突变。常染色体显性 AD 的突变（APP/PSEN1/PSEN2）"有一个就发病"，而 ε4 是"2 个才接近必然"，且并非 100%。把风险基因叫"遗传型"，会模糊两者在遗传咨询上的根本差别。
+[L0] 我在这个问题上的判断：把它当"高危亚组"用，别当"遗传病"叫。依据：① 外显率"接近完全"不等于"完全"，总有 ε4/ε4 活到 90 岁不痴呆的人；② 一旦叫"遗传型"，就触发了遗传病的一整套制度（产前诊断、家族筛查、遗传咨询），而这些制度的成本与伦理后果，AD 领域完全没有准备好；③ 遗传咨询里"风险"与"诊断"是 2 个完全不同的词，混用会造成实际伤害。用途：这也是本卷第 4 节伦理问题的起点，叫法决定了责任范围。
+
+〔引用〕S0349
+
+#### 星座 · 检测的三条轴（诊断 A/T→分期 Core1/2 与 Centiloid→监测 NfL/GFAP/p-tau 速率）
+
+##### 三 阴性结果解剖表：每项失败的环节、证据与可复用结论
+
+四案例的效应量与 CI 排除了多大获益，失败位置已从分子移到脑内递送
+
+| 药 | 靶点 | 人群 | n | 主终点 | 差多少 | 标志物动没动 | 归因层 | 证据级别 |
+| 口服 semaglutide | GLP-1R | amyloid 确认的 MCI/轻痴呆，55–85 岁 | 3808 | CDR-SB @104 周 | −0.08（−0.35~0.20） | 摘要未报（待核） | ② | L2 [S0334] |
+| liraglutide | GLP-1R | 轻中度 AD，无糖尿病 | 204 | 脑葡萄糖代谢率 | −0.17（−0.39~0.06） | 未动（即主终点） | ③ | L2 [S0335] |
+| AL002 | TREM2（激动） | 早期 AD | 381 | CDR-SB @96 周 | 三档 −0.31 / +0.13 / −0.17 | 动了（sTREM2↓、骨桥蛋白↑） | ② | L2 [S0187] |
+| BIIB080 | MAPT（ASO 降表达） | 轻度 AD（1b 期） | 46 | 安全性 | — | 动了（CSF 总 tau >50%↓） | ①（待核） | 1b：L2 [S0330]；2b：L5 |
+读表的方法：不要横着看「都失败了」，要竖着看「差多少」这一列。CI 越窄，结论越硬。
+
+〔引用〕S0334、S0335、S0187、S0330
+
+##### 五 关卡④：阈值由谁定的 3 种情形与各自的证据
+
+AA 两档阈值 90/75 分诊、90/90 替代；GBSC 四个 CRM 不可互换
+
+5.1 权威给的答案：两档，而且只管专科
+出处：[S0339]｜Palmqvist S, Whitson HE, Allen LA, Suarez-Calvet M, Galasko D, Karikari TK, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement 2025;21(7):e70535. PMID 40729527. DOI 10.1002/alz.70535.
+这是本项目此前一处必须更正的地方，原选题清单写的是「推荐 Se/Sp 均 ≥90% 的血检可替代 PET/腰穿」，只写了半条。原文是两档：
+| 用途 | 阈值要求 | 阴性结果 | 阳性结果 |
+| 分诊（triaging） | Se ≥90% 且 Sp ≥75% | 可排除 AD 病理 | 必须用 PET 或 CSF 确认 |
+| 确认（confirmatory / substitute） | Se ≥90% 且 Sp ≥90% | 可排除 | 可确立 AD 病理 |
+还有 4 条限定，每一条都比阈值本身更重要：
+· 只管专科（specialized memory-care settings），不管基层、不管体检。原题名里 "within specialized care settings" 就是限定语，不能省。
+· 是条件性推荐、低确定性证据（conditional recommendation, low certainty evidence），不是强推荐。
+· 系统评价范围 2019-01 至 2024-11，是 living document，会更新。
+· 原文明确警告：「there is significant variability in diagnostic test accuracy and many commercially available BBM tests do not meet these thresholds, especially using a single cutoff」，大量市售检测达不到阈值，尤其是用单切点的时候。
+这最后一句是整份指南里最有产业价值的一句。 它等于官方承认：单切点不够用，双切点（或多阈值）是必要方向。 而这也正是 [S0038]、[S0037]、[S0054] 3 篇独立研究共同的结论。
+指南还给了「什么情况下不该开这个检查」的清单（这部分很少有人引用，但对市场部很有用）：
+· 不是抗淀粉样治疗的候选者、且不愿知道自己脑内淀粉样状态的病人；
+· 有明确可纠正的暂时性原因（抑郁、药物、未治疗的睡眠障碍、急性丧亲、甲状腺疾病），应先处理这些，确认认知损害仍存在后再考虑；
+· 预期寿命有限的高龄者（脑淀粉样状态在该人群的临床意义未明）；
+· 有未研究清楚的干扰病史（神经囊尾蚴病、化疗/放疗史、慢性创伤性脑病）；
+· 有干扰标志物水平的合并症或用药（严重慢性肾病、ALS）。
+5.2 阈值不可移植的 3 条独立证据
+证据一：同队列换阈值，特异性从 69.0% 变 89.7%（[S0054]，见 2.1）。这是最直接的。
+证据二：参考物质不可互换（[S0341]）。没有溯源 → 没有统一绝对值 → 不可能有唯一 cut-off。
+证据三：换场景掉档（[S0038]）。专科 89–91% → 基层 85%；≥80 岁 83%。
+5.3 双切点：所有研究指向同一个方向
+| 研究 | 单切点的问题 | 双切点的代价 | 双切点的收益 |
+| [S0038]（1767 例，专科+基层） | 基层准确率只有 85% | 排除 12–17% 中间结果 | 准确率 → 92–94% |
+| [S0037]（391+121 例，中国） | 社区单测中间结果 31.4% | 临床 10.6%、社区 16.5% | 提高特异性不降敏感性 |
+| [S0339]（指南） | "尤其单切点"达不到阈值 | 未量化 | — |
+| [S1132]（204 例，单中心真实世界，Lumipulse） | 单测 p-tau217 AUC 0.883 | 中间风险压到 < 15% | 双切点目标 90% 敏感度与 90% 特异度，判为低、中、高三档 |
+第 4 行是 2026 年 10 月 28 日补检新增的一项真实世界验证（[S1132]｜Streamlining Alzheimer's disease diagnosis: real-world validation of two-cut-off diagnostic models based on plasma p-tau/Aβ42 ratios. J Neurol 2026;273(6):306. PMID 42101517）。204 名来自罗马 Tor Vergata 记忆门诊的门诊病人，全部做了腰椎穿刺取脑脊液与配对采血，参照标准是脑脊液 p-tau181/Aβ42 ≥ 0.069，平台是 Lumipulse[S1132]。[S1132] 的做法与 §2.3 的 [S0038] 不同：[S0038] 预设阈值，这项研究用 ROC 事后定双切点，目标是 90% 敏感度与 90% 特异度各一个。
+[S1132] 给出的数字有 3 组。第一组，单项里 p-tau217 判别力最高，AUC 0.883。第 2 组，2 个比值都优于对应的单项，p-tau181/Aβ42 是 0.928、p-tau217/Aβ42 是 0.894。第 3 组，双切点模型把中间风险分类压到 15% 以下，并且在女性、75 岁以下、认知未受损者里表现略好[S1132]。
+这 3 组数字里有 1 处与本卷其他材料方向不一致，必须写明。 这项研究里 p-tau181/Aβ42（0.928）高于 p-tau217/Aβ42（0.894），而本卷 §2.4 的两份 meta、§2.1 的 CLEAR-AD、卷十七与卷十八的横向档案都给出 p-tau217 优于 p-tau181。本卷列出 3 个候选解释，都无法用摘要判定〔L0〕：一是样本量只有 204 例，AUC 差 0.034 落在单中心抽样误差范围内；二是参照标准用的是脑脊液 p-tau181/Aβ42，用 p-tau181 作参照时 p-tau181 类指标天然占便宜；三是这项研究的人群是记忆门诊连续病例，非 AD 病种占比与本卷其他队列不同。第 2 个解释是本卷最看重的，因为参照标准与被比较的指标共用同一个分子时，判别力会被系统性抬高。
+这项研究还有一个本卷要等的数字没有拿到。 它做了慢性肾病、性别、年龄（<75 与 ≥75）、认知损害（MMSE ≥26 与 <26）4 组亚组分析，看这些因素对血浆标志物水平的影响[S1132]。摘要只写了"做了亚组分析"，没有报结果。§2.3 里 [S0038] 的结论是"慢性肾病不影响准确率"，而卷二十二 §9.7 的 [S1129] 给出肾功能对假阴性与假阳性的双向影响，这 3 条能不能对齐，要等这项研究的亚组表。本卷把这一条登记为待取，不写结论。
+这 4 条合起来是一个明确的产品结论：双切点属于门槛，不属于可选项。 任何只报一个 cut-off 的方案，在 2026 年的指南与文献环境下都站不住。
+5.4 2 个 cut-off 的数值查不到，本卷把查不到的范围写清
+[S0342] 给了 2 个具体值：p-tau217/Aβ42 > 1.2、p-tau217 > 0.46 pg/mL（348 例认知未受损者，AUC 0.91）。这是我能找到的最具体的公开阈值。
+但要注意：
+· 这对数值来自认知未受损人群，终点是"脑 Aβ 阳性"，不是"AD 诊断"。搬到有症状人群里用，就是本文第 5 节刚批评过的错误。
+· 单位与平台绑定（Lumipulse、pg/mL）。换平台必须重建。
+· CLEAR-AD 的 Mayo 阈值与 Fujirebio 阈值具体数值，我没有拿到（论文给了效能与灰区比例，具体 cut-off 值需查专题附表）。这一条是真实的缺口，不是我偷懒。
+
+〔引用〕S0339、S0038、S0037、S0054、S0341、S1132、S1129、S0342
+
+##### 一 3 段时间轴：每段的起点、终点与判据
+
+%p-tau217 反推 tau 时钟，中位绝对误差 3.0–3.7 年，只能筛人不能算命
+
+〔溯源〕✔　中间那一段的全部数字来自 [S0336]：中位绝对误差三到 3.7 年、5 种检测都能建出模型。前后 2 段不引文献，因为它们标的是「无法直接验证」，病理起点到标志物转阳这一段，没有人能在生前反复取病理；症状出现到功能受损这一段，用的是量表自身的 MCID。「约提前十五到 20 年」后面带问号，是因为它出自 PET 模型的推断而不是队列实测，本节不把它当作已核实数字。
+AD 的自然史可以切成 3 段。以前只有中段和末段能测，现在第一段也有读数了。
+病理开始积累 标志物转阳 症状出现 功能受损
+（不可测） → （可测，本卷） → （可测，临床） → （可测，量表）
+↑ ↑ ↑
+Aβ 开始沉积 %p-tau217 转阳 CDR/MCI 诊断 ADL 下降
+约提前 15–20 年？ ↑ ↑
+「时钟」估计这里 已知
+| 段 | 能测什么 | 误差多大 | 谁在用 |
+| 病理起 → 标志物转阳 | 间接推断（PET 模型、尸检队列） | 无法直接验证，没有人能在生前反复做病理 | 只有研究者 |
+| 标志物转阳 → 症状出现 | %p-tau217 时钟（[S0336]） | 中位绝对误差 3.0–3.7 年 | 试验申办方 |
+| 症状出现 → 功能受损 | CDR-SB / ADAS-cog / iADRS | 各自有最小临床重要差异（MCID） | 临床与试验 |
+这张表的用法：任何号称能算"你还有几年"的产品，先问它落在哪一段、误差多大。只有中间那段有 2026 年的实证支持，而且误差是 3–4 年。
+
+〔引用〕S0336
+
+##### 四 2×2 矩阵：按 Aβ 与 tau 分出的 4 类病人
+
+阳性者中仅 57% 是已成立 AD；2×2 矩阵的右下格指向原发 tau 病
+
+〔溯源〕✔　矩阵里的比例与预测值全部来自 [S0337]（BioFINDER-2，350 例，同期测 %p-tau217 与 eMTBR-tau243）：左上 4 成五、右上 5 成五、eMTBR-tau243 判「tau-PET 高负荷」的 PPV 7 成六、NPV 9 成。生物学定义与分期框架来自 [S0138]，中国共识对它的复述见 [S0347]。这个 2×2 的切法是我方为提高可用性做的重排〔L0〕，原文给的是 2 个指标的连续值与阈值，不是四格；把它压成四格会丢掉「阈值附近的人怎么办」这一层，§4.1 的「缺的那一格」就是在讲这个损失。
+选题清单要求的产出是「%p-tau217 × eMTBR-tau243 → 4 类病人 → 4 种处置」。做成这样：
+| | eMTBR-tau243 阴性 | eMTBR-tau243 阳性 |
+| %p-tau217 阳性 | Aβ 有，缠结少 <br>比例：350 中约 156 例（45%）<br>含义：AD 病理存在但 tau 未成势，或 tau 尚未成为症状主因<br>处置：查其他病因；若确为 AD 早期，是抗 Aβ 的优先人群（tau 低，疗效预期更好）；进入随访观察 | Aβ + 缠结都有 = 已成立 AD <br>比例：350 中 194 例（55%）<br>含义：AD 病理很可能就是症状原因；认知下降更快、tau 累积更多<br>处置：符合条件者考虑抗 Aβ；同时是 tau 疗法的目标人群 |
+| %p-tau217 阴性 | 无 AD 病理 <br>绝大多数人在这里<br>处置：AD 路径排除，转向其他病因（血管性、LBD、FTD、抑郁、药物…） | ⚠️ 逻辑上不该存在的一格 <br>见下 |
+4.1 缺失的那 1 格：Aβ 阳性、tau 阴性的临床含义
+选题清单要求"说出缺的那一格"。我的答案是 2 层：
+第一层：右下格（%p-tau217 阴性 / eMTBR-tau243 阳性）近乎为空。
+在 AD 里，tau 缠结几乎总是伴随 Aβ。如果出现"缠结阳性但 Aβ 阴性"，通常意味着三件事之一：
+· 不是 AD。而是原发性 tau 病（PSP、CBD、FTD-tau）；
+· 检测误差（eMTBR-tau243 假阳性）；
+· 极端早期的 tau 起始（有争议，证据弱）。
+所以这一格承担的是"分诊出口"的功能。这个出口指向非 AD 的 tau 病。而目前没有任何血液标志物能可靠区分这些 tau 病。 这是 B7（tau 疗法）里"tau 为什么比 Aβ 难"的结构性原因之一：你连"是哪种 tau 病"都还没法用血区分。
+第 2 层：更重要的"缺格"是矩阵本身少了一根轴。
+这个 2×2 只有 2 个血液标志物，没有 tau 的"位置"信息。
+· eMTBR-tau243 告诉你"缠结多少"，不告诉你"缠结在哪"。
+· 而 Braak 分期的核心恰恰是位置（内嗅 → 海马 → 新皮层）。
+· 原文也承认：eMTBR-tau243 判"tau-PET 高负荷"的 PPV 只有 76%、NPV 90%，能较好地排除高负荷，但不能可靠确认。
+[L0] 这个矩阵的第三根轴是 tau PET，而且短期内换不掉。依据：eMTBR-tau243 对"高 tau-PET 负荷"的 PPV 76% / NPV 90% 是不对称的，NPV 高说明"阴性可信"，PPV 76% 说明"阳性不够可信"。含义：血液 Core 2 目前适合做"排除高 tau"，不适合单独做"确认高 tau"。 需要确认时还得做 PET。对产品定位的直接含义：把 eMTBR-tau243 说成"替代 tau PET"是超范围；说成"减少不必要的 tau PET"才准确。如果我错了：如果后续研究把 PPV 提到 90% 以上，那这条要改。判决点：看有没有更大样本的 PPV 验证。
+4.2 用这个矩阵回答一个具体问题
+「一个 72 岁、MMSE 24、血浆 %p-tau217 阳性的人，能不能用 lecanemab？」
+按矩阵走：
+· %p-tau217 阳性 → 有资格（确认了 Aβ 病理）。
+· 但不能直接用药。要先问：他的症状是 AD 造成的吗？→ 需要 Core 2。
+· 查 eMTBR-tau243：
+· 阳性 → 已成立 AD，用药的理由充分；同时要评估 ARIA 风险（APOE 基因型，见 B5）。
+· 阴性 → Aβ 有、缠结少。这时候用药的获益预期更好（tau 低），但"症状是否由 AD 造成"仍未确认，需要找其他原因。这是一个临床上真实的两难，矩阵不能替你决定。
+· 无论哪条路，MRI 基线 + APOE 基因型是必做项（[S0343] donanemab 适当使用建议）。lecanemab 有另一份对应的适当使用建议，即 Cummings 等 2023 年发表在 J Prev Alzheimers Dis 的那篇（[S0122]）。本库对这一篇只读到摘要，摘要写明这份建议依据的是二、三期试验的入排标准，监测要求围绕 ARIA 与输注反应展开，APOE 基因型这一条没有出现在摘要里，因此这里只把 [S0122] 当作「另一份文件存在」的证据，不引它的具体条目。
+读者需要注意第 3 步那个两难：eMTBR-tau243 阴性在"用药获益"上是好消息（tau 低），在"诊断确定性"上是坏消息（症状可能不是 AD）。同一个结果，2 个方向。这是本卷最需要讲清的一点，也是最容易被简化掉的一点。
+
+〔引用〕S0337、S0138、S0347、S0343、S0122
+
+##### 一 地形分 3 层：证、平台、通道，3 层各自决定一件不同的事
+
+中国 AD 诊断市场地形：证十四张、平台不决定效能、通道最难
+
+中国 p-tau217 的市场可以摆成 3 层。第一层是有没有证，第 2 层是在什么平台上跑，第 3 层是能不能收费。这 3 层按难度依次排列：证已经不难拿了，平台可以买，通道与阈值才是真正卡住的地方。
+第一层，注册证。 截至 2026 年 10 月，NMPA 发出的 p-tau217 相关注册证是 14 张，归属 12 家企业，全部是Ⅱ类，全部由省局发证[S0001]–[S0014]。这个结构有 2 个直接后果。一是拿证不需要多中心临床试验审批，门槛比Ⅲ类低得多。二是证号本身不代表效能经过审评，Ⅱ类证写的是「某标志物体外定量检测」，不是「AD 诊断」。所以在这一层做差异化几乎没有空间：14 张证里有 12 家企业在做同一件事，其中诺唯赞与宇测各拿 2 张[S0005][S0004]。
+第 2 层，平台。 这一层比第一层复杂，因为「平台」这个词被用得很乱。进口侧有 3 条线：罗氏的 Elecsys 全自动电化学发光、富士瑞必欧的 Lumipulse 全自动化学发光、以及 Quanterix 的 Simoa 单分子阵列。国产侧有 2 个方向：一是自建全自动化学发光，二是自研单分子。CLEAR-AD 那项研究把 9 种检测放在同一批血样上比，结论是平台名称不决定效能，检测本身才决定效能，同一批样本里最好的到 0.930，最差的 2 家只有 0.773 与 0.550[S0054]。所以「国产」与「进口」不是分层轴，检测质量才是。
+第 3 层，通道。 这一层决定钱从哪里来。检测要进医院并收费，要走「立项—定价—支付」3 步：国家医保局的立项指南只解决第一步，省级定价解决第 2 步，医保支付是第 3 步。B2 用一整卷讲这 3 步的区别，这一卷不重复，只记一句结论：立项不等于定价，定价不等于支付。这一层的证据目前最弱，因为立项指南与各省价格文件本卷都没有拿到原文，只能按 B2 的 L5 记录使用。
+一条判断〔L0〕：壁垒不在前 2 层。 证可以再拿，平台可以买，14 张证与 9 种检测已经把「能不能做出来」这件事解决了。真正难的是第 3 层与阈值本地化这两件事，而这两件事都不由文献决定，由地方价格体系与本地金标准样本决定。
+〔溯源〕✔　本节 3 层的划分是我方按「拿证—上平台—进收费」这条实际路径做的归类〔L0〕，不是任何一份文件的结构。可核部分：14 张证与 12 家企业、全部Ⅱ类、省局发证，逐条对应 [S0001] 到 [S0014]，证号与注册人在卷一 §5 的表中逐行列出，可到 NMPA 查询库按证号复核；9 种检测的同批血样比较与 0.550 到 0.930 的区间见 [S0054]。不能核的部分：立项与定价的具体文件本卷未取到原文，第 3 层只能沿用 B2 的 L5 记录，不在这里当结论。
+
+〔引用〕S0001、S0014、S0005、S0004、S0054
+
+## 本卷参考文献
+
+[S0001] 广东唯实生物技术. 磷酸化tau-217蛋白(p-tau217)检测试剂盒: 粤械注准20262400411[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0004] 苏州宇测生物科技. 磷酸化tau-217蛋白测定试剂盒（单分子免疫荧光法）: 苏械注准20262400803[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2026[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0005] 湖南诺唯赞医疗科技. 磷酸化Tau 217蛋白(p-Tau 217)检测试剂盒: 湘械注准20242400296[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2024[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0014] 重庆宇测生物科技. 磷酸化tau-217蛋白(p-tau-217)测定试剂盒: 渝械注准20252400299[EB/OL]. 国家药品监督管理局 医疗器械注册信息, 2025[2026-10-26]. https://datasearch.nmpa.gov.cn/datasearch/search-result.html. https://datasearch.nmpa.gov.cn/datasearch/search-result.html
+[S0037] WANG J, HUANG S, LAN G, et al. Diagnostic accuracy of plasma p-tau217/Aβ42 for Alzheimer's disease in clinical and community cohorts[J]. Alzheimers Dement, 2025, 21(3): e70038. https://pubmed.ncbi.nlm.nih.gov/40156286/
+[S0038] PALMQVIST S, WARMENHOVEN N, ANASTASI F, et al. Plasma phospho-tau217 for Alzheimer's disease diagnosis in primary and secondary care using a fully automated platform[J]. Nat Med, 2025, 31(6): 2036-2043. https://pubmed.ncbi.nlm.nih.gov/40205199/
+[S0054] LV X, SHEN K, ZHAO Q, et al. Head-to-head comparison of plasma biomarker assays across platforms for amyloid pathology in a multicenter cohort[J]. Sci Bull (Beijing), 2026, 71(17): 4506-4515. https://pubmed.ncbi.nlm.nih.gov/42633973/
+[S0122] CUMMINGS J, APOSTOLOVA L, RABINOVICI GD, et al. Lecanemab: Appropriate Use Recommendations[J]. J Prev Alzheimers Dis, 2023, 10(3): 362-377. https://doi.org/10.14283/jpad.2023.30
+[S0134] GRIMM HP, SCHUMACHER V, SCHÄFER M, et al. Delivery of the Brainshuttle™ amyloid-beta antibody fusion trontinemab to non-human primate brain and projected efficacious dose regimens in humans[J]. MAbs, 2023, 15(1): 2261509. https://doi.org/10.1080/19420862.2023.2261509
+[S0138] JACK CR, ANDREWS JS, BEACH TG, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup[J]. Alzheimers Dement, 2024, 20(8): 5143-5169. https://doi.org/10.1002/alz.13859
+[S0187] MUMMERY CJ, MAYORGA AJ, SIMMONS A, et al. The TREM2 agonistic antibody AL002 in early Alzheimer's disease: a phase 2 randomized trial[J]. Nature medicine, 2026, 32(5): 1708-1716. https://doi.org/10.1038/s41591-026-04273-1
+[S0330] MUMMERY CJ, BÖRJESSON-HANSON A, BLACKBURN DJ, et al. Tau-targeting antisense oligonucleotide MAPTRx in mild Alzheimer's disease: a phase 1b, randomized, placebo-controlled trial[J]. Nature medicine, 2023, 29(6): 1437-1447. https://doi.org/10.1038/s41591-023-02326-3
+[S0334] CUMMINGS JL, ATRI A, SANO M, et al. Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials[J]. Lancet (London, England), 2026, 407(10544): 2167-2179. https://doi.org/10.1016/s0140-6736(26)00459-9
+[S0335] EDISON P, FEMMINELLA GD, RITCHIE C, et al. Liraglutide in mild to moderate Alzheimer's disease: a phase 2b clinical trial[J]. Nature medicine, 2026, 32(1): 353-361. https://doi.org/10.1038/s41591-025-04106-7
+[S0336] PETERSEN KK, MILÀ-ALOMÀ M, LI Y, et al. Predicting onset of symptomatic Alzheimer's disease with plasma p-tau217 clocks[J]. Nature medicine, 2026, 32(3): 1085-1094. https://doi.org/10.1038/s41591-026-04206-y
+[S0337] MATTSSON-CARLGREN N, PALMQVIST S, HORIE K, et al. Integration of plasma eMTBR-tau243 and p-tau217 in the diagnosis and stratification of Alzheimer's disease: a prospective cohort study[J]. The Lancet. Neurology, 2026, 25(4): 357-367. https://doi.org/10.1016/s1474-4422(26)00029-3
+[S0339] PALMQVIST S, WHITSON HE, ALLEN LA, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2025, 21(7): e70535. https://doi.org/10.1002/alz.70535
+[S0341] ASHTON NJ, KESHAVAN A, BRUM WS, et al. The Alzheimer's Association Global Biomarker Standardization Consortium (GBSC) plasma phospho-tau Round Robin study[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2025, 21(2): e14508. https://doi.org/10.1002/alz.14508
+[S0342] OLVERA-ROJAS M, SEWELL KR, KARIKARI TK, et al. Influence of medical conditions on the diagnostic accuracy of plasma p-tau217 and p-tau217/Aβ42[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2025, 21(2): e14430. https://doi.org/10.1002/alz.14430
+[S0343] RABINOVICI GD, SELKOE DJ, SCHINDLER SE, et al. Donanemab: Appropriate use recommendations[J]. The journal of prevention of Alzheimer's disease, 2025, 12(5): 100150. https://doi.org/10.1016/j.tjpad.2025.100150
+[S0347] 北京医学会检验医学分会, 上海医学会检验医学分会. 阿尔茨海默病血液蛋白标志物及其检测技术专家共识(2026版)[J]. 中华检验医学杂志, 2026, 49(5): 520-529.
+[S0349] FORTEA J, PEGUEROLES J, ALCOLEA D, et al. APOE4 homozygozity represents a distinct genetic form of Alzheimer's disease[J]. Nature medicine, 2024, 30(5): 1284-1291. https://doi.org/10.1038/s41591-024-02931-w
+[S0354] Hoffmann-La Roche. A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Efficacy and Safety Study of Trontinemab in Cognitively Unimpaired Individuals at Risk for Progression to Symptomatic Alzheimer's Disease: NCT07717411[EB/OL]. ClinicalTrials.gov, 2026[2026-10-26]. https://clinicaltrials.gov/study/NCT07717411. https://clinicaltrials.gov/study/NCT07717411
+[S0355] Hoffmann-La Roche. A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Efficacy and Safety Study of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease (MCI to Mild Dementia Due to AD): NCT07170150[EB/OL]. ClinicalTrials.gov, 2025[2026-10-26]. https://clinicaltrials.gov/study/NCT07170150. https://clinicaltrials.gov/study/NCT07170150
+[S0358] RAWAL S, WILDSMITH KR, ALURI J, et al. An Anti-tau Therapeutic Antibody Etalanetug (E2814): A Phase 1, First-in-human (FIH) Study of Single and Multiple Ascending Doses in Healthy Subjects[J]. Alzheimer disease and associated disorders, 2025, 39(3): 151-157. https://doi.org/10.1097/wad.0000000000000680
+[S0361] GEERTS H, BERGELER S, WALKER M, et al. Analysis of clinical failure of anti-tau and anti-synuclein antibodies in neurodegeneration using a quantitative systems pharmacology model[J]. Scientific reports, 2023, 13(1): 14342. https://doi.org/10.1038/s41598-023-41382-0
+[S1129] SHIR D, ALGECIRAS-SCHIMNICH A, PIURA YD, et al. Clinical Factors Associated With Discordant Plasma P-Tau217 and Established Alzheimer Disease Biomarkers[J]. Neurology, 2026, 107(8): e218591. https://pubmed.ncbi.nlm.nih.gov/42821845/
+[S1132] POLI M, BONOMI CG, DI DONNA MG, et al. Streamlining Alzheimer's disease diagnosis: real-world validation of two-cut-off diagnostic models based on plasma p-tau/Aβ42 ratios[J]. J Neurol, 2026, 273(6): 306. https://pubmed.ncbi.nlm.nih.gov/42101517/

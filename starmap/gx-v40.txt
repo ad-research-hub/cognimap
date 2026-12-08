@@ -1,0 +1,409 @@
+# 卷四十 衰老细胞与细胞衰老（脑智图谱 CogniMap · 星图分卷）
+
+> 全库「衰老」出现 75 次、「衰老细胞」只有 9 次且 0 个标题；人额叶 p16 阳性星形胶质随年龄升 6 至 8 倍、AD 15 例高于同龄对照 25 例（P=0.02）；同批样本 GLB1 阳性小胶质升 4.1 倍而 p16 只升 1.6 倍，两个数不是同一个量；去衰老药在 AD 只走到 1 期、5 例、主要终点是入脑
+> 
+> 本卷 11 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 细胞衰老：五个读数、三批计数与四种清除方式的分母（哪几类脑细胞真的会进入衰老状态、认定它需要几个正交读数、人脑里的三批计数各给出多大组间差、斑块与缠结各自把衰老推向哪类细胞、小鼠清除实验的四条限制、SASP 里哪一项在三类样本都被重复测到、以及去衰老药在人体上的分母最大只有 60 例）
+
+##### 0 导读：细胞衰老在全库 170 万字符里只有 9 次「衰老细胞」、0 个标题
+
+5 个核心词合计 21 次、标题 0 个；去衰老 0 次、senolytic 1 次且没有试验编号
+
+全库 49 个文件、1,706,205 字符里，「衰老」出现 75 次，「衰老细胞」只出现 9 次，带这两个词的标题共 5 个，全部在别的卷。前面各卷写到衰老时，写的都是某个具体对象的衰老侧面：小胶质的组蛋白乳酸化、皮层的 DNA 甲基化时钟、少突胶质前体细胞在斑块周围的停滞、胸腺输出下降带来的外周免疫老化。没有一卷回答「这个细胞算不算衰老细胞」。
+本卷只做这一件事：把「细胞衰老」当作一个有判定标准、有细胞类型分布、有干预读数的对象写一遍。写完之后，读者应当能判断一句话能不能说，例如「AD 脑内衰老细胞增多」在什么样本上成立、在什么读数上不成立。
+0.1 立项判据：5 个关键词合计 21 次、0 个标题
+用 scripts/census.py 复算，本次实测为 49 个文件、1,706,205 字符。任务单给的数字与本次一致。
+| 词 | 全文出现 | 带这个词的标题 |
+| 衰老细胞 | 9 | 0 |
+| SASP | 7 | 0 |
+| p16 | 2 | 0 |
+| p21 | 2 | 0 |
+| 半乳糖苷酶 | 1 | 0 |
+| 去衰老 | 0 | 0 |
+| senolytic | 1 | 0 |
+| 衰老 | 75 | 5 |
+第一，5 个核心词合计出现 21 次，标题 0 个。 21 次分布在 39 卷、170 万字符里，平均每 8 万字符一次，说明这些词每次都在别的论证里被顺带提一句。
+第二，去衰老 0 次，senolytic 1 次。 干预这一侧比机制这一侧更空。全库唯一一次 senolytic 出现在讨论小胶质清除的段落里，没有对应的中文词，也没有任何试验编号。
+第三，p16 与 p21 各 2 次，都在讲别的细胞。 p16 的两次分别出现在小胶质与少突胶质前体细胞的段落里，p21 的两次同样。同一个分子名在两处出现、两处都没有定义，读者无法知道它们指的是免疫染色阳性、转录本升高，还是通路激活。
+第四，衰老的 75 次里 5 个标题全部落在卷三十一、卷三十二、卷三十三、卷三十四。 卷三十一 §3.3 写衰老小胶质的 H3K18la 直接结合 NFκB 两个亚基的启动子，卷三十三 §5 写皮层专用时钟的效应最大、血液时钟相关 0.32，卷三十二 §5.1 与 §5.2 写斑块周围只有 Olig2 阳性细胞衰老、衰老前体细胞用 HMGB1 挡住邻居分化，卷三十四 §8 写免疫衰老与外周脑对话。5 个标题都在回答「衰老怎样影响某个系统」，没有一个回答「哪些细胞是衰老细胞」。
+0.2 本卷要回答的 7 个问题
+第一个问题：脑内哪几类细胞会进入衰老状态，分裂能力能解释多少。 星形胶质、小胶质、少突胶质前体、内皮与周细胞、神经元五类各有自己的证据强度（见 §1）。
+第 2 个问题：认定一个细胞衰老需要几个读数，哪个读数在人脑里最容易出错。 五个读数各有自己的失效方式（见 §2）。
+第 3 个问题：人脑里到底有没有衰老细胞，直接计数给出多大的组间差。 三批计数与一批反证的分母、抗体与分期都不同（见 §3）。
+第 4 个问题：斑块与缠结各自把衰老推向哪些细胞。 两条病理线的空间关系与模型分歧（见 §4）。
+第 5 个问题：小鼠身上清除衰老细胞改善病理，这个结论能支撑到什么程度。 四种清除方式、四种对照、一条明确的阴性条件（见 §5）。
+第 6 个问题：脑内 SASP 的组分是什么，哪几项在人体样本里被重复测到。 IL-6 是唯一在三类样本里都升高的因子（见 §6）。
+第 7 个问题：去衰老药在 AD 里走到哪一步，人体读数的分母有多大。 4 项试验的最大分母是 60 例，AD 本身只有 5 例（见 §7 与 §8）。
+0.3 来源分级与本卷的三处口径差异
+52 条新登记里 45 条是 L2 原始研究、7 条是 L4。7 条 L4 覆盖标志物分类 [S1653]、SenNet 组织检测推荐 [S1654]、AD 与衰老的因果 [S1655]、脑衰老证据 [S1656]、Bcl-xL 抑制剂毒性改造 [S1657]、SA-β-gal 检测方案 [S1652] 与脑内有丝分裂细胞的判据 [S1662]。综述只用来定原则与分类，不给数值。
+第一处口径差异：物种。 同一句「衰老细胞增多」在小鼠模型、人 iPSC 衍生细胞、人死后组织、人脑类器官四种材料上是四个不同的量。本卷凡写小鼠必带模型名，凡写人必注明是死后组织、离体细胞还是临床试验。
+第二处口径差异：标记。 p16 免疫染色数的是阳性细胞个数；GLB1 免疫染色数的是溶酶体负荷高的细胞；单核转录组算的是基因集评分；SA-β-gal 染色数的是 pH 6.0 下显色的细胞。四个读数在同一个脑区可以给出不同排序，[S1612] 就是实例：GLB1 阳性胶质升 4.0 至 4.6 倍，p16 阳性小胶质只升 1.6 倍。
+第三处口径差异：衰老细胞负荷没有共同单位。 有人说倍数，有人说每平方毫米阳性细胞数，有人说阳性细胞占该细胞类型的百分比，有人说基因集富集分数。本卷在 §9 把这四种单位逐一写出分母，不做换算。
+0.4 三档判断：可以对外说、只在限定条件下说、不能说
+对外能说的 3 条。 人额叶皮层的 p16 阳性星形胶质细胞随年龄升高 6 至 8 倍，AD 组 15 例高于同龄对照 25 例（P=0.02）[S1611]。AD 脑皮层里 GLB1 阳性小胶质、少突胶质与星形胶质分别是对照的 4.1、4.6、4.0 倍，p16 阳性小胶质是 1.6 倍 [S1612]。AD 的首个去衰老药试验完成 5 例，达沙替尼在 4 例的脑脊液里可测到，脑脊液对血浆浓度比 0.421% 至 0.919% [S1622]。
+只在限定条件下说的 4 条。 小鼠清除衰老胶质能保住 tau 病模型的神经元，限定在 PS19 与 INK-ATTAC 组合、在衰老细胞刚出现时清除 [S1632]。D+Q 在 60 例绝经后女性里改善了骨形成标志物，限定在给药后第 2 周与第 4 周、且主要由基线 T 细胞 p16 最高三分位驱动 [S1624]。去衰老药能降低人的衰老细胞负荷，限定在 9 例糖尿病肾病、单次 3 天给药、11 天后取脂肪与皮肤活检 [S1625]。ABT263 类药能改善老年小鼠的神经血管耦合，限定在 24 月龄 C57BL/6、单药、未测人 [S1641]。
+不能说的 4 类。 不能说 AD 病人脑内的衰老细胞已经被计数到一个可比的负荷值（§9.3）。不能说去衰老药在 AD 里有效或无效（§7.3、§8.3）。不能把外周 T 细胞的 p16 当作脑内衰老细胞负荷的替代（§8.1）。不能把小鼠的行为改善写成人的认知改善（§5.5）。
+0.5 与相邻各卷的分工
+与卷三十三 §5 的分工。 表观遗传时钟的构建、皮层专用时钟的效应量、血液时钟相关 0.32 这一整套归卷三十三 §5。本卷 §9.3 只写「转录组时钟」作为一种可被干预改变的读数出现，不写时钟怎么建、不写任何时钟系数。[S1647] 里那句去衰老处理后转录组衰老时钟年轻化的结论，本卷只当作类器官实验的一个终点提一句，时钟本身的解释留给卷三十三。
+与卷三十一的分工。 线粒体功能障碍作为衰老诱导因素、电子传递链亚基的计量、以及衰老小胶质 H3K18la 结合 NFκB 两个亚基启动子的染色质机制归卷三十一。本卷 §6.2 只引 [S1414] 一次，落点在 SASP 的两个输出分子 IL-6 与 IL-8，不重述乳酸代谢与组蛋白修饰的生化链。
+与卷三十二 §5.1 的分工。 少突胶质前体细胞在斑块周围的衰老现象、Olig2 与 NG2 双阳性的计数、以及同一群里星形胶质与小胶质不被波及这一观察，归卷三十二 §5.1。本卷 §1.3 与 §5.2 各引 [S1383] 一次，只用它两点：斑块周围被点名的衰老细胞是前体细胞；清除后斑块负荷与认知改善。本卷不复述它的染色方案与分组。
+与卷三十四 §8 的分工。 免疫衰老的整套内容（胸腺输出、颅骨骨髓、肠道菌群与外周脑对话）归卷三十四 §8。本卷 §8.1 只把外周血 T 细胞的 p16 当作一个可测的生物标志读数，写它与年龄的相关系数，不写 T 细胞亚群变化、不写衰老对外周免疫的影响。
+0.6 细胞衰老的定义只能给状态，给不出阈值
+细胞衰老是一种细胞状态，参与多种生理过程，也与一大谱系年龄相关疾病有关[S1914]。这句话出自国际细胞衰老协会的共识，那篇的标题就叫「为细胞衰老定义一条前进的路」。
+为什么定义里没有阈值。 §2 列的五个读数测的是五件不同的事：p16 数的是细胞周期抑制蛋白的免疫反应性，GLB1 数的是溶酶体负荷高的细胞，lamin B1 看的是核纤层的丰度与核形态，SASP 是一组分泌因子的浓度，53BP1 与 γH2AX 数的是 DNA 双链断裂修复灶。五个读数之间没有必然的同步关系，本卷只能给状态，给不出「到多少算衰老」。
+这条定义推出的一条读法。 §2.1 的 p16 阳性小胶质升 1.6 倍，与 §2.2 的 GLB1 阳性胶质升 4.0 至 4.6 倍，数量级差了一倍以上。两篇文献没有打架，它们数的是不同细胞里不同蛋白的免疫反应性。§3.5 把三批计数的分母、抗体与分期逐项摆开，理由也在这里。
+
+〔引用〕S1653、S1654、S1655、S1656、S1657、S1652、S1662、S1612、S1611、S1622、S1632、S1624、S1625、S1641、S1647、S1414、S1383、S1914
+
+##### 1 脑内会进入衰老状态的是胶质与血管细胞，神经元的证据最弱
+
+分裂细胞（星形胶质、小胶质、少突胶质前体、内皮、周细胞）在定义上先满足条件，终末分化的神经元没有细胞周期可退
+
+1.0 本章导语：分裂能力只解释一半
+细胞衰老的原始定义要求细胞先退出细胞周期，因此分裂细胞（星形胶质、小胶质、少突胶质前体、内皮、周细胞）在定义上更容易满足条件。终末分化的神经元没有细胞周期可退，却仍能表现出一部分衰老特征，这一部分证据在近 5 年才累积起来，强度明显低于胶质。本章按细胞类型逐一写出证据来自哪种材料、给出哪个数，并把「模型里看到」与「人脑里看到」分开。
+1.1 人额叶 44 例里 p16 阳性星形胶质细胞随龄升 6 至 8 倍
+Bhat 等 2012 年在 PLoS One 报告了这批计数 [S1611]。材料是 44 例人额叶皮层（4 例胎脑加 40 例成人），方法是 p16INK4a 与 GFAP 双免疫荧光，每张切片至少数 200 个细胞。成人 35 至 50 岁 6 例、78 至 90 岁 11 例，两组的 p16 阳性星形胶质细胞数相对胎脑升高 6 至 8 倍（P=0.02 与 P<10⁻⁶）。AD 组 15 例相对同龄非 AD 对照 25 例进一步升高（P=0.02）。
+同批样本里小脑星形胶质细胞的 p16 没有升高。如果 p16 升高只是年龄或濒死状态的普遍反应，小脑也应当升高。本卷只取这个空间差异本身。
+体外的部分来自同一篇：5 μM 与 10 μM 的寡聚 Aβ1-42 处理人星形胶质 2 小时，3 天后 SA-β-gal 阳性细胞升高（P=0.017 与 P=0.009），p16 蛋白在 5 μM 处理 24 小时后升高（P=0.02）。体外浓度是微摩尔级，人脑内可溶性 Aβ 的浓度讨论归卷十二，本卷不把这两个数直接对接。
+1.2 小胶质的形态学营养不良与转录组衰老由两套判据得出
+把小胶质叫成衰老细胞，文献里有两条互不依赖的路径。第一条是形态学：Streit 等 2009 年在 19 例人脑里按 Braak 分期定位，tau 阳性结构一律与严重营养不良的破碎小胶质共定位，与激活形态不共定位，且营养不良出现在 tau 病理扩散之前 [S1619]。Lopes 等 2008 年在 24 例 34 至 97 岁的人脑里进一步把营养不良与铁蛋白免疫反应性绑在一起，并用第二套平均死后间隔 10.94±5.69 小时的组织排除了自溶 [S1620]。
+第二条路径是计数：Shahidehpour 等 2021 年用无偏体视学数了人海马与额叶皮层的全部小胶质，结论是营养不良小胶质随龄增加，但增加幅度与总小胶质数随龄增加成比例，因此年龄本身解释不了营养不良形态；AD、路易体痴呆与 LATE 三组病人都多于对照 [S1618]。这一条把形态学改变从「衰老」重新归到「疾病相关」。
+第三条路径直接检验第一条路径的前提。Neumann 等 2023 年在 14 例人脑的颞叶与脑干做双标与三标，结果是 8-OHdG、HO-1、γ-H2AX 与脂褐素与营养不良小胶质不共定位或极少共定位，同一视野内营养不良与分支状小胶质的核周 lamin B1 都没有下降，只有铁蛋白在营养不良小胶质常见 [S1614]。三个读数都不支持「营养不良等于衰老」。本卷因此不使用「营养不良小胶质即衰老小胶质」这一说法。
+1.3 斑块周围被点名的是 Olig2 与 NG2 双阳性的前体细胞
+Zhang 等 2019 年在 AD 病人脑与 AD 小鼠模型里报告，斑块周围的 Olig2 与 NG2 双阳性少突胶质前体细胞表现衰老样表型，读出是 p21/CDKN1A 与 p16/INK4/CDKN2A 蛋白升高加上 SA-β-gal 活性升高；同一批样本里的星形胶质、小胶质与成熟少突胶质没有这一表型 [S1383]。这一条与 §3.2 的人脑成像质谱结论方向相反，两篇的抗体、脑区与分期都不同，本卷在 §4.5 与 §9.2 处理这个冲突，不复述该文的染色与分组细节（见卷三十二 §5.1）。
+1.4 APP/PS1 在斑块出现时已经有衰老内皮与衰老周细胞
+Ting 等 2023 年在 APP/PS1 小鼠与 AD 病人脑血管里找衰老细胞 [S1621]。小鼠部分的结果是：淀粉样沉积出现时，APP/PS1 有衰老内皮与衰老周细胞，野生型同窝没有。离体部分的结果是：衰老内皮 VE-cadherin 表达改变、细胞连接形成丧失、通透性升高。在体部分的结果是：APP/PS1 的衰老内皮位于血管渗漏区，该区 claudin-5 与 VE-cadherin 降低；斑块出现之前的阶段已经有 VE-cadherin 丢失与微循环渗漏。
+作者自己写了限定：衰老血管细胞没有直接出现在渗漏点上，只是邻近。这条证据因此只支持共现，不支持因果。
+1.5 神经元的衰老样状态建立在高比例表达与旁效应上
+Herdy 等 2022 年在 Cell Stem Cell 报告了两层证据 [S1616]。第一层是死后人脑：AD 脑里表达衰老标记的神经元比例显著高于对照，且这些神经元的分布提示旁效应。第二层是患者来源的直接诱导神经元：转录组、表观组与分子标记都指向一个特定的人类神经元衰老样状态，其分泌组与患者脑脊液整合出一个神经元 SASP，能在人星形胶质引起胶质增生。
+计算层面的证据来自 Wu 等 2024 年对多套人脑单核转录组的整合 [S1660]。细胞周期再进入事件主要发生在兴奋性神经元，衰老是其可能的直接终末命运；正常脑衰老过程中这类细胞数量下降，晚发散发性 AD 中反而积累。这一条是推断，本卷把它标为推断类。
+反方向的证据同样清楚。Fancy 等 2024 年的人脑成像质谱里，GLB1 阳性神经元在 AD 与对照之间没有差异，单核转录组里神经元没有衰老通路富集 [S1612]。Torres-Querol 等 2021 年在小鼠短暂大脑中动脉闭塞模型里看到 p16 与 p21 的 mRNA 升高局限在梗死区，p16 主要定位在神经元胞质与小胶质胞质或膜，1 例人卒中标本在梗死周边也见到 P16 升高 [S1661]。这一条说明神经元在急性损伤下确实会上调 p16，但上调的部位在胞质，与细胞周期退出无关。
+两层证据合起来的读法是：人神经元可以有衰老样转录状态，这一点在离体诱导神经元上最清楚；人脑切片上的神经元衰老标记计数没有像胶质那样被两批独立样本重复。
+
+〔引用〕S1611、S1619、S1620、S1618、S1614、S1383、S1621、S1616、S1660、S1612、S1661
+
+##### 2 认定一个脑细胞衰老至少要两个正交读数，单读数在人脑里会出错
+
+五个读数各测一件事：p16 是周期抑制蛋白免疫反应性、GLB1 是溶酶体酶、lamin B1 是核纤层丰度、SASP 是分泌谱、53BP1 与 γH2AX 是修复灶
+
+2.0 本章导语：五个读数测五件事
+衰老细胞的五个常用读数各有自己的物理含义。p16INK4a 是细胞周期抑制蛋白的免疫反应性；GLB1 是溶酶体酸性 β-半乳糖苷酶的免疫反应性或酶活性；lamin B1 是核纤层蛋白 B1 的丰度与核形态；SASP 是一组分泌因子的浓度；53BP1 与 γH2AX 是 DNA 双链断裂修复灶。五个读数之间没有必然同步关系，SenNet 工作组对 14 种组织的推荐意见就是按组织给不同组合 [S1654]，标志物分类综述给出的原则是没有单一标志足以认定衰老 [S1653]，脑内有丝分裂细胞的判据综述给出了同一结论的操作版本 [S1662]。
+2.1 p16 免疫染色在同一队列里只有小胶质过线
+Fancy 等 2024 年的队列 1 给了同一批切片上三种胶质细胞的 p16 阳性比例变化 [S1612]。AD 相对非病对照，p16 阳性小胶质升 1.6 倍（P=0.01），p16 阳性少突胶质升 1.1 倍（P=0.32），p16 阳性星形胶质升 1.3 倍（P=0.31）。三个数字放在一起，只有小胶质这一格过了显著线。
+摘要写的是 up to twofold，正文写的是 1.6 倍。本卷用正文数。这个差别本身说明摘要的措辞会把一个不显著的趋势读成上限值，凡引用倍数都要回到结果段。
+2.2 GLB1 阳性胶质升 4 倍，而 GLB1 本身是溶酶体酶
+同一队列的 GLB1 读数与 p16 完全不同 [S1612]。AD 相对对照，GLB1 阳性小胶质升 4.1 倍（P=0.033），少突胶质升 4.6 倍（P=0.0031），星形胶质升 4.0 倍（P=0.02）；GLB1 阳性内皮与 GLB1 阳性神经元没有差异。
+GLB1 的解释有明确上限。Kurz 等在 2006 年证明 SA-β-gal 染色检出的活性来自溶酶体酸性 β-半乳糖苷酶，衰老细胞的阳性来自溶酶体质量增加 [S1651]。Debacq-Chainiaux 等的标准方案进一步规定，判读依赖 pH 6.0 与细胞融合度这些条件，因此跨实验室的阳性率不能直接比 [S1652]。两个来源合起来的意思是：GLB1 升高说明溶酶体负荷升高，衰老是原因之一，脂褐素沉积与自噬阻断也能造成同样的升高。
+这一条对本卷的直接影响是：§3.2 里 4 倍的 GLB1 差不能单独当作「AD 脑内衰老细胞多 4 倍」来写。这条读数能支持的是「AD 脑内溶酶体负荷高的胶质多 4 倍，其中一部分是衰老细胞」。
+2.3 lamin B1 在人海马星形胶质下降，在小胶质不下降
+lamin B1 丢失作为衰老标记的方法学来源是 Freund 等 2012 年的工作 [S1650]。人脑层面的读数来自 Matias 等 2022 年：非痴呆老年人死后海马颗粒细胞层的 lamin B1 严重下降，伴核内陷增加与核圆度下降，老年小鼠齿状回同样下降 [S1615]。同一篇还发现颗粒细胞层与多形层之间存在差异，说明同一脑区内部也不是均匀的。
+反方向的读数来自 Neumann 等 2023 年：在 14 例人脑的同一视野里，营养不良与分支状小胶质的核周 lamin B1 都没有下降 [S1614]。两条结果可以同时成立，因为细胞类型不同。lamin B1 在人海马星形胶质上是可测的下降，在小胶质上不是。
+2.4 SASP 的组分随细胞类型变，还随诱导通路变
+Bhat 等 2012 年用蛋白阵列测衰老星形胶质的分泌谱，IL-6 升高 10 倍，RANTES、IL-8 与 ICAM-1 至少升高 2 倍，IL-2、IL-3 与 IL-4 几乎没有变化 [S1611]。这一组数字说明 SASP 是有选择性的，不是所有炎症因子一起升高。
+SASP 的启动也可以绕开 p16。Kang 等在 2015 年证明 GATA4 在衰老细胞中稳定、是 SASP 所需，GATA4 的激活依赖 ATM 与 ATR，不依赖 p53 或 p16INK4a，GATA4 在多种组织包括老年脑积累 [S1659]。这一条的直接推论是 p16 阴性不能排除 SASP 阳性，两个读数必须分开测。
+SenNet 的推荐意见把这一点写成操作规则：不同组织用不同标记组合，循环标志只能作为辅助 [S1654]。
+2.5 53BP1 与 p16 在 AD 皮层按深度耦合，24 小时不足以建立因果
+Gutta 等 2024 年用 53BP1 标 DNA 损伤、p16 标衰老，在人死后额叶皮层做逐细胞分析 [S1613]。AD 组 BA9 区的 DNA 损伤显著高于对照。AD 组里带 DNA 损伤的细胞密度随离软脑膜距离增加到约第 V 层，然后向深层下降；p16 阳性细胞的分布与这条曲线重叠；逐细胞看，两个标记的强度在 AD 组紧密相关，在对照组不相关。
+同一篇做了一个时间尺度的检验：用依托泊苷损伤小鼠原代神经元的 DNA，24 小时后衰老相关标记没有变化。作者据此提出在体关系比体外更复杂。这一条对本卷的用处是给「DNA 损伤导致衰老」这句话加一个时间条件：DNA 损伤灶出现与衰老标记出现之间隔着不止 24 小时，横断面的人脑切片无法定出先后。
+
+〔引用〕S1654、S1653、S1662、S1612、S1651、S1652、S1650、S1615、S1614、S1611、S1659、S1613
+
+##### 3 人脑里的直接证据来自三批计数，反证同样具体
+
+44 例由 4 例胎脑与 40 例成人组成、每片至少数 200 个细胞、AD 15 例对同龄非 AD 25 例，p16 阳性星形胶质随龄升 6 至 8 倍（P=0.02）
+
+3.0 本章导语：把「有」拆成三个可证伪的问题
+「AD 脑内有衰老细胞」这句话可以拆成三个问题：有没有、在哪类细胞、比对照多多少。三个问题各有自己的答案形式，混在一起就会得到一句无法检验的断言。本章按三批独立计数逐一写出分母与倍数，再写一批否定性的标记分析，最后写三批计数之间不可比的地方。因果方向的问题另有综述专门讨论，本卷只标注相关 [S1655][S1656]。
+3.1 44 例额叶皮层里 AD 组 15 例高于对照 25 例
+这一批的完整读数在 §1.1 已写，这里只补分母与判读 [S1611]。44 例由 4 例胎脑与 40 例成人组成；成人按 35 至 50 岁与 78 至 90 岁分两组，分别 6 例与 11 例；AD 15 例对同龄非 AD 对照 25 例；每张切片至少数 200 个细胞；统计用 t 检验。
+这批数据能支持的结论是：p16 阳性星形胶质细胞的数量在人额叶皮层随年龄上升，AD 组高于同龄对照。这批数据不能支持的结论有三条：不能给阳性率（原文只给倍数与 P 值，没给百分比），不能给除额叶以外的脑区（小脑是阴性），不能给这些细胞的功能后果（没有做分泌或共培养）。
+3.2 20 例成像质谱里 GLB1 阳性胶质升 4 倍、p16 阳性小胶质升 1.6 倍
+Fancy 等的队列 1 是 10 例 AD（Braak V 至 VI）对 10 例非病对照（Braak 0 至 II），脑区是颞中回，方法是成像质谱，把 GLB1 与 p16 跟五种细胞类型标记共标 [S1612]。GLB1 的三个倍数与 p16 的三个倍数已在 §2.1 与 §2.2 列出。
+队列 2 换了抗体面板与脑区：8 例对照对 9 例 AD（Braak III 至 VI），取内嗅皮层、颞中回与感觉皮层，用自动分割把 19,947 个细胞分成 15 个簇。结果是颞中回里小胶质簇的 GLB1、p21 与 γ-H2AX 阳性比例在 AD 升高，少突胶质簇的 GLB1 升高，内嗅皮层有一个神经元簇的 γ-H2AX 与 p21 升高，所有差异的 P 值都小于 0.1。这一批的显著性阈值比队列 1 宽，本卷在引用时保留这个差别。
+一个阴性结果是结构性的：没有任何一个细胞簇在 AD 里特异地增多，说明阳性比例升高来自已有细胞的状态改变，不来自某类细胞数量扩增。
+3.3 203,970 个核里只有小胶质细胞的衰老基因集显著上调
+同一批作者的队列 2 做了单核 RNA 测序，17 个脑、49 个组织块、203,970 个核，覆盖 7 类细胞 [S1612]。结果按三层写。
+第一层是单基因：衰老相关基因的平均表达以小胶质最高，代表基因是 ATM、RB1、NFATC2 与 GLB1；星形胶质的 TP53 与 GLB1 表达低；少突胶质、前体细胞与血管细胞的衰老通路基因最低，例外是 CDKN1A 在血管细胞高表达；神经元的 GLB1 极低。
+第二层是基因集：只有小胶质的 canonical senescence pathway 在 AD 相对对照显著升高（P=0.0087）；按核计，AD 里衰老核比例升高的只有颞中回与感觉皮层的小胶质。
+第三层是通路方向：小胶质上调 DNA 损伤应答基因 DDB2 与 RRM2B、衰老基因 CDK6、MDM2 与 SMAD2，下调吞噬相关通路；星形胶质、少突胶质与前体细胞下调的是给神经元的营养与代谢支持通路；神经元没有衰老通路富集，上调的是 TGFβ 相关与凋亡通路。
+这三层合起来给出本章最强的一条人脑证据：在转录组这个读数上，AD 里明确进入衰老程序的只有小胶质。
+3.4 14 例人脑里营养不良小胶质不带常规衰老标记
+Neumann 等的这份工作值得单列一节，因为它的结论与前面三批计数冲突，而冲突点是标记选择 [S1614]。样本 14 例，脑区是颞叶与脑干，方法是双标与三标。阴性结果逐项列出：氧化损伤标记 8-OHdG、HO-1 与 γ-H2AX 与营养不良小胶质不共定位或极少共定位；脂褐素同样；lamin B1 在同一视野的两类小胶质里都没有下降。
+阳性的只有铁蛋白，而铁蛋白是铁储存蛋白，与衰老程序没有专属关系。
+这一条否证的是一个具体的推论链：形态学营养不良被叫作衰老，因此营养不良细胞就是衰老细胞。本卷的写法是：形态学改变与衰老标记要分开测，两者在人小胶质上没有对上。
+3.5 三批计数的分母、抗体与分期都不同
+三批计数的可比性有限，差异写在四处。
+分母不同：44 例额叶切片 [S1611]、20 例颞中回组织 [S1612]、14 例颞叶与脑干切片 [S1614]，另有一批组织芯片只报告方向不给例数 [S1617]。抗体不同：p16INK4a 与 GFAP 双标 [S1611]、GLB1 与 p16 加五种细胞标记的成像质谱 [S1612]、8-OHdG 与 HO-1 与 γ-H2AX 与铁蛋白 [S1614]。分期不同：队列 1 的对照是 Braak 0 至 II、AD 是 V 至 VI，队列 2 放宽到 III 至 VI [S1612]；Streit 的 19 例覆盖无病理到重度 [S1619]；体视学那批按病种分组而不是按 Braak [S1618]。死后间隔只有 Lopes 那批明确给了平均 10.94±5.69 小时并用它排除自溶 [S1620]，其余几篇摘要层面没有给。阴性那一批里 [S1613] 与 [S1614] 都只读到摘要。
+四处差异的直接后果是：不能把 6 至 8 倍、4.1 倍与 1.6 倍放进同一张表做剂量反应。本卷在 §9.2 把这三个数各自的分母再写一遍。
+
+〔引用〕S1655、S1656、S1611、S1612、S1614、S1617、S1619、S1618、S1620、S1613
+
+##### 4 斑块把衰老推向小胶质，缠结把衰老推向神经元
+
+距斑块 10 μm 以内 25% 以上的小胶质表达 GLB1，10 μm 以外只有 3%
+
+4.0 本章导语：两条病理线、两套细胞
+AD 的两条核心病理在衰老这件事上分工不同。Aβ 斑块的空间关系强，能在几十微米内改变小胶质的状态；tau 缠结与神经元的对应关系强，含缠结神经元的转录组带衰老签名。两条线的实验材料也不同：斑块线主要靠成像与空间统计，缠结线主要靠显微切割加转录组与转基因小鼠。本章分两条线写，最后写一处模型间的直接冲突。
+4.1 距斑块 10 μm 以内 25% 以上的小胶质表达 GLB1，10 μm 以外 3%
+Fancy 等用队列 1 的成像质谱做了距离分层 [S1612]。定义是把距 4G8 阳性斑块 10 μm 以内的 Iba1 阳性细胞算作斑块周围，10 μm 以外算非斑块区。AD 组里，斑块周围超过 25% 的小胶质表达 GLB1，非斑块区只有 3% 表达 GLB1 或其他衰老标记。
+同一批分析还发现，斑块周围小胶质同时富集 β-淀粉样，且衰老小胶质下调吞噬通路。作者据此提出一个自我强化的循环：斑块诱导小胶质衰老，衰老小胶质吞噬能力下降，斑块清除变慢。
+距离分层能支持的只是空间关联。要排除「衰老小胶质恰好更容易靠近斑块」这一反向解释，需要时间序列，而人脑切片给不了。作者用拟时序分析补了这一层，结论是 DNA 双链断裂、线粒体功能障碍与内质网应激随 β-淀粉样负荷升高而累积，最终导向小胶质衰老。拟时序是计算推断，本卷把它与距离分层分开标注。
+4.2 AD 模型里只有 NFT 呈衰老样，Cdkn2a 与脑萎缩相关
+Musi 等 2018 年做了两组材料 [S1631]。人材料是从死后 AD 脑显微切割的含缠结神经元，表达谱与细胞衰老一致。小鼠材料是四个 AD 转基因模型，结论是 NFT 而非 Aβ 斑块呈现衰老样表型；Cdkn2a 转录水平与脑萎缩、NFT 负荷直接相关。
+这一条把衰老的驱动因素指向 tau。同一篇还把关系延伸到人 PSP 脑，说明这不是 AD 独有。
+Carling 等 2024 年在雌性 P301S tau 小鼠上把两个最强风险等位叠加：APOE4 加 TREM2 R47H 加重额叶皮层过度磷酸化 tau，放大 tau 病诱导的小胶质 cGAS-STING 与下游干扰素反应，这群小胶质的衰老上调依赖 cGAS 与 BAX [S1644]。这一条给出的是分子通路，材料是小鼠，本卷不写成人的通路。
+人源细胞的证据来自 Jin 等 2022 年：唐氏综合征与 AD 的人 iPSC 小胶质在暴露于人脑组织来源的病理性 tau 后进入衰老，I 型干扰素信号升高，敲低 Hsa21 编码的 IFNAR 可逆转这两个表型 [S1646]。这一条的诱导物是 tau，材料是人细胞，与死后脑和小鼠模型互补。
+Suelves 等 2023 年把 5xFAD 与端粒酶 RNA 缺失小鼠杂交：加速衰老使海马下托与皮层第 V 层在早期出现胞内 Aβ 积累，后期相连脑区的斑块与 Aβ 水平反而减少，神经元丢失只出现在有胞内 Aβ 的脑区并与端粒磨损相关 [S1643]。这一条说明衰老程序改变的是 Aβ 在细胞内外的分布，斑块负荷的净变化方向与直觉相反。
+4.3 PS19 小鼠的 p16 阳性星形胶质与小胶质被清除后神经元保住
+Bussian 等 2018 年在 PS19 tau 小鼠上用 INK-ATTAC 做遗传清除，清除时点是 p16INK4A 阳性细胞刚出现时 [S1632]。读出链条是四级：胶质增生被阻止、可溶与不可溶 tau 的过度磷酸化被阻止、神经纤维缠结沉积被阻止、皮层与海马神经元退化被阻止，认知功能保住。第一代 senolytic 药物处理也能调节 tau 聚集。
+这一条是本章唯一的因果链，因为清除工具是遗传的、时点是被控的、读出覆盖从分子到行为四级。这一条的限制写在 §5.1。
+4.4 寡聚 Aβ 在体外把人星形胶质推向衰老，apoE 颗粒能直接伤神经元
+体外诱导的证据有两条。Bhat 等用 5 μM 与 10 μM 寡聚 Aβ1-42 处理人星形胶质，3 天后 SA-β-gal 阳性细胞升高，p16 蛋白在 5 μM 处理 24 小时后升高 [S1611]。Limbad 等用 X 射线把人原代星形胶质诱导成衰老，衰老细胞里谷氨酸与钾转运体基因特异性下调，与皮层神经元共培养时神经元死亡 [S1638]。
+第三条证据来自小胶质分泌的 apoE 颗粒。Wang 等 2024 年发现小胶质与星形胶质产生的 apoE 颗粒粒径不同，小胶质来源的颗粒损害神经突生长与突触、促神经元衰老，敲低颗粒中的 GPNMB 可减轻这些效应；表达人 APOE4 的小胶质比 APOE3 更具神经毒性 [S1645]。
+三条合起来说明 Aβ 与 APOE 都能在体外把非神经元细胞推向衰老，而衰老细胞再通过分泌或代谢支持丧失伤到神经元。体外浓度与共培养比例都不能直接换算到人脑。
+4.5 5XFAD 的 p16 落在神经元，与同年的小胶质结论相反
+Wei 等 2016 年在 5XFAD 小鼠 1 至 18 月龄的海马做衰老基因筛查，结果是所有差异基因里 p16 升高最显著、且在早期即出现；p16 主要定位在神经元，星形胶质有边缘表达，激活的小胶质不表达；p16 与空间认知损害负相关 [S1637]。
+这一条与 §3.3 的人脑单核测序结论相反，与 §4.1 的斑块周围小胶质结论也相反。差异的可能来源有三处：模型不同（5XFAD 是 Aβ 单病理，人脑是混合病理）、时点不同（1 至 18 月龄跨全程，人脑是终末）、抗体与判读不同（免疫荧光定位对胞质与胞核信号的分辨）。
+Sweeney 等 2026 年在 AppNL-G-F 敲入小鼠上做的时间序列更细：4 月龄只有星形胶质的 p21 有组间差异；12 月龄胶质细胞 p16 与 p21 升高、SA-β-gal 活性升高；CD68 阳性小胶质共表达 p21 的比例在海马 73%、皮层 82%；24 月龄变化更明显；神经元没有基因型差异 [S1636]。这一条与 5XFAD 的结论相反，支持小胶质主导。
+本卷的读法是：小鼠模型之间在细胞定位上没有共识，共识只在于「衰老程序被激活」这一层。凡写定位必须带模型名。
+
+〔引用〕S1612、S1631、S1644、S1646、S1643、S1632、S1611、S1638、S1645、S1637、S1636
+
+##### 5 小鼠清除衰老细胞改善病理，四条限制决定它不能直接搬到人
+
+PS19 加 INK-ATTAC 在衰老细胞刚出现时清除能保住神经元；唯一明确的阴性条件是晚期短程治疗
+
+5.0 本章导语：四种清除方式各有自己的对照
+小鼠身上的清除实验分四类：遗传清除（INK-ATTAC 或 p16-3MR）、第一代 senolytic 组合（达沙替尼加槲皮素）、Bcl-2 家族抑制剂（ABT263、ABT737）、以及全身清除。四类各有自己的对照问题：遗传清除的对照是载体或溶剂，组合药的对照是单药与剂量，Bcl-2 抑制剂的对照是血小板毒性，全身清除的对照是组织特异性。本章按这四类写，最后写一条明确的阴性条件。
+5.1 INK-ATTAC 在 PS19 上给出四级因果链
+这条链的读出已在 §4.3 写完 [S1632]。方法学上要补两点：清除是在 p16 阳性细胞刚出现时启动的，属于预防性时点；INK-ATTAC 清除的是全部 p16 高表达细胞，无法区分星形胶质与小胶质各自的贡献。作者在讨论里承认第二点，本卷照写。
+5.2 D+Q 在 APP/PS1 上清掉斑块周围的前体细胞
+Zhang 等 2019 年在 AD 小鼠上用 senolytic 处理，斑块环境里的衰老细胞被选择性清除，神经炎症减轻，Aβ 负荷下降，认知缺陷改善 [S1383]。这条结果清的是前体细胞，与 §5.4 的 Bcl-2 抑制剂结果形成互补。
+同一篇的体外部分把因果往前推了一步：培养的少突胶质前体细胞直接暴露于聚集态 Aβ 会触发衰老。体外到在体的这一步是同一篇完成的，不是两篇拼接。
+5.3 D+Q 在 tau 小鼠上减少 NFT 密度、神经元丢失与脑室扩大
+Musi 等 2018 年对晚期 tau 病理的小鼠用 senolytic 处理，MRI 与病理显示总 NFT 密度下降、神经元丢失减少、脑室扩大减轻 [S1631]。治疗时点已经是有明显病理的晚期，这一点与 §5.1 的预防性时点不同，因此这条结果常被用来支持「晚期干预也可能有用」。
+同一篇没有给降幅百分比，本卷不写「降了多少」。摘要层面的可引量就是三个方向的下降。
+5.4 ABT263 与 ABT737 在三个模型三种读出
+Rachmian 等 2024 年在 5xFAD 上用 ABT-737，衰老小胶质减少而 DAM 群体不受影响，同时认知改善、脑内炎症减轻；同一篇发现 TREM2 缺失小鼠的衰老签名小胶质更少，说明 TREM2 参与维持这一群细胞 [S1634]。
+Gulej 等 2023 年在 p16-3MR 小鼠的全脑照射模型里用 ABT263，衰老内皮被清除后血脑屏障通透性下降、毛细血管化有增加趋势 [S1640]。Ahire 等 2023 年在紫杉醇化疗脑模型上用同一药：5 mg/kg/日、2 个周期各 5 天诱导内皮衰老，伴微血管稀疏、神经血管耦合障碍、血脑屏障破坏与认知损害，3 个月时用 ABT263 或遗传清除都恢复耦合与屏障完整性 [S1649]。Tarantini 等在 24 月龄 C57BL/6 上用同一药，神经血管耦合改善、海马依赖的学习记忆改善，主动脉环的内皮依赖舒张不受影响 [S1641]。
+三个模型的读出分别是小胶质群体、血脑屏障通透性、神经血管耦合，没有一项是 AD 病理本身。Yabluchanskiy 等 2020 年在同一照射模型上清的是衰老星形胶质，读出同样是神经血管耦合与认知 [S1642]。同一实验室在两种细胞上得到同向结果，说明读出可重复，也说明这个读出对细胞类型不特异。
+5.5 3xTg 的阴性条件、全身清除的选择性与四条外推限制
+Ng 等 2024 年在同时有斑块与 tau 的 3xTg 小鼠上比较三种清除：ABT263、D+Q、以及转基因清除 p16 阳性细胞 [S1635]。三种处理都减少小胶质增生、改善淀粉样与 tau 病理，突触功能障碍与神经炎症减轻。疾病更晚期的小鼠接受短程治疗时，这些效果看不到。
+这一条是本卷唯一直接给出「什么时候无效」的实验条件。本卷把它当作外推限制的第一条。
+Ogrodnik 等 2021 年在老年小鼠海马上做了另一种对照：INK-ATTAC 遗传清除与 D+Q 药物清除并联，两种方式都只降低小胶质这一群的 p16Ink4a，都改善认知 [S1633]。两种独立工具得到同一群细胞，这条一致性比任何单一工具的效应量更有说服力。
+四条外推限制写在下面。
+理由一，剂量与暴露不同。 小鼠用 5 mg/kg 达沙替尼加 50 mg/kg 槲皮素，人用 100 mg 加 1,000 mg 固定剂量 [S1622]。按 70 kg 体重折算，人的槲皮素剂量约 14 mg/kg，约为小鼠的 28%；槲皮素在人的脑脊液里测不到。
+理由二，时点不同。 有效的小鼠实验多在病理早期或衰老细胞刚出现时给药 [S1632]，唯一明确无效的条件是晚期短程 [S1635]。
+理由三，细胞类型不同。 同一种药在不同模型上清的是不同细胞：前体细胞 [S1383]、小胶质 [S1634]、内皮 [S1640]、星形胶质 [S1642]。人脑里主导的是哪一群，§3.3 的转录组证据指向小胶质，形态学证据指向不确定 [S1614]。
+理由四，读出不同。 小鼠的认知读出是水迷宫，人的读出是 MoCA 与 CDR，两者没有换算关系。
+
+〔引用〕S1632、S1383、S1631、S1634、S1640、S1649、S1641、S1642、S1635、S1633、S1622、S1614
+
+##### 6 脑内 SASP 的组分随细胞类型变，IL-6 在三类样本里都升高
+
+人星形胶质衰老后 IL-6 升 10 倍、受 p38MAPK 调控；IL-6 是唯一在人细胞、小鼠与脑脊液三类样本里都升高的因子
+
+6.0 本章导语：SASP 是一组分子，不是一个分子
+衰老相关分泌表型包含细胞因子、趋化因子、生长因子与基质重塑酶，具体组分取决于细胞类型、诱导方式与暴露时间。脑内的测量分散在三类样本上：人星形胶质的体外分泌谱、小鼠小胶质的转录与蛋白、人的脑脊液与血浆。本章按这三类写，最后写面板不可移植这一条方法学限制。
+6.1 人星形胶质衰老后 IL-6 升 10 倍，受 p38MAPK 调控
+Bhat 等 2012 年的蛋白阵列结果是本卷唯一一份人细胞的全分泌谱定量 [S1611]。IL-6 升高 10 倍，RANTES、IL-8 与 ICAM-1 至少升高 2 倍，IL-2、IL-3 与 IL-4 几乎没有变化。作者把 IL-6 的升高归到 p38MAPK 通路上。
+10 倍这个数字的分母是衰老前的人星形胶质，不是人脑组织。本卷用它说明分泌谱的选择性，不用它推算脑内 IL-6 浓度。
+6.2 小胶质的 H3K18la 经 NFκB 抬起 IL-6 与 IL-8
+Wei 等 2023 年在自然衰老小鼠与两种 AD 模型（FAD4T 与 APP/PS1）里测到乳酸与泛组蛋白乳酸化升高，H3K18la 在衰老小胶质与海马组织里都升高；H3K18la 通过增加与 Rela（p65）和 NFκB1（p50）启动子的结合激活 NFκB，抬起 SASP 组分 IL-6 与 IL-8 [S1414]。染色质层面的机制细节归卷三十一 §3.3，本卷只取它的输出：两个细胞因子。
+这一条的价值在于它给了 SASP 一个可测的上游：H3K18la。这一条同时也说明 SASP 的调控可以在转录层发生，不必经过 DNA 损伤。
+6.3 衰老小胶质下调吞噬通路，斑块清除变慢
+Fancy 等 2024 年的单核测序里，AD 小胶质下调的基因富集在吞噬相关通路，与既往关于衰老小胶质吞噬能力下降的报告一致 [S1612]。Choi 等 2023 年从另一个方向补上因果：抑制小胶质自噬会让小胶质脱离斑块、抑制疾病相关小胶质表型、加重病理，自噬缺陷促发的衰老样小胶质以 Cdkn1a/p21Cip1 升高与 SASP 为标志，药物清除这些细胞能减轻病理 [S1639]。
+两条合起来的读法是：吞噬下降既是衰老的结果，也是维持衰老的原因。这个循环在小鼠里被两次干预打断过，在人脑里只有相关性。
+6.4 脑脊液 IL-6 与 GFAP 在 5 例给药后升高
+Gonzales 等 2023 年的 AD 试验测了 71 个因子的面板 [S1622]。脑脊液里 IL-6 与 GFAP 在治疗后升高（t(4)=3.913，P=0.008；t(4)=3.354，P=0.028）；脑脊液里 TARC、IL-17A、I-TAC、eotaxin-2、eotaxin 与 MIP-1α 下降；血浆里 IL-17E、IL-21、IL-23、IL-17A/F、IL-17D、IL-10、VEGF、IL-31、MCP-2、MIP-1β 与 MIP-1α 下降，YKL-40 升高。
+IL-6 升高的方向与「清除衰老细胞应当降低 SASP」的预期相反，作者没有给解释，只写需要在有对照的研究里确认。
+6.5 SASP 面板不能跨组织移植
+SenNet 的推荐把这一点写成规则：不同组织用不同的标记组合，循环标志只能辅助 [S1654]。标志物分类综述给出的判读原则更严格：单一标志不足以认定衰老，SASP 组分重叠于多种炎症状态 [S1653]。
+本卷据此不使用「SASP 阳性即衰老细胞」的写法，只写具体分子、样本类型与时间点。
+
+〔引用〕S1611、S1414、S1612、S1639、S1622、S1654、S1653
+
+##### 7 去衰老药在 AD 里只走到 1 期，人体读数的分母最大 60 例
+
+四组分母：早期 AD 5 例、AD 风险老年人 12 例、绝经后女性 60 例、糖尿病肾病 9 例
+
+7.0 本章导语：四组分母，一个共同的缺口
+去衰老药的人体证据分布在四种人群：早期 AD 5 例、AD 风险老年人 12 例、绝经后女性 60 例、糖尿病肾病 9 例，另有特发性肺纤维化 14 例与 12 例。AD 本身只有 5 例，且主要终点是药物入脑而不是疗效。本章按人群逐一写分母、给药方案、主要终点与读出，最后写 Bcl-xL 抑制剂这一类为什么在人身上先走眼科。
+7.1 SToMP-AD 的 5 例与脑脊液里的达沙替尼浓度
+Gonzales 等 2023 年在 Nature Medicine 报告了 AD 的首个去衰老药试验 [S1622]。设计是开放标签、概念验证、1 期、单中心。筛查流程是电话筛查 21 例、到场筛查 13 例、入组 5 例（70 至 82 岁，中位 76，女性 40%）。给药是口服达沙替尼 100 mg 加槲皮素 1,000 mg，6 个两周周期，每周期连服 2 天后休 13 至 15 天，总时长 12 周。主要目标是中枢神经系统穿透，次要目标含安全性、可行性与靶点结合。
+方案文另给了设计理由与随访安排 [S1629]。方案文里的小鼠背景数据属于二手叙述，本卷不引其中的效应量。
+同一试验的入脑读数分三层 [S1622]。血浆层面：达沙替尼在 5 例全部可测，12.7 至 73.5 ng/ml；槲皮素 3.29 至 26.30 ng/ml。脑脊液层面：达沙替尼在 4 例（80%）可测，0.281 至 0.536 ng/ml，定量下限 0.2 ng/ml；槲皮素在脑脊液里治疗前后都测不到，定量下限 1.0 ng/ml。比值层面：4 例的脑脊液对血浆浓度比 0.421% 至 0.919%。
+肿瘤学文献里 100 mg 单次给药后，急性淋巴细胞白血病患者只有 4/25（16%）可测到，范围 0.23 至 0.68 ng/ml；本试验检出比例更高，作者归因于 AD 的血脑屏障受损，这一条是推测。
+槲皮素测不到的后果是明确的：这套组合在脑内实际起作用的主要是达沙替尼，槲皮素是否参与中枢效应无法从这份数据判断。
+7.2 12 例 AD 风险老年人里 MoCA 升 1.0 分，最低分组升 2.0 分
+Millar 等 2025 年在 EBioMedicine 报告了另一项单臂研究 [S1623]。人群是步速慢于 1.0 米/秒且轻度认知障碍的 65 岁以上老年人，属于 AD 风险人群而不是 AD 患者。给药是达沙替尼 100 mg 加槲皮素 1,250 mg，每两周连服 2 天，共 12 周。电话筛查者约 10% 完成干预，最终 12 例。
+读出三条。MoCA 平均升高 1.0 分（95%CI −0.7 至 2.7），不显著。基线 MoCA 最低的那部分人升高 2.0 分（95%CI 0.1 至 4.0），显著。TNF-α 下降 3.0%（95%CI −13.0 至 7.1），不显著；TNF-α 变化与 MoCA 变化负相关（r=−0.65，P=0.02）。
+同一研究的方案文给了同一剂量与周期 [S1630]。
+7.3 60 例绝经后女性的 2 期随机试验主要终点未达标
+Farr 等 2024 年在 Nature Medicine 报告了目前规模最大的去衰老药随机对照试验 [S1624]。人群是 60 至 90 岁绝经后女性 60 例，1:1 随机，开放标签。给药是达沙替尼 100 mg/日连 2 天加槲皮素 250 mg 每日 4 次（1,000 mg/日）连 3 天，每 28 天一轮，20 周共 5 轮。
+主要终点是第 20 周血清 CTx 的百分比变化，两组无差异：D+Q 组中位数 −4.1%（四分位 −13.2 至 2.6），对照组 −7.7%（−20.1 至 14.3），P=0.611。次要终点 P1NP 在第 2 周与第 4 周各比对照高 16%（P=0.020 与 P=0.024），第 20 周无差异。
+探索性分析给了本章最有用的一个分层：基线 T 细胞 p16 最高三分位的人里，P1NP 升 34%（P=0.035）、CTx 降 11%（P=0.049）、桡骨骨密度升 2.7%（P=0.004）；最低两个三分位没有这些反应。作者据此提出疗效可能由基线衰老负荷决定。
+安全性方面，头痛占 53%，无严重或重度不良事件；1 例因 QTc 延长退出。
+这项试验的人群与终点都不是 AD 与认知，阴性的主要终点与阳性的分层假设都不能直接搬到 AD。
+7.4 特发性肺纤维化的 14 例与 12 例，糖尿病肾病 9 例
+Justice 等 2019 年在 14 例稳定期 IPF 上做开放标签试验，D 100 mg/日加 Q 1,250 mg/日、每周 3 天共 3 周，保留率 100%，计划评估 13/14 完成，1 起严重不良事件；6 分钟步行距离、4 米步速与起坐时间显著改善，肺功能与 frailty 指数无变化 [S1626]。
+Nambiar 等 2023 年在 12 例 IPF 上做 1 期单盲随机安慰剂对照，同一剂量、每周连 3 天共 3 周，给药 108/108 次与评估 60/60 次全部完成；安慰剂组非严重不良事件 65 起、D+Q 组 22 起，无 D+Q 相关严重不良事件；睡眠障碍与焦虑在 D+Q 组为 4/6 对 0/6 [S1627]。
+Hickson 等 2019 年在 9 例糖尿病肾病上用 D 100 mg 加 Q 1,000 mg、连 3 天，治疗结束 11 天后取脂肪、皮肤与血，脂肪组织 p16INK4A 与 p21CIP1 阳性细胞、SA-β-gal 阳性细胞、增殖潜力受限的脂肪祖细胞都减少，皮肤表皮 p16 与 p21 阳性细胞减少，循环 IL-1α、IL-6、MMP-9 与 MMP-12 降低 [S1625]。
+三项合起来说明两件事：口服这套组合在 9 至 14 例的病人里可以做到零脱落与零相关严重事件；人体组织里的衰老细胞负荷可以被一次短程给药压低。三项都没有认知终点。
+7.5 navitoclax 这一类先在人身上走眼科
+ABT263（navitoclax）是 Bcl-2 与 Bcl-xL 双抑制剂，作为去衰老药的限速毒性在血小板。综述记载它在 2 期临床因靶向血小板毒性失败，并列出三条改造路线：PROTAC、SNIPER 与前药 [S1657]。He 等 2020 年把 navitoclax 改成 Bcl-xL PROTAC（PZ15227），利用血小板 CRBN 表达低这一点降低毒性，在自然衰老小鼠清除衰老细胞、恢复干祖细胞而不引起严重血小板减少 [S1658]。
+人体验证走的是眼科。Crespo-Garcia 等 2024 年在 Nature Medicine 报告 UBX1325（foselutoclax）在晚期糖尿病黄斑水肿的 1 期单次递增剂量研究，主要目标安全性耐受性达成，注册号 NCT04537884；同一篇的前临床部分显示高糖诱导内皮衰老、破坏跨内皮连接，小鼠模型里清除衰老细胞减少血管渗漏、保住视网膜功能 [S1628]。
+Drake 等 2024 年在 EAE 小鼠上给了另一条脑内读数：ABT-263 减少脊髓的小胶质与巨噬细胞，降低运动症状严重度、改善视觉敏锐度、促神经元存活、减轻白质炎症 [S1648]。这条是小鼠、疾病是多发性硬化模型，本卷只用它说明 navitoclax 类药能进脑并动小胶质。
+
+〔引用〕S1622、S1629、S1623、S1630、S1624、S1626、S1627、S1625、S1657、S1658、S1628、S1648
+
+##### 8 能当终点的人体读数只有三类，影像与认知在 5 例里没有变化
+
+SToMP-AD 的主要终点是入脑、没有对照；5 例里认知与影像都没有显著变化，作者自己写明没有把握度检验疗效
+
+8.0 本章导语：终点要先问分母是什么
+一个读数能不能当终点，取决于三件事：能不能在活人身上重复测、变异的来源是不是干预、变化幅度有没有超过测量误差。本章按这三条逐一检查 p16、药物浓度、认知与影像、SASP 四类读数，最后写反应者分层这一条现在还只有探索性证据的做法。
+8.1 外周 T 细胞的 p16 变体 5 与年龄相关 0.51
+Farr 等的试验在方法学上做了一件对本卷很有用的事：把 T 细胞 p16 的两个转录本分开测 [S1624]。在 228 名 23 至 88 岁女性的预试验里，p16 变体 1 加 5 的合并测定在年轻女性里离散度很大，变体 5 在年轻女性里极低；在 60 名受试者里，合并测定与年龄相关不好，变体 5 与年龄的相关 r=0.51（P<0.001）。
+这条读数的用处是分层，不是诊断。这个读数测的是外周血 T 细胞，与脑内衰老细胞负荷之间没有建立过换算关系。本卷因此把它写成「可用于挑选高负荷受试者的外周标志」，不写成「脑内衰老的读数」。
+8.2 脑脊液里的药物浓度不等于靶点结合
+SToMP-AD 的主要终点是脑脊液药物浓度，达成的方式是 4/5 例可测 [S1622]。这个终点证明药进了脑脊液，没有证明药进了脑实质、也没有证明它在脑内清除了衰老细胞。
+靶点结合的证据在同一个试验里是间接的：脑脊液 IL-6 与 GFAP 升高，多个 SASP 因子下降。这些变化方向不一致，作者自己写需要对照研究确认。
+入脑只是必要条件，到脑内衰老细胞减少还隔着脑实质暴露与细胞清除两步。
+8.3 认知与影像在 5 例里没有变化，不能读成无效
+SToMP-AD 的次级终点里，MoCA 与 CDR-SOB 从基线到治疗结束没有显著变化，MRI 的总脑体积、灰质与白质密度、左右海马体积都没有显著变化，唯一显著的是 HVLT-R 即时回忆下降 [S1622]。作者写明研究没有设计也没有把握度去检验疗效。
+12 例那项研究里 MoCA 升 1.0 分不显著，基线最低组升 2.0 分显著 [S1623]。两项研究的方向不一致，样本量都在 15 例以下，随访都在 12 周。
+三条合起来的结论是：现有 AD 与 AD 风险人群的去衰老药试验没有一项以认知为主要终点，也没有一项有对照。本卷不使用「去衰老药改善认知」这一表述。
+8.4 SASP 方向不一致：脑脊液 IL-6 升，血浆 11 个因子降
+同一份 71 因子面板里，脑脊液与血浆的变化方向不同 [S1622]。脑脊液里 IL-6 与 GFAP 升高，TARC、IL-17A、I-TAC、eotaxin-2、eotaxin 与 MIP-1α 下降。血浆里 IL-17E、IL-21、IL-23、IL-17A/F、IL-17D、IL-10、VEGF、IL-31、MCP-2、MIP-1β 与 MIP-1α 下降，YKL-40 升高。
+两个隔室的方向相反可以有三种解释：药物在中枢与外周的暴露不同、衰老细胞在不同组织的清除程度不同、以及采样时点相对给药时点的差异。三种解释都需要有对照的设计才能分开。
+本卷因此不把任何一个 SASP 因子写成疗效标志。可写的是方向与隔室。
+8.5 先分层再谈疗效：高负荷者的反应更大
+两项研究给了同向的分层结果。60 例试验里，基线 T 细胞 p16 最高三分位的人对 D+Q 有骨代谢反应，最低两个三分位没有 [S1624]。9 例糖尿病肾病试验里，全部受试者的脂肪与皮肤衰老细胞都下降，作者没有做分层 [S1625]。
+分层的含义是：如果疗效取决于基线衰老负荷，那么不分层的阴性结果与分层后的阳性结果可以同时成立。这一条现在是假设，需要预设分层的对照试验检验。
+
+〔引用〕S1624、S1622、S1623、S1625
+
+##### 9 衰老细胞负荷还没有跨研究可比的单位
+
+GLB1 阳性胶质升 4.0 至 4.6 倍与 p16 阳性小胶质升 1.6 倍出自同批 10 例对 10 例，差的是标记物不是人群
+
+9.1 倍数、阳性率、基因集评分各有自己的分母
+三种写法在本卷引用的文献里都出现过。倍数的分母是对照组的阳性细胞数，例如 GLB1 阳性小胶质 4.1 倍 [S1612]。阳性率的分母是该细胞类型的全部细胞，例如斑块周围 25% 以上的小胶质表达 GLB1 [S1612]。基因集评分的分母是该细胞类型的核数与基因集大小，例如 203,970 个核里的衰老核比例 [S1612]。
+三种写法不能互换：倍数随对照组接近零而放大，阳性率随细胞类型标记漏检而缩小，基因集评分依赖基因集定义。人额叶那批 6 至 8 倍与 4.1 倍不是同一个量 [S1611][S1612]。
+9.2 人脑计数与小鼠计数的分母不同
+人脑计数的分母是一片切片上该细胞类型的阳性细胞数，受切片厚度、抗体穿透与取样脑区影响。小鼠计数的分母常是整个脑区或流式分选后的活细胞，受消化效率影响。两套分母之间没有换算系数。
+本卷引用的小鼠数字因此只用于方向与机制：INK-ATTAC 清除保住神经元 [S1632]、D+Q 清掉斑块周围前体细胞 [S1383]、ABT263 改善神经血管耦合 [S1641]。这些都不写成「人脑里会降多少」。
+9.3 跨研究可比的衰老负荷单位还没有建立
+现在唯一在人身上可重复测的衰老负荷读数是外周 T 细胞的 p16 变体 5，它与年龄相关 0.51 [S1624]。脑内的负荷只能靠死后组织计数 [S1611][S1612] 或脑脊液蛋白 [S1622]，两者都没有与 T 细胞读数建立换算。
+这一格空着，直接后果是所有「去衰老药降低了脑内衰老负荷」的说法都缺一个在体读数。现有的人体证据测的是外周组织与脑脊液，不是脑实质。
+9.4 与四卷的接口
+与卷三十三 §5 的接口在转录组时钟：类器官实验里去衰老处理使转录组衰老时钟年轻化 [S1647]，时钟本身的构建与解释归卷三十三。
+与卷三十一的接口在线粒体：衰老诱导因素里的线粒体功能障碍、以及小胶质 H3K18la 的染色质机制归卷三十一，本卷只取 SASP 的两个输出 [S1414]。
+与卷三十二 §5.1 的接口在前体细胞：斑块周围 Olig2 与 NG2 双阳性细胞的衰老现象归卷三十二，本卷只引一次 [S1383]。
+与卷三十四 §8 的接口在免疫衰老：外周免疫老化归卷三十四，本卷只把 T 细胞 p16 当读数。
+
+〔引用〕S1612、S1611、S1632、S1383、S1641、S1624、S1622、S1647、S1414
+
+##### 10 收尾：可以说的、不许说的、还空着的与没做完的
+
+6 句可以对外说、6 句禁语、6 个还空着的问题，另有 7 件没做完（绝对计数没拿到、单核数据没重跑、fisetin 无 AD 人体数据）
+
+10.1 可以对外说的话与对应的原始读数
+第一句，人额叶皮层的 p16 阳性星形胶质细胞随年龄升高 6 至 8 倍，AD 组高于同龄对照。 读数来自 44 例（4 例胎脑加 40 例成人）、每片至少 200 个细胞、AD 15 例对 25 例 P=0.02 [S1611]。
+第二句，AD 脑皮层里 GLB1 阳性小胶质、少突胶质与星形胶质分别是对照的 4.1、4.6、4.0 倍。 读数来自 10 例 AD 对 10 例对照的成像质谱，脑区是颞中回 [S1612]。
+第三句，同一批样本里 p16 阳性小胶质只升 1.6 倍，少突胶质与星形胶质的 p16 变化不显著。 三个数分别是 1.1 倍（P=0.32）与 1.3 倍（P=0.31）[S1612]。
+第四句，AD 的首个去衰老药试验完成 5 例，达沙替尼在 4 例脑脊液里可测，浓度 0.281 至 0.536 ng/ml。 主要终点是入脑，没有对照 [S1622]。
+第五句，60 例绝经后女性的 2 期随机试验主要终点未达标，最高三分位者有反应。 主要终点 CTx 的 P=0.611，最高三分位 P1NP 升 34%、CTx 降 11%、桡骨骨密度升 2.7% [S1624]。
+第六句，小鼠清除衰老胶质能保住 tau 病模型的神经元，条件是衰老细胞刚出现时清除。 工具是 PS19 加 INK-ATTAC [S1632]。
+10.2 六句禁语与各自不能说的理由
+不能说「AD 脑内衰老细胞增多 4 倍」。 4 倍这个数来自 GLB1 免疫反应性，GLB1 是溶酶体酶，脂褐素沉积与自噬阻断都能抬高它 [S1651][S1652]。
+不能说「p16 是衰老细胞的特异标志」。 同一队列里三种胶质只有小胶质过线，且 p16 阴性的细胞仍可有 SASP [S1612][S1659]。
+不能说「去衰老药在 AD 里有效」。 5 例、无对照、主要终点是入脑，认知与影像都没有显著变化 [S1622]。
+不能说「去衰老药在 AD 里无效」。 同一份数据没有把握度检验疗效，作者自己写明这一点 [S1622]。
+不能说「营养不良小胶质就是衰老小胶质」。 14 例人脑里 8-OHdG、HO-1、γ-H2AX 与 lamin B1 四个读数都不支持这个等同 [S1614]。
+不能说「小鼠清除了衰老细胞，人脑里的衰老细胞也能被清除」。 剂量、时点、细胞类型与读出四项都不同，且唯一明确的阴性条件是晚期短程治疗 [S1635]。
+10.3 还空着的问题
+第一，已知人脑皮层里 p16 与 GLB1 阳性胶质随 AD 升高，不知道这些细胞在体时是否处于不可逆的周期退出。 死后切片给的是终末状态，拟时序是计算推断 [S1612]。
+第二，已知小胶质是转录组层面唯一显著的一群，不知道星形胶质与前体细胞的蛋白层面变化为什么与转录组不一致。 两批人脑研究的细胞类型结论相反 [S1611][S1612][S1383]。
+第三，已知达沙替尼能进脑脊液，不知道它是否进入脑实质、在脑内达到的浓度是否足以清除衰老细胞。 脑脊液对血浆比 0.421% 至 0.919%，槲皮素测不到 [S1622]。
+第四，已知 60 例试验里高负荷者有反应，不知道这个分层能否在 AD 人群里复现。 现有 AD 试验只有 5 例，没有分层 [S1624][S1622]。
+第五，已知外周 T 细胞 p16 变体 5 与年龄相关 0.51，不知道它与脑内衰老负荷的相关。 两者从未在同一批人身上同时测过 [S1624]。
+第六，已知小鼠晚期短程治疗无效，不知道人的有效时间窗在哪里。 人的试验都在 12 周上下，随访不足以定位窗口 [S1635][S1622]。
+10.4 与卷三十三、卷三十一、卷三十二、卷三十四的接缝
+接缝一，卷三十三 §5 的表观遗传时钟。 本卷 §9.4 只写去衰老处理使转录组时钟年轻化这一条读数 [S1647]，时钟的构建、皮层专用时钟与血液时钟相关 0.32 归卷三十三。
+接缝二，卷三十一 §3.3 的衰老小胶质 H3K18la。 本卷 §6.2 只取 IL-6 与 IL-8 两个输出 [S1414]，染色质与乳酸代谢归卷三十一。
+接缝三，卷三十二 §5.1 的前体细胞衰老。 本卷 §1.3 与 §5.2 各引一次 [S1383]，斑块周围 Olig2 阳性细胞的计数与染色归卷三十二。
+接缝四，卷三十四 §8 的免疫衰老。 本卷 §8.1 只把 T 细胞 p16 当读数 [S1624]，胸腺输出、颅骨骨髓与肠道归卷三十四。
+10.5 这一卷没有做完的事
+第一，人脑 p16 阳性细胞的绝对计数没有拿到。 Bhat 那篇只给倍数与 P 值，图里的百分比没有进正文，本卷因此不能给「每平方毫米多少个」或「阳性率百分之几」[S1611]。
+第二，人脑单核测序的原始数据集没有重跑。 本卷引用的是 [S1612] 的结果表与独立复现声明，没有下载数据自己算基因集评分。
+第三，fisetin 的人体试验没有找到以 AD 为适应症的读出。 检索到的 fisetin 人体研究以 COVID-19 与骨代谢为主，AD 方向只有前临床 [S1657]。本卷因此没有写 fisetin 在 AD 的任何人体数据。
+第四，navitoclax 在 AD 的人体试验不存在。 这一类药的人体数据在眼科 [S1628]，脑内数据全部来自小鼠 [S1648][S1640][S1641]。
+第五，SASP 的脑内浓度没有直接测量。 所有 SASP 数字来自脑脊液、血浆或体外分泌谱，没有脑间质液的微透析数据。
+第六，槲皮素的脑内暴露是一个空洞。 5 例试验里脑脊液测不到，动物数据提示能进脑，人的脑实质浓度未知 [S1622]。
+第七，本卷没有做自己的元分析。 三批人脑计数的抗体、脑区与分期都不同，合并会造出一个不存在的均值，因此只并列不合并。
+<!-- REFS_AUTO -->
+
+〔引用〕S1611、S1612、S1622、S1624、S1632、S1651、S1652、S1659、S1614、S1635、S1383、S1647、S1414、S1657、S1628、S1648、S1640、S1641
+
+## 本卷参考文献
+
+[S1383] ZHANG P, KISHIMOTO Y, GRAMMATIKAKIS I, et al. Senolytic therapy alleviates Aβ-associated oligodendrocyte progenitor cell senescence and cognitive deficits in an Alzheimer's disease model[J]. Nat Neurosci, 2019, 22(5): 719-728. https://pubmed.ncbi.nlm.nih.gov/30936558/
+[S1414] WEI L, YANG X, WANG J, et al. H3K18 lactylation of senescent microglia potentiates brain aging and Alzheimer's disease through the NFκB signaling pathway[J]. J Neuroinflammation, 2023, 20(1): 208. https://pubmed.ncbi.nlm.nih.gov/37697347/
+[S1611] BHAT R, CROWE E P, BITTO A, et al. Astrocyte senescence as a component of Alzheimer's disease[J]. PLoS One, 2012, 7(9): e45069. https://pubmed.ncbi.nlm.nih.gov/22984612/
+[S1612] FANCY N N, SMITH A M, CARAMELLO A, et al. Characterisation of premature cell senescence in Alzheimer's disease using single nuclear transcriptomics[J]. Acta Neuropathol, 2024, 147(1): 78. https://pubmed.ncbi.nlm.nih.gov/38695952/
+[S1613] GUTTA G, MEHTA J, KINGSTON R, et al. DNA Damage and Senescence in the Aging and Alzheimer's Disease Cortex Are Not Uniformly Distributed[J]. Biomedicines, 2024, 12(6): 1327. https://pubmed.ncbi.nlm.nih.gov/38927534/
+[S1614] NEUMANN P, LENZ D E, STREIT W J, et al. Is microglial dystrophy a form of cellular senescence? An analysis of senescence markers in the aged human brain[J]. Glia, 2023, 71(2): 377-390. https://pubmed.ncbi.nlm.nih.gov/36286188/
+[S1615] MATIAS I, DINIZ L P, DAMICO I V, et al. Loss of lamin-B1 and defective nuclear morphology are hallmarks of astrocyte senescence in vitro and in the aging human hippocampus[J]. Aging Cell, 2022, 21(1): e13521. https://pubmed.ncbi.nlm.nih.gov/34894056/
+[S1616] HERDY J R, TRAXLER L, AGARWAL R K, et al. Increased post-mitotic senescence in aged human neurons is a pathological feature of Alzheimer's disease[J]. Cell Stem Cell, 2022, 29(12): 1637-1652.e6. https://pubmed.ncbi.nlm.nih.gov/36459967/
+[S1617] IDDA M L, MCCLUSKY W G, LODDE V, et al. Survey of senescent cell markers with age in human tissues[J]. Aging (Albany NY), 2020, 12(5): 4052-4066. https://pubmed.ncbi.nlm.nih.gov/32160592/
+[S1618] SHAHIDEHPOUR R K, HIGDON R E, CRAWFORD N G, et al. Dystrophic microglia are associated with neurodegenerative disease and not healthy aging in the human brain[J]. Neurobiol Aging, 2021, 99: 19-27. https://pubmed.ncbi.nlm.nih.gov/33422891/
+[S1619] STREIT W J, BRAAK H, XUE Q S, et al. Dystrophic (senescent) rather than activated microglial cells are associated with tau pathology and likely precede neurodegeneration in Alzheimer's disease[J]. Acta Neuropathol, 2009, 118(4): 475-485. https://pubmed.ncbi.nlm.nih.gov/19513731/
+[S1620] LOPES K O, SPARKS D L, STREIT W J. Microglial dystrophy in the aged and Alzheimer's disease brain is associated with ferritin immunoreactivity[J]. Glia, 2008, 56(10): 1048-1060. https://pubmed.ncbi.nlm.nih.gov/18442088/
+[S1621] TING K K, COLEMAN P, KIM H J, et al. Vascular senescence and leak are features of the early breakdown of the blood-brain barrier in Alzheimer's disease models[J]. Geroscience, 2023, 45(6): 3307-3331. https://pubmed.ncbi.nlm.nih.gov/37782439/
+[S1622] GONZALES M M, GARBARINO V R, KAUTZ T F, et al. Senolytic therapy in mild Alzheimer's disease: a phase 1 feasibility trial[J]. Nat Med, 2023, 29(10): 2481-2488. https://pubmed.ncbi.nlm.nih.gov/37679434/
+[S1623] MILLAR C L, ILOPUTAIFE I, BALDYGA K, et al. A pilot study of senolytics to improve cognition and mobility in older adults at risk for Alzheimer's disease[J]. EBioMedicine, 2025, 113: 105612. https://pubmed.ncbi.nlm.nih.gov/40010154/
+[S1624] FARR J N, ATKINSON E J, ACHENBACH S J, et al. Effects of intermittent senolytic therapy on bone metabolism in postmenopausal women: a phase 2 randomized controlled trial[J]. Nat Med, 2024, 30(9): 2605-2612. https://pubmed.ncbi.nlm.nih.gov/38956196/
+[S1625] HICKSON L J, LANGHI PRATA L G P, BOBART S A, et al. Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease[J]. EBioMedicine, 2019, 47: 446-456. https://pubmed.ncbi.nlm.nih.gov/31542391/
+[S1626] JUSTICE J N, NAMBIAR A M, TCHKONIA T, et al. Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study[J]. EBioMedicine, 2019, 40: 554-563. https://pubmed.ncbi.nlm.nih.gov/30616998/
+[S1627] NAMBIAR A, KELLOGG D, JUSTICE J, et al. Senolytics dasatinib and quercetin in idiopathic pulmonary fibrosis: results of a phase I, single-blind, single-center, randomized, placebo-controlled pilot trial on feasibility and tolerability[J]. EBioMedicine, 2023, 90: 104481. https://pubmed.ncbi.nlm.nih.gov/36857968/
+[S1628] CRESPO-GARCIA S, FOURNIER F, DIAZ-MARIN R, et al. Therapeutic targeting of cellular senescence in diabetic macular edema: preclinical and phase 1 trial results[J]. Nat Med, 2024, 30(2): 443-454. https://pubmed.ncbi.nlm.nih.gov/38321220/
+[S1629] GONZALES M M, GARBARINO V R, MARQUES ZILLI E, et al. Senolytic Therapy to Modulate the Progression of Alzheimer's Disease (SToMP-AD): A Pilot Clinical Trial[J]. J Prev Alzheimers Dis, 2022, 9(1): 22-29. https://pubmed.ncbi.nlm.nih.gov/35098970/
+[S1630] MILLAR C L, ILOPUTAIFE I, BALDYGA K, et al. Rationale and Design of STAMINA: Senolytics To Alleviate Mobility Issues and Neurological Impairments in Aging, A Geroscience Feasibility Study[J]. Transl Med Aging, 2023, 7: 109-117. https://pubmed.ncbi.nlm.nih.gov/40248131/
+[S1631] MUSI N, VALENTINE J M, SICKORA K R, et al. Tau protein aggregation is associated with cellular senescence in the brain[J]. Aging Cell, 2018, 17(6): e12840. https://pubmed.ncbi.nlm.nih.gov/30126037/
+[S1632] BUSSIAN T J, AZIZ A, MEYER C F, et al. Clearance of senescent glial cells prevents tau-dependent pathology and cognitive decline[J]. Nature, 2018, 562(7728): 578-582. https://pubmed.ncbi.nlm.nih.gov/30232451/
+[S1633] OGRODNIK M, EVANS S A, FIELDER E, et al. Whole-body senescent cell clearance alleviates age-related brain inflammation and cognitive impairment in mice[J]. Aging Cell, 2021, 20(2): e13296. https://pubmed.ncbi.nlm.nih.gov/33470505/
+[S1634] RACHMIAN N, MEDINA S, CHERQUI U, et al. Identification of senescent, TREM2-expressing microglia in aging and Alzheimer's disease model mouse brain[J]. Nat Neurosci, 2024, 27(6): 1116-1124. https://pubmed.ncbi.nlm.nih.gov/38637622/
+[S1635] NG P Y, ZHANG C, LI H, et al. Senescence Targeting Methods Impact Alzheimer's Disease Features in 3xTg Mice[J]. J Alzheimers Dis, 2024, 97(4): 1751-1763. https://pubmed.ncbi.nlm.nih.gov/38306030/
+[S1636] SWEENEY E M, ABATE G, BAKKER B R V, et al. Cell Type-Specific Expression of p16, p21, and p53 Reveals Age-Dependent Glial Senescence in the AppNL-G-F Mouse Model of Alzheimer's Disease[J]. Aging Cell, 2026, 25(4): e70478. https://pubmed.ncbi.nlm.nih.gov/41979288/
+[S1637] WEI Z, CHEN X C, SONG Y, et al. Amyloid β Protein Aggravates Neuronal Senescence and Cognitive Deficits in 5XFAD Mouse Model of Alzheimer's Disease[J]. Chin Med J (Engl), 2016, 129(15): 1835-1844. https://pubmed.ncbi.nlm.nih.gov/27453234/
+[S1638] LIMBAD C, ORON T R, ALIMIRAH F, et al. Astrocyte senescence promotes glutamate toxicity in cortical neurons[J]. PLoS One, 2020, 15(1): e0227887. https://pubmed.ncbi.nlm.nih.gov/31945125/
+[S1639] CHOI I, WANG M, YOO S, et al. Autophagy enables microglia to engage amyloid plaques and prevents microglial senescence[J]. Nat Cell Biol, 2023, 25(7): 963-974. https://pubmed.ncbi.nlm.nih.gov/37231161/
+[S1640] GULEJ R, NYÚL-TÓTH Á, AHIRE C, et al. Elimination of senescent cells by treatment with Navitoclax/ABT263 reverses whole brain irradiation-induced blood-brain barrier disruption in the mouse brain[J]. Geroscience, 2023, 45(5): 2983-3002. https://pubmed.ncbi.nlm.nih.gov/37642933/
+[S1641] TARANTINI S, BALASUBRAMANIAN P, DELFAVERO J, et al. Treatment with the BCL-2/BCL-xL inhibitor senolytic drug ABT263/Navitoclax improves functional hyperemia in aged mice[J]. Geroscience, 2021, 43(5): 2427-2440. https://pubmed.ncbi.nlm.nih.gov/34427858/
+[S1642] YABLUCHANSKIY A, TARANTINI S, BALASUBRAMANIAN P, et al. Pharmacological or genetic depletion of senescent astrocytes prevents whole brain irradiation-induced impairment of neurovascular coupling responses protecting cognitive function in mice[J]. Geroscience, 2020, 42(2): 409-428. https://pubmed.ncbi.nlm.nih.gov/31960269/
+[S1643] SUELVES N, SALEKI S, IBRAHIM T, et al. Senescence-related impairment of autophagy induces toxic intraneuronal amyloid-β accumulation in a mouse model of amyloid pathology[J]. Acta Neuropathol Commun, 2023, 11(1): 82. https://pubmed.ncbi.nlm.nih.gov/37198698/
+[S1644] CARLING G K, FAN L, FOXE N R, et al. Alzheimer's disease-linked risk alleles elevate microglial cGAS-associated senescence and neurodegeneration in a tauopathy model[J]. Neuron, 2024, 112(23): 3877-3896.e8. https://pubmed.ncbi.nlm.nih.gov/39353433/
+[S1645] WANG N, CAI L, PEI X, et al. Microglial apolipoprotein E particles contribute to neuronal senescence and synaptotoxicity[J]. iScience, 2024, 27(6): 110006. https://pubmed.ncbi.nlm.nih.gov/38868202/
+[S1646] JIN M, XU R, WANG L, et al. Type-I-interferon signaling drives microglial dysfunction and senescence in human iPSC models of Down syndrome and Alzheimer's disease[J]. Cell Stem Cell, 2022, 29(7): 1135-1153.e8. https://pubmed.ncbi.nlm.nih.gov/35803230/
+[S1647] AGUADO J, AMARILLA A A, TAHERIAN FARD A, et al. Senolytic therapy alleviates physiological human brain aging and COVID-19 neuropathology[J]. Nat Aging, 2023, 3(12): 1561-1575. https://pubmed.ncbi.nlm.nih.gov/37957361/
+[S1648] DRAKE S S, ZAMAN A, GIANFELICE C, et al. Senolytic treatment diminishes microglia and decreases severity of experimental autoimmune encephalomyelitis[J]. J Neuroinflammation, 2024, 21(1): 283. https://pubmed.ncbi.nlm.nih.gov/39487537/
+[S1649] AHIRE C, NYUL-TOTH A, DELFAVERO J, et al. Accelerated cerebromicrovascular senescence contributes to cognitive decline in a mouse model of paclitaxel (Taxol)-induced chemobrain[J]. Aging Cell, 2023, 22(7): e13832. https://pubmed.ncbi.nlm.nih.gov/37243381/
+[S1650] FREUND A, LABERGE R M, DEMARIA M, et al. Lamin B1 loss is a senescence-associated biomarker[J]. Mol Biol Cell, 2012, 23(11): 2066-2075. https://pubmed.ncbi.nlm.nih.gov/22496421/
+[S1651] LEE B Y, HAN J A, IM J S, et al. Senescence-associated beta-galactosidase is lysosomal beta-galactosidase[J]. Aging Cell, 2006, 5(2): 187-195. https://pubmed.ncbi.nlm.nih.gov/16626397/
+[S1652] DEBACQ-CHAINIAUX F, ERUSALIMSKY J D, CAMPISI J, et al. Protocols to detect senescence-associated beta-galactosidase (SA-betagal) activity, a biomarker of senescent cells in culture and in vivo[J]. Nat Protoc, 2009, 4(12): 1798-1806. https://pubmed.ncbi.nlm.nih.gov/20010931/
+[S1653] HERNANDEZ-SEGURA A, NEHME J, DEMARIA M. Hallmarks of Cellular Senescence[J]. Trends Cell Biol, 2018, 28(6): 436-453. https://pubmed.ncbi.nlm.nih.gov/29477613/
+[S1654] SURYADEVARA V, HUDGINS A D, RAJESH A, et al. SenNet recommendations for detecting senescent cells in different tissues[J]. Nat Rev Mol Cell Biol, 2024, 25(12): 1001-1023. https://pubmed.ncbi.nlm.nih.gov/38831121/
+[S1655] SAEZ-ATIENZAR S, MASLIAH E. Cellular senescence and Alzheimer disease: the egg and the chicken scenario[J]. Nat Rev Neurosci, 2020, 21(8): 433-444. https://pubmed.ncbi.nlm.nih.gov/32601397/
+[S1656] BAKER D J, PETERSEN R C. Cellular senescence in brain aging and neurodegenerative diseases: evidence and perspectives[J]. J Clin Invest, 2018, 128(4): 1208-1216. https://pubmed.ncbi.nlm.nih.gov/29457783/
+[S1657] NEGI A, VOISIN-CHIRET A S. Strategies to Reduce the On-Target Platelet Toxicity of Bcl-xL Inhibitors: PROTACs, SNIPERs and Prodrug-Based Approaches[J]. Chembiochem, 2022, 23(12): e202100689. https://pubmed.ncbi.nlm.nih.gov/35263486/
+[S1658] HE Y, ZHANG X, CHANG J, et al. Using proteolysis-targeting chimera technology to reduce navitoclax platelet toxicity and improve its senolytic activity[J]. Nat Commun, 2020, 11(1): 1996. https://pubmed.ncbi.nlm.nih.gov/32332723/
+[S1659] KANG C, XU Q, MARTIN T D, et al. The DNA damage response induces inflammation and senescence by inhibiting autophagy of GATA4[J]. Science, 2015, 349(6255): aaa5612. https://pubmed.ncbi.nlm.nih.gov/26404840/
+[S1660] WU D, SUN J K, CHOW K H. Neuronal cell cycle reentry events in the aging brain are more prevalent in neurodegeneration and lead to cellular senescence[J]. PLoS Biol, 2024, 22(4): e3002559. https://pubmed.ncbi.nlm.nih.gov/38652714/
+[S1661] TORRES-QUEROL C, TORRES P, TORRES P, et al. Acute ischemic stroke triggers a cellular senescence-associated secretory phenotype[J]. Sci Rep, 2021, 11(1): 15752. https://pubmed.ncbi.nlm.nih.gov/34344977/
+[S1662] GILLISPIE G J, SAH E, KRISHNAMURTHY S, et al. Evidence of the Cellular Senescence Stress Response in Mitotically Active Brain Cells-Implications for Cancer and Neurodegeneration[J]. Life (Basel), 2021, 11(2): 153. https://pubmed.ncbi.nlm.nih.gov/33671362/
+[S1914] GORGOULIS V, ADAMS P D, ALIMONTI A, et al. Cellular Senescence: Defining a Path Forward[J]. Cell, 2019, 179(4): 813-827. https://pubmed.ncbi.nlm.nih.gov/31675495/

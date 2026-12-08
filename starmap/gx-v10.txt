@@ -1,0 +1,457 @@
+# 卷十 燃尽型斑块（脑智图谱 CogniMap · 星图分卷）
+
+> 一个旧词查到底：定义、反证、以及它在 C 分里不算数
+> 
+> 本卷 8 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 地基：正常脑、病理与临床评估（正常脑→病理判读→临床评分，所有机制星脚下踩的那一层）
+
+##### 1 这个词到底指什么：5 个名字、2 套体系、一条原始定义
+
+这个词到底指什么：五个名字、两套体系、一条原始定义
+
+要讨论一种斑块，先确定说的是同一个东西。这一章把 5 个名字、2 套体系与原始定义对上。
+1.1 先解决名字问题
+如果你在文献里检索「燃尽型斑块」，会遇到至少 5 个词。这 5 个词不是随机出现的同义词，能看出使用者属于哪一代人、用哪一套体系：
+| 词 | 谁在用 | 出处年份 | 含义侧重 |
+| primitive / classic / compact | 银染时代的神经病理学 | 1987 起 | 三型并列的 1 组，compact 是第三型 |
+| burned-out | 美式拼写，教科书与综述 | 1987 起 | compact 的别名，强调「像烧尽的灰」 |
+| burnt-out | 英式拼写，欧洲作者 | 2020 | 同上，只是拼写不同 |
+| end-stage | 教科书 | 2010 | 强调「病程终点」这个解释，不是形态 |
+| residual plaque core | 现代疫苗尸检研究 | 2006 / 2019 | 强调「残留下来的核心」，不预设演化 |
+这 5 个词里，前 4 个说的是同一群斑块（区别只在措辞的侧重和拼写习惯）；第 5 个不一样，它描述的是「清除过程结束后剩下的东西」，是一个观察角度，不是一个分型。这一点在 §1.4 展开。
+1.2 原始定义：Probst 1987 的一句话
+所有关于「燃尽型」的说法，最终都追到这一篇：Probst A、Brunnschweiler H、Lautenschlager C、Ulrich J，A special type of senile plaque, possibly an initial stage，Acta Neuropathologica 1987 年第 74 卷第 133–141 页[S0526]。
+这篇的题目说的是「可能是一个初期阶段」。这篇论文真正要报告的是一个更早的斑块类型（无淀粉样、无变性神经突、只有神经毡纹理改变和中央一个细胞）。但它开篇的第一句，顺手把当时通行的三型分法写全了：
+「It is customary to distinguish "primitive", "classic" and "compact" ("burned out") senile plaques in Alzheimer's disease and senile dementia of the Alzheimer type (SDAT). Primitive plaques are characterized by altered neurites without accumulation of amyloid, classic plaques by an amyloid core surrounded by altered neurites and compact plaques by amyloid without pathological neurites.」
+逐句译过来：
+· 通行的分法是三型：primitive、classic、compact（也叫 burned out）。
+· primitive 型：有改变的神经突，但没有淀粉样沉积。
+· classic 型：淀粉样核心，被改变的神经突包围。
+· compact 型：有淀粉样，没有病理神经突。
+这三句话是本卷全部讨论的地基，值得拆开看它到底说了什么：
+第一，这是一套「神经突 + 淀粉样」两维度的分型。 把 2 个变量各取「有/无」，本应得到四格，这里只用了三格：有神经突无淀粉样（primitive）、两者都有（classic）、有淀粉样无神经突（compact）。缺的那一格是「两者都无」。而这一格，恰好就是这篇论文本身要报告的「特殊类型斑块」，所以题目才叫「possibly an initial stage」。
+第二，「burned out」是别名，不是正式名。 原文写的是 compact ("burned out")，括号里的才是俗称。这一点很重要，因为中文文献里常把「燃尽型」当成正式术语，实际上它的正式名是 compact plaque（致密型斑块）。
+第三，定义里没有任何关于「时间」的话。 三型是按当下的形态分的，不是按先后顺序分的。Probst 1987 这一句没有说 primitive 会变成 classic、classic 会变成 compact。这个「变」是后人加上去的，而且加的人自己也承认没有证据（§3）。
+1.3 10 年后的另一套分型：Jankovska 2020 的四型表
+到 2020 年，Jankovska、Olejar、Matej 在 International Journal of Molecular Sciences 上写了一篇把 AD 的斑块与朊蛋白病的斑块并排做形态鉴别的综述，摘要里明确说要做的事是「providing a detailed didactic description and differentiation of diffuse, neuritic, and burnt-out plaques」[S0529]。这是本项目能找到的、唯一一篇把 burnt-out 放进标题级承诺里的现代文献。
+Jankovska 2020 那篇综述给出的是一条四型谱（原文明说「divided into three subcategories」，但实际写出 4 个名字，因为神经炎性斑块内部又分两型）：
+| 型（英文正式名） | 别名 | 直径 | 形态判据 | 刚果红 | 硫磺素 S |
+| Diffuse（弥漫型） | pre-amyloid（前淀粉样） | 10–20 µm | 无定形、边界不清；无营养不良性神经突；无胶质反应、无突触丢失 | 阴性 | 阴性 |
+| Non-cored（无核型） | primitive / immature neuritic | 20–60 µm | 含 Aβ 且有改变的神经突；中央无致密核心 | 阴性（无 β 折叠） | — |
+| Cored（有核型） | classic / dense / mature / focal neuritic | 20–60 µm | 致密核心 + 纤维状 Aβ；周围有 tau 阳性营养不良性神经突、反应性星形胶质、活化微胶质 | 阳性 | 阳性 |
+| Compact（致密型） | burnt-out（燃尽型） | 5–15 µm | 致密核心，周围无神经突成分 | — | — |
+这张表的价值在于它把 §1.2 那句话展开成了可操作的 4 行，而且补了 3 条 Probst 1987 没写的东西：直径、刚果红/硫磺素的反应、以及胶质反应的有无。
+但它也有 2 个必须标出来的问题：
+第一个问题：尺寸那栏的数字不可靠。 「5–15 µm」后面挂的参考文献是 [48]，而 [48] 是一本 2011 年 IntechOpen 出版的编著《Advanced Understanding of Neurodegenerative Diseases》的第 54 页，教科书，不是原始测量。同栏里弥漫型的「10–20 µm」也挂 [48]。所以这 2 个数字的性质是「某本教科书的说法」，不是「某个队列测出来的分布」。本卷引用这个数字时，一律写「Jankovska 2020 引教科书给出的 5–15 µm」，不写「测得」。
+第 2 个问题：compact 那一行的染色反应是空的。 前三型都写了刚果红/硫磺素的结果，唯独 compact 没写。这不是排版遗漏，从机制上讲它本来就难填：如果它真是「致密核心」，β 折叠结构应该存在，刚果红该阳性；但如果它是「残留的蛋白质残骸」，可能已经失去构象。文献在这里留了空白，本卷不替它填。
+1.4 第 5 个名字不是同义词：residual plaque core
+residual plaque core（残留斑块核心）出现在疫苗尸检研究里，见 Nicoll 2006 与 Nicoll 2019[S0531][S0532]。Nicoll 2006 描述斑块被清除后的皮层时有这样一个组合：「a very low plaque burden, sparse residual dense plaque cores, and phagocytosed Abeta within microglia」[S0531]（逐字），斑块负荷极低、稀疏残留的致密斑块核心、微胶质内有被吞噬的 Aβ。
+为什么说它不是同义词？因为两者回答的问题不同：
+· compact / burned-out 回答的是「这块斑块属于哪一型」。这一问属于分类问题，前提是斑块还在、要归到某个盒子里。
+· residual plaque core 回答的是「斑块被清掉之后还剩什么」。这一问属于过程结果问题，前提是这里原本有斑块、现在大部分没了。
+在切片上，两者可能长得一样（都是致密、无神经突的一小团），但前者的语境是「分型」，后者的语境是「清除」。把两者混为一谈，就会得出「凡是致密无神经突的斑块都是被烧尽的」这个结论。而这个结论正是 §7 要推翻的。
+
+〔引用〕S0526、S0529、S0531、S0532
+
+##### 2 形态判据能精确到什么程度：2 条硬的、一条软的、两处冲突
+
+形态判据能精确到什么程度：两条硬的、一条软的、两处冲突
+
+名字对上之后看判据。这一章给 2 条硬判据、一条软判据，并标出两处互相冲突的地方。
+2.1 硬判据一：存在致密淀粉样核
+3 家来源都提到「dense core」：
+· Perl 2010：「a third form of plaque, consisting of a dense core of β A4 that does not show any accompanying dystrophic neurites」[S0528]（逐字）
+· Jankovska 2020：「composed of a dense core that lacks a surrounding neuritic component」[S0529]（逐字）
+· Probst 1987：说的是「amyloid without pathological neurites」，没有用「core」这个词，但从「compact（致密）」这个名字本身可以看出来[S0526]
+「致密」在这里是形态学描述，指淀粉样物质紧密聚集、边界清楚，与弥漫型的「无定形、边界不清」相对。Jankovska 2020 对弥漫型的原文描述是「amorphous amyloid deposits with ill-defined contours」[S0529]（无定形、边界不清）。这就是「致密」的反面。
+2.2 硬判据二：周围没有营养不良性神经突
+这是唯一的、3 家完全一致的判据，也是本卷认为唯一可以直接用的判据：
+Probst 1987：compact 型 = 「amyloid without pathological neurites」 Perl 2010：「does not show any accompanying dystrophic neurites」 Jankovska 2020：「lacks a surrounding neuritic component」
+3 个说法用词不同（pathological neurites / dystrophic neurites / neuritic component），但指向同一件事：斑块周围那一圈变性、肿胀的神经突起不存在。
+这条判据之所以硬，是因为它有明确的「怎么看」，Montine 2012 写清了神经突起要用什么染：首选 Thioflavin S 或改良 Bielschowsky，也可以用淀粉样前体蛋白（APP）、泛素、神经丝或磷酸化 tau 的免疫组化，但要注意「these will identify specific, and partially overlapping, subtypes of dystrophic neurites that may differ in disease relevance」[S0511]（这些抗体识别的是特定且部分重叠的神经突起亚型，其疾病相关性可能不同）。
+这句话是在提醒：用不同抗体看「有没有神经突」，答案可能不一样。 用 APP 看阳性的，用神经丝看未必阳性。所以「无神经突」这个判据，严格说应该写成「用某种特定染色看不到神经突」，文献在写定义时把这一步省了。
+2.3 软判据：尺寸，而且这个数字不能直接用
+Jankovska 2020 给 compact 型的直径是 5–15 µm，弥漫型 10–20 µm，两型神经炎性斑块都是 20–60 µm[S0529]。
+这组数字如果当真，会得到一个反直觉的结论：燃尽型的斑块比弥漫型还小，只有经典斑块的三分之一到四分之一。
+但前面 §1.3 已经说过，这个数字来自教科书（[48] Chuen-Chung 2011, p.54），不是原始测量。而且它和常识有张力：「烧尽」这个隐喻暗示的是「大斑块烧完剩下的小核心」，而 20–60 µm 烧到 5–15 µm，比例上说得通；但如果它只是「小斑块本来就这么大」，就说不通了。本卷的处理是：记下这个数字、标清来源层级、不用它做任何推论。
+顺便说一句：这篇综述对蛋白酶的描述倒是有实据的。这篇综述在讲朊蛋白病时说「Using silver staining methods, amyloid plaques in prion diseases can mimic burnt-out Aβ42 plaques. Nevertheless, unlike Aβ42 plaques, these PrP plaques can be clearly seen with hematoxylin-eosin staining.」[S0529]（用银染时，朊蛋白病的斑块可以模仿燃尽型 Aβ42 斑块；但与 Aβ42 斑块不同，这些 PrP 斑块用 HE 染色就能看清）。这是一条实用的鉴别提示：银染上像燃尽型的，先想想是不是朊蛋白病。
+2.4 一处必须处理的冲突：dense-cored ≠ compact
+这是本卷最需要小心的地方。
+Dickson 与 Vickers 2001 用激光共聚焦把斑块重新分了三型，定义如下（逐字译）[S0535]：
+· fibrillar（纤维型）：中央有 Aβ 团块，带有致密的、辐条状的延伸，通向一个融合的外环。
+· dense-cored（致密核心型）：一个紧密的中央团块，外面包着一个 Aβ 球壳。
+· diffuse（弥漫型）：缺乏可辨认的亚结构，像一团均匀标记的球。
+然后它统计了「每一型里有多少是神经炎性的」：
+| 型 | 临床前病例中的占比 | 其中是神经炎性的比例 | 终末期病例中的占比 | 其中是神经炎性的比例 |
+| diffuse | 53% | 12% | 31% | 24% |
+| fibrillar | 22% | 47% | 49% | 82% |
+| dense-cored | 25% | 82% | 20% | 76% |
+看最后一行：dense-cored 斑块里，82%（临床前）和 76%（终末期）是神经炎性的。也就是绝大多数都有营养不良性神经突。
+这与 Probst 1987 的「compact = amyloid without pathological neurites」正面冲突。
+怎么理解这个冲突？本卷的判断是：2 套体系里的「致密」不是同一件事，理由有 3 条。
+第一，判断「致密」的物理基础不同。 Dickson 2001 用的是 Thioflavin S 染色或 β 淀粉样蛋白免疫标记下的共聚焦形态[S0535]；Probst 1987 用的是银染加光镜[S0526]。Thioflavin S 只染 β 折叠结构的纤维，银染染的是嗜银性物质。两者对「致密」的判读本来就可能不一致。
+第二，「有没有神经突」的判定标准不同。 Dickson 2001 明确说它用「immunolabeled for neurofilament proteins」和 tau 来标记营养不良性神经突，而且发现「30% 的神经丝标记的球状或长条状神经突，核心是 tau 免疫反应性的」[S0535]。同一根神经突，看外面是神经丝，看里面是 tau。用不同标记，会得出「有」或「没有」不同的结论。
+第三，命名逻辑不同。 Probst 1987 的三型是按有无神经突排的序（有神经突无淀粉样 → 都有 → 有淀粉样无神经突），compact 这个名字本身就是「压紧了、没别的了」的意思。Dickson 2001 的三型是按淀粉样自身的形态排的（均匀球 / 中央团+外环 / 中央团+球壳），压根不以神经突为分类轴。所以它必须单独统计「其中多少是神经炎性的」。
+结论：dense-cored 是形态学的描述词，compact/burnt-out 是分型名。把前者当后者的英文翻译，会立刻撞上 76–82% 这个数字。
+2.5 第二处冲突：primitive 型到底有没有淀粉样
+这一处冲突比 §2.4 那一处更隐蔽，因为它藏在一句定义里，不对比就看不出来。
+Probst 1987 的定义说得很明确：primitive 型 = 有改变的神经突、没有淀粉样沉积[S0526]。
+但 Yamaguchi 1988 的摘要里，primitive 型是跟 classic 型并列、都被 β 蛋白免疫染色显示出来的[S0536]：
+「As well as primitive and classic plaques and AA, the beta protein immunostain demonstrated small deposits among the SP, small stellate deposits of layer 1, subpial fibrillar deposits, and focal cribriform deposits of parasubiculum, which may be new types of amyloid deposits.」
+译：除 primitive 型与 classic 型斑块以及淀粉样血管病之外，β 蛋白免疫染色还显示了老年斑之间的小沉积、第一层的小星状沉积、软膜下纤维状沉积，以及旁下托的灶性筛状沉积。这些可能是新的淀粉样沉积类型。
+同一篇里还有一句更直接：在非痴呆患者中，「various kinds of SP, including diffuse and compact ones, were immunostained」[S0536]，各种老年斑包括弥漫型和致密型都被免疫染色显示。
+而 2020 年的 Jankovska 综述把它写得更清楚：non-cored / primitive / immature 这一型是「containing Aβ and altered neurites」[S0529]，既含 Aβ，又有改变的神经突。
+三方对照，得到的是一个直接矛盾：
+| 来源 | 年份 | primitive 型有没有淀粉样 |
+| Probst 1987[S0526] | 1987 | 没有：「altered neurites without accumulation of amyloid」 |
+| Yamaguchi 1988[S0536] | 1988 | 有：primitive 与 classic 并列，都被 β 蛋白免疫染色显示 |
+| Jankovska 2020[S0529] | 2020 | 有：「containing Aβ and altered neurites」 |
+本卷对这个矛盾的判断是：三方都对，因为「有没有淀粉样」这句话缺少一个必要限定，用什么方法判定。
+证据就在 Jankovska 2020 自己的表里：它对 non-cored 型的刚果红结果写的是「阴性」，理由是「they do not contain Aβ in the beta-sheet conformation」（它们不含 β 折叠构象的 Aβ）[S0529]。而同一型的形态判据里又明说它「containing Aβ」。
+这个类型的斑块，用免疫组化（抗 Aβ 抗体）看是阳性的，用刚果红看是阴性的。 前者检出的是 Aβ 肽的存在，后者检出的是 β 折叠构象。
+把这条放进 1987 年的语境就说得通了：Probst 1987 用的是银染加光镜[S0526]，那个年代「淀粉样」的判定标准是嗜银性 + 刚果红阳性，也就是「已经有 β 折叠的成熟淀粉样」。按那个标准，primitive 型确实「没有淀粉样」。primitive 型是 Aβ 肽已经在了、但还没折叠成淀粉样纤维的阶段。而 1988 年之后免疫组化普及，同一批斑块就被叫作「有淀粉样」了。
+这个判断是本卷的推断（L0），不是任何一篇原文说的。 但它的 2 个前提都是原文：Jankovska 2020 明确写了 non-cored 型「含 Aβ、刚果红阴性」，Probst 1987 明确写了 primitive 型「无淀粉样」[S0526][S0529]。
+这条方法论教训比结论本身更重要：读任何病理定义，看到「无 X」「缺乏 Y」的表述，必须追问一句「用什么方法判定它不存在」。因为「免疫组化阴性」「刚果红阴性」「银染阴性」是三件不同的事，而定义里往往只写「无」。本卷 §1.2 引的那句经典定义就是典型。那句经典定义没有交代任何一个判据是用什么方法得出的。
+2.6 除致密型之外还有哪些斑块：7 类沉积的形态、发现方法与在 AD 研究里的用途
+要解决的问题。 §2.1 到 §2.5 只讨论了一种斑块，即有致密核心、周围没有营养不良性神经突的那一种。如果本节到此为止，读者会把这一种当成斑块的全部形态。这一节要回答 3 个问题：人脑里还有哪几类淀粉样沉积；每一类是用什么方法认出来的；每一类在 AD 研究里各自承担了什么用途。
+材料与方法。 这一节的材料是 6 篇形态学原始研究与一篇综述。Beach 2022 的综述给出分型演进的总框架[S0556]；Yamaguchi 1988 用 66 例人脑（17 至 91 岁，含痴呆与非痴呆）做 β 蛋白免疫染色，首次把斑块之外的多种沉积并排登记[S0536]；Yamaguchi 1991 用电子显微镜比较弥漫型与原始型的超微结构[S0557]；Wisniewski 1998 定量旁下托小锥体层的湖样沉积[S0558]；Thal 1999 用 4 组抗 Aβ 抗体加 Campbell-Switzer 银染定位内嗅皮质的云絮状沉积[S0559]；Hoq 2024 用冷冻电镜解析棉絮状斑块的纤维结构[S0560]；Abrahamson 2022 把棉絮状斑块的免疫标记与 PiB 结合放在同一批尸检脑上比较[S0561]。本节不引入任何新的形态学数据，只做整理与对照。
+结果。本节的结果有 3 项。
+第一项结果是分型随判定方法变化，而不是随疾病变化。 Beach 2022 指出，斑块的基本形态学分型是神经炎性型、有核心型与弥漫型 3 类，而这个分型本身在 120 年里不断被免疫组化与生化分析补充，分型与分期的改动又反过来推动了 AD 定义与诊断标准的改动[S0556]。这句话的含义很具体：同一块斑块在不同年代会被归进不同类别，因为判定工具换了。Yamaguchi 1988 是这条规律最好的例子。该研究用抗 β 蛋白抗血清加甲酸预处理，在 66 例里检出老年斑 36 例（55%）与淀粉样血管病 19 例（29%），并且在传统三型之外新登记了 4 类沉积：老年斑之间的小沉积、第一层的小星状沉积、软膜下纤维状沉积、旁下托的灶性筛状沉积[S0536]。该研究同时报告，弥漫型斑块用 Bodian 银染是阴性的，原因是这类斑块不含肿胀的神经突[S0536]。银染看不见、免疫组化看得见，这 1 组对照说明「有没有斑块」这句话必须带上方法名。
+第 2 项结果是 7 类沉积的形态与判据各不相同，可以逐条对照。 下表把每一类的形态特征、判定方法与它在研究里的用途并排列出，右列是本节要展开的内容。
+| 类型 | 形态特征 | 判定方法 | 在 AD 研究里的用途 | 主源 |
+| 弥漫型 | 边界不清、无核心、不含肿胀神经突 | β 蛋白免疫组化阳性、Bodian 银染阴性 | 代表最早期的 Aβ 沉积；把「有 Aβ」与「有神经炎性改变」两件事分开 | S0536 |
+| 原始型 | 有淀粉样纤维、无致密核心、含少量变性神经突 | 电镜超微结构 | 检验「弥漫型会不会演变成神经炎性型」；额叶与颞叶的答案不同 | S0557 |
+| 经典型（神经炎性型） | 有致密核心、周围有营养不良性神经突、伴活化胶质 | 银染、刚果红、硫黄素 S、免疫组化 | CERAD 的 C 分只数这 1 类，因此它直接决定诊断与分级 | S0556 |
+| 棉絮状 | 圆形、嗜伊红、无淀粉样核心、硫黄素 S 下可辨认但不发荧光 | 组织学形态加硫黄素 S | 说明 PiB PET 会低估斑块负荷，直接影响影像判读与试验入组 | S0560 / S0561 |
+| 湖样 | 大块、均匀分布、非纤维性 | 硫黄素 S 与刚果红均阴性，靠免疫组化定位 | 证明非纤维性 Aβ 可以长期存在而不引发胶质反应 | S0558 |
+| 云絮状 | 边界模糊的云状沉积，由细嗜银纤维组成 | 抗体组合加 Campbell-Switzer 银染 | 把形态类型与分子种直接挂上：这 1 类由 N 端截短的 Aβ1-42 组成 | S0559 |
+| 血管与软膜下沉积 | 血管壁沉积、软膜下纤维、第 1 层星状小沉积、旁下托筛状灶 | β 蛋白免疫组化 | 血管沉积对应 CAA，与抗 Aβ 抗体的 ARIA 风险直接相关 | S0536 / S0518 |
+第 3 项结果是每一类都在 AD 研究里承担了不同的用途，不能互相替代。 下面按类展开。
+弥漫型承担的是「把 Aβ 沉积与神经损伤分开」这个用途。 这一类的边界不清、没有核心，Bodian 银染阴性，原因是它不含肿胀的神经突[S0536]。这个判据的意义在于：Aβ 可以沉积在脑内而不伴随局部神经突损伤，因此「Aβ 阳性」与「神经炎性改变」是 2 个可以分开的事件。后人把斑块负荷与认知做相关时，这一条是必须控制的变量。
+原始型承担的是「检验演化假说」这个用途。 Yamaguchi 1991 用电子显微镜逐块比较 2 类斑块，结论比通常引用的那句话更细：额叶的少数弥漫型斑块内几乎看不到淀粉样纤维，属于最早期；额叶多数弥漫型斑块长期停留在晚期弥漫型状态，并不转化为原始型；颞叶的弥漫型斑块较小、已经出现明显纤维，并且倾向于转化为原始型[S0557]。这条结果直接限制了「弥漫型必然变成神经炎性型」这个说法：转化在颞叶成立，在额叶不成立。
+经典型承担的是「诊断分级」这个用途。 CERAD 的 C 分只数带神经突的斑块，因此经典型是唯一进入评分的形态，其余几类在这个体系里没有格子[S0556]。这也是本卷 §4 那条推论的出发点：燃尽型在形态上属于致密型、在评分上又不带神经突，它落在 2 个定义之间。
+棉絮状承担的是「影像与病理对照」这个用途。 Hoq 2024 的冷冻电镜结果显示，棉絮状斑块是圆形、嗜伊红、没有淀粉样核心的沉积，在硫黄素 S 下可以辨认但不发荧光，主要成分是 N 端截短并经过翻译后修饰的 Aβ，其纤维以 type I 的 2 种新排布 type Ic 与 type Id 为主[S0560]。Abrahamson 2022 在同一批尸检脑上比较了免疫标记与 PiB 结合，结果是：棉絮状斑块对 4G8 与 Aβ42 抗体强阳性，对 Aβ40 与 N3pE 抗体弱阳性，X-34 标记阳性但 cyano-PiB 只有本底荧光；家族性与散发 AD 的不溶 Aβ1-42 与 Aβ1-40 浓度相近，而 3H-PiB 结合在家族性更低；棉絮状斑块多的病例，11C-PiB 滞留低于斑块负荷相同的散发 AD 病例[S0561]。这条结果的含义是：PiB PET 的读数不等于斑块总量，在棉絮状斑块密集的脑区会系统性偏低。
+湖样承担的是「检验炎症假说」这个用途。 Wisniewski 1998 在 6 例 AD 的旁下托小锥体层看到大块均匀分布的沉积，终末期占据该层的 80.9±12.2%；这些沉积在 11 至 19 年病程之后仍然硫黄素 S 与刚果红阴性，也就是始终没有形成纤维；该层只有 2.5±2% 的神经元带有神经原纤维病理，并且没有活化的星形胶质、没有斑块相关蛋白，小胶质呈静息形态[S0558]。这 1 组事实放在一起，说明非纤维性的 Aβ 可以长期大量存在而不触发胶质反应。任何「Aβ 沉积必然引起炎症」的表述都必须先排除这一类。
+云絮状承担的是「把形态与分子种连起来」这个用途。 Thal 1999 在 16 例 AD 相关病理的内嗅皮质内层看到边界模糊的云状沉积，命名为云絮状淀粉样；这类沉积被 Aβ17-23 与 Aβ1-42 抗体标记，不被 Aβ8-17 与 Aβ1-40 抗体标记，Campbell-Switzer 银染显示它由细的嗜银纤维组成，因此它对应 N 端截短的 Aβ1-42，多半就是 α 切割产物 P3（Aβ17-42）[S0559]。这一条是本章与卷十二的接点：斑块的形态类型可以由它由哪一种 Aβ 片段组成来解释。
+血管与软膜下沉积承担的是「安全性」这个用途。 Yamaguchi 1988 登记的软膜下纤维状沉积、第一层星状小沉积与旁下托筛状灶，属于斑块之外的小型沉积[S0536]；血管壁沉积在现行体系里有独立的诊断路径，Love 2014 给出了尸检评估的共识流程[S0518]。这一类之所以与前述几类分开处理，原因是它与抗 Aβ 抗体的 ARIA 风险直接相关，属于用药安全而不是病理分级的范畴。
+作者的结论。 上述 7 类研究的作者没有共同给出一句总结。本卷把他们的结果并起来，得到的结论是：斑块的形态分类由判定方法决定，它属于工具性分类，不属于自然分类。同一种沉积在银染时代叫「无淀粉样」，在免疫组化时代叫「有淀粉样」，在冷冻电镜时代又可以被写成具体的纤维排布。Almeida 2025 的综述把这一点说得更直接：形态学分类与分子种组成是 2 套坐标系，同一种形态可以对应不同的肽组成[S0568]。
+能证明什么、不能证明什么。 能证明的事情有两件。第一件，致密型不是斑块的唯一形态，7 类沉积各有独立的判据与独立的用途，用一类的结果去推另一类会出错。第二件，分型的每 1 次改动都跟着判定方法的改动，因此任何一句「某类斑块没有 X」都必须补出判定方法。不能证明的事情有三件。第一件，这 7 类之间是不是演化关系，本节没有给出结论，因为 Yamaguchi 1991 的结果已经说明转化在额叶与颞叶不同[S0557]。第二件，各类的占比是多少，本节没有给，因为这些研究的取材区域与病例数各不相同，合并比例没有意义。第三件，还有没有第 8 类，本节不能排除，Yamaguchi 1988 报的 4 类小沉积本身就说明登记清单还在增长[S0536]。
+
+〔引用〕S0528、S0529、S0526、S0511、S0535、S0536、S0556、S0557、S0558、S0559、S0560、S0561、S0518、S0568
+
+##### 3 它是「时间终点」吗：3 条反证，一条比一条硬
+
+它是「时间终点」吗：三条反证，一条比一条硬
+
+判据立住了，可以问它是不是一个时间终点。这一章给 3 条反证，一条比一条硬。
+3.1 反证一：提出解释的人自己说是推测
+Perl 2010 在《Mount Sinai Journal of Medicine》上的综述里，写下了关于燃尽型最常被引用的一段话：
+「A third form of plaque, consisting of a dense core of β A4 that does not show any accompanying dystrophic neurites, has also been identified. Such plaques have been called burned-out plaques and end-stage plaques and are considered to be the remnants of what were once neuritic plaques. Because neuropathological observations of such lesions are, by their very nature, cross-sectional, these interpretations should be best thought of as speculation.」 [S0528]（逐字）
+拆开看是三句：
+· 形态：致密 β A4 核心，无营养不良性神经突。
+· 解释：被称为燃尽型与终末期型，被认为是曾经神经炎性斑块的残骸。
+· 限定：因为这类病变的神经病理观察本身是横断面的，这些解释最好被当作推测。
+第三句是本卷认为整段里最重要的一句，因为它给出了限定理由，而不只是谦虚：横断面观察看不到时间。你手里只有一张切片，看到的是「此刻没有神经突」，而「此刻没有」和「曾经有过、现在没了」在切片上完全一样。要区分这两件事，需要纵向证据。而人脑尸检本质上给不了纵向证据，除非有治疗干预把时间轴造出来（这正是 §5 那个疫苗系列的价值）。
+3.2 反证二：写综述的人也不敢接这条演化链
+Jankovska 2020 在给出 4 分型表之后，紧接着写了两句：
+「It is not entirely clear whether non-cored neuritic plaques progress into cored and then to burnt-out plaques. In addition, it is also not known whether diffuse plaques are a common part of aging or the initial stage of neuritic plaque maturation.」 [S0529]（逐字）
+译：无核的神经炎性斑块是否会进展为有核的、再变成燃尽型，这一点完全不明确。此外，弥漫型斑块究竟是老龄化的常见伴随现象，还是神经炎性斑块成熟过程的起始阶段，也不清楚。
+读者需要注意，这两句否掉的是整条链的两端：
+· 前半句否掉的是「无核 → 有核 → 燃尽」这一段，也就是「燃尽型是终点」这个说法。
+· 后半句否掉的是「弥漫型 → 神经炎性」这一段，也就是「起点」这个说法。
+如果两端都不清楚，那么中间那一段「classic → compact」自然也无从谈起。教科书上那条「弥漫型 → primitive → classic → burned-out」的箭头链，在 2020 年的综述层面，没有任何一环是有证据的。
+3.3 反证三：相当比例的斑块不属这 3 型
+这条反证来自 Braak 本人，1989 年发表在 Neuroscience Letters 上，题目就叫 Alzheimer's disease: mismatch between amyloid plaques and neuritic plaques[S0527]。
+做法是：用连续切片，一张染淀粉样、一张染神经原纤维改变，逐张对位。结果（逐字译）：
+「Consecutive sections stained for amyloid and neurofibrillary changes revealed the absence of intraneuronal cytoskeleton abnormalities within the boundaries of many of the amyloid plaques. Congo red preparations did not show these plaques and the tissue within the range of the plaques did not reveal any conspicuous neuropil distortions and/or glial cell accumulations. Hence, a considerable proportion of the amyloid plaques do not correspond to and should carefully be distinguished from 'primitive', 'mature', and 'burned out' types of neuritic (senile) plaques.」
+下面逐句核对：
+· 淀粉样染色与神经原纤维染色对位后，很多淀粉样斑块边界内没有神经元内细胞骨架异常。
+· 刚果红染不上这些斑块；斑块范围内的组织也没有明显的神经毡变形或胶质细胞聚集。
+· 因此，相当比例的淀粉样斑块不 correspond to「primitive」「mature」「burned out」这三型，应当仔细区分。
+这条反证的性质与 §3.1、§3.2 不同：前 2 条是「不敢下结论」，这一条是「分类本身不覆盖全体」。
+这个结论的含义可以这样表述：三型分法的适用域是「神经炎性（老年）斑块」，也就是那些确实引起了局部神经损伤的斑块。而脑里还有大量淀粉样沉积，既没有神经突改变、也没有胶质反应、连刚果红都不染。这些淀粉样沉积不属于这三型中的任何一型，也不该被硬塞进「燃尽型」。把它们叫「燃尽型」，就等于把「从来没烧过」说成「烧完了」。
+顺带一个方法学教训：如果一个人只用 Aβ 免疫组化数斑块，他会把这三型之外的所有东西都数进去，然后得出一个远高于 C 分的数字。这正是 Montine 2012 那句提醒的来由：「neuritic plaques need to be distinguished from Aβ deposits by special stains」（神经炎性斑块必须用特殊染色与 Aβ 沉积区分开）[S0511]。
+3.4 第 4 条旁证：非痴呆老人脑里也有致密斑块
+Yamaguchi 1988（Acta Neuropathologica，66 例，17–91 岁）在摘要里写了两句相关的话[S0536]：
+「In the patients with Alzheimer-type dementia (ATD) diffuse plaques, typical of this group, were stained with beta protein antiserum but not with Bodian stain, because the plaques were devoid of abnormally swollen neuritic processes.」
+译：在阿尔茨海默型痴呆患者中，弥漫型斑块是这个组的典型病变，β 蛋白抗血清能染上、但 Bodian 银染染不上，因为这些斑块缺乏异常肿胀的神经突起。
+「In the non-demented patients various kinds of SP, including diffuse and compact ones, were immunostained. They tended to be small and few.」
+译：在非痴呆患者中，各种老年斑包括弥漫型和致密型都被免疫染色显示出来。它们倾向于又小又少。
+第二句很要紧：没有痴呆的人脑里，也有 compact 型斑块。 只是少、小。
+这说明「看到一个致密无神经突的斑块 ⟹ 这个人病程到终点」的推理不成立。这份证据最多支持「这个人脑里有致密斑块」这一件事。至于这个斑块是「刚形成」还是「烧完了」，单看它本身判断不了。
+3.5 燃尽型一词目前能用的范围
+经过 §3.1–§3.4 四轮，本卷对这个词的处理定成这样：
+本卷可以用的是这一部分：作为一个形态描述：「致密核心 + 无营养不良性神经突」这一类斑块，在切片上确实能认出来，判据清楚（§2）。
+不能用的部分：作为病程推断，不能说它代表「病程终点」、也不能说它「曾经是神经炎性斑块」。这两件事都是推测，且原作者与综述作者都不接。
+最稳妥的写法：在写报告或读文献时，遇到「burned-out」这个词，在心里替换成「致密无神经突型斑块」，然后把「燃尽」这个隐喻丢掉。因为那个隐喻会带来 2 个错误推论：一是以为 Aβ 已经没了（其实可能只是压实了，见 §7），二是以为病变在好转（其实 tau 可能还在跑，见 §6）。
+
+〔引用〕S0528、S0529、S0527、S0511、S0536
+
+##### 4 现行 ABC 里它算不算 C 分：1 次定义推演，和一份术语退场的计数
+
+现行 ABC 里它算不算 C 分：一次定义推演，和一份术语退场的计数
+
+形态学归形态学，计分体系是另一套。这一章做一次定义推演，看它在现行 ABC 里算不算 C 分。
+4.1 先把 C 分的定义摆出来
+卷九 §1 已经引过 Montine 2012 关于 C 分的原文，这里只取与本题直接相关的两句[S0511]：
+「A subset of senile plaques called neuritic plaques appear closely associated with neuronal injury and are characterized by the occurrence of dystrophic neurites that frequently have phospho-tau immunoreactivity.」
+译：老年斑中有一个亚群叫神经炎性斑块，与神经元损伤关系密切，其特征是出现营养不良性神经突，这些神经突常带磷酸化 tau 免疫反应性。
+「It is important to stress that neuritic plaques need to be distinguished from Aβ deposits by special stains.」
+译：必须强调，神经炎性斑块需要用特殊染色与 Aβ 沉积区分开。
+再看 Figure 3 的图注（卷九 §0.1 第 8 条也引过）[S0511]：
+「Bielschowsky stain of neocortex shows (a) diffuse plaques but not neuritic plaques as an example of "C0", and increasing density of neuritic plaques as examples of (b) "C1" (1 to 5 neuritic plaques per 1 mm²), (c) "C2" (> 6 but < 20 neuritic plaques per 1 mm²), and (d) "C3" (> 20 neuritic plaques per 1 mm²).」
+三档密度的定义在这里：C1 = 每 mm² 1–5 个；C2 = 大于 6 但小于 20；C3 = 大于 20。
+4.2 推演：燃尽型不进 C 的分子
+把 2 条定义放在一起：
+· C 分的计数对象是「神经炎性斑块」，其定义性特征是出现营养不良性神经突[S0511]。
+· 燃尽型的定义性特征是「有淀粉样而没有病理神经突」[S0526][S0528][S0529]。
+2 条定义是互斥的：一个斑块如果有营养不良性神经突，它就不是燃尽型；如果它是燃尽型，它就没有营养不良性神经突。而 C 分只数前者。
+所以燃尽型不进入 C 分的分子。
+这一步必须标明性质：这是本卷从 2 条已发表定义推出的结论，Montine 2012 全文里没有「burned-out plaques are not counted」这句话。Montine 2012 全文压根不用这个词。按项目口径记为 L0（我方推断），不能当成文献结论引用。
+但它有 2 个直接的旁证：
+旁证一：Montine 2012 图 3 的 C0 例子用的是「有弥漫性斑块但没有神经炎性斑块」[S0511]，说明 C 分对「不是神经炎性斑块的东西」的处理方式是「不计入」，而不是「单独归类」。
+旁证二：CERAD 原始方案（Mirra 1991，S0483）的整个设计就是围绕神经炎性斑块做的半定量，卷九 §2 已写过它的取材与计数规则。这个体系里从来没有一个格子留给「无神经突的致密斑块」。
+4.3 这个推论的临床含义：一句话，2 个方向
+如果燃尽型不进 C 的分子，那么同一个脑里，可能出现 2 种完全相反的解读：
+方向一（错的读法）：C 低 = 神经炎性斑块少 = 病理轻。方向二（本卷支持的读法）：C 低 = 此刻数不到神经炎性斑块。原因可能是「从来没有过」，也可能是「有过但现在形态变了或没了」。 这 2 种情况在 C 分上是同一个数字。
+要区分它们，需要另外两样东西：A 分（Aβ 到底铺到哪一层）和 B 分（tau 铺到哪一层）。如果 A 高、B 高、C 低，那更像是「有过，现在变了」；如果 A 低、B 低、C 低，那才是「从来没有」。
+这个组合在真实病例里存在吗？存在，而且有逐例数据，见 §6。
+4.4 术语退场的 3 条计数证据
+这一节回答一个更基本的问题：既然这个形态客观存在，为什么现行体系里没有它？
+本卷做了 3 次检索，3 次结果指向同一件事。
+计数一：13 份现行指南与共识的全文，burned/burnt 零命中。
+卷九取回并转成纯文本的 13 份文件是：Montine 2012（S0511）、Nelson 2012（S0512）、Hyman 2012（S0484，页面摘录）、Braak 2006（S0463）、Murray 2011（S0520）、Boyle 2018（S0516）、Kapasi 2017（S0517）、Love 2014（S0518）、Boston 2.0 2022（S0519）、bvAD 2022（S0522）、CBD 2013（S0523）、DLB 2017、LATE 2019。在这 13 份纯文本里全文检索 burned 与 burnt，命中数为 0。
+计数二：Europe PMC 的时限检索，2012–2026 只有 2 条。
+检索式：TITLE_ABS:plaque AND TITLE_ABS:(burned-out OR burnt-out) AND PUB_YEAR:[2012 TO 2026]，命中数 2。2 条分别是 2016 年一篇比较姜黄素与经典淀粉样结合染料的文章、2023 年一篇 ¹⁸F-NaF PET 评估心脏瓣膜与动脉粥样硬化的文章，没有一条与 AD 斑块分型有关。
+作为对照，同一条检索式去掉年份限制后（1987–2026 全区间），真正在斑块语境里用这个词的文献只有个位数量级，而且集中在 1987–1992 年。
+计数三：最相关的那篇现代原始研究，全文也不用这个词。
+Nicoll 2019（Brain）正文 6.7 万字符，全文检索 burned/burnt/compact 各 0 次；它描述同一现象时用的是 residual plaque cores、moth-eaten appearance、plaque-free areas[S0532]。Nicoll 2006 摘要同理，用的是 sparse residual dense plaque cores[S0531]。
+3 次计数合起来的结论：这个词属于银染时代的分型语汇，在现代「按密度计数 + 按解剖分期的 ABC」体系里没有承载它的格子。这个词没有被否定，是被绕过去了，体系换了一套计数口径，原来的分型名就自然掉出来了。
+4.5 一处需要提醒的历史痕迹
+§4.4 说的是「现代体系里没有它」，但有一处历史痕迹值得记一下：Probst 1987 的三型分法，和 CERAD 的 C 分，关注的是不同的东西。
+· 三型分法问的是：这一块斑块的内部构成是什么（有神经突吗？有淀粉样吗？）。
+· C 分问的是：单位面积里有几个带神经突的斑块。
+三型分法是定性分型，CERAD 的 C 分是定量计数。从分型到计数，中间丢掉的信息就是「那些不带神经突的斑块去哪了」。答案是：不数了。这个转换的目的是提高评分者间一致性，谈不上错误（卷九 §1 引过 Montine 2012 说 Braak 分期简化为 4 期「improves inter-rater reliability」[S0511]，CERAD 的半定量设计动机相同）。但它确实造成了信息损失，而「燃尽型」正是被损失掉的那部分。
+
+〔引用〕S0511、S0526、S0528、S0529、S0483、S0512、S0484、S0463、S0520、S0516、S0517、S0518、S0519、S0522、S0523、S0532、S0531
+
+##### 5 它的实验性创造：AN-1792 疫苗尸检系列
+
+AN-1792 试验中止后尸检从接种后 4 个月跨到 15 年，这组「干预后不同时点的人脑」是全库唯一能造出时间轴的材料
+
+前面都是形态推理，这一章给实物：AN-1792 疫苗的尸检系列是本卷主要证据的来源。
+5.1 这个系列成为本卷主要证据的原因
+§3 说过，人脑尸检本身是横断面的，「曾经有过、现在没了」和「从来没有」在切片上分不开。要分开，必须把时间轴造出来。
+主动免疫试验恰好造出了这个时间轴：一批 AD 患者在 2001–2002 年接种了 AN-1792（合成 Aβ42 + QS-21 佐剂），试验因部分受试者出现脑膜脑炎而中止，此后这些患者陆续死亡并接受尸检，死亡时间从接种后 4 个月到 15 年不等。这就给出了 1 组「干预后不同时间点的人脑切片」。
+这组材料之所以对本卷关键，是因为它在人体上产生了一个可对照的「斑块消失」过程，从而让「残留的致密核心」第一次有了时间语境。
+5.2 第一例病例报告：2003 年 Nature Medicine 上的单例
+Nicoll 等人 2003 年报告首例，与 7 例未接种的 AD 对照，列出 5 条异常（逐字译）[S0530]：
+（i）新皮质有广泛区域几乎没有 Aβ 斑块；（ii）那些没有 Aβ 斑块的皮层区域，其神经原纤维缠结、神经毡细丝与脑淀粉样血管病的密度，与未接种的 AD 相似，但缺乏斑块相关的营养不良性神经突与星形胶质细胞聚集；（iii）在一些无斑块区域，Aβ 免疫反应性与微胶质相关；（iv）存在 T 淋巴细胞脑膜脑炎；（v）脑白质可见巨噬细胞浸润。
+第（ii）条是本卷要引的核心：斑块没了，斑块周围那一圈营养不良性神经突也跟着没了，但缠结、神经毡细丝、血管淀粉样一样不少。
+这一条的三重含义：
+第一，它证明「致密核心 + 无神经突」这个形态在人身上是可以被造出来的，不是病理学家的想象。第二，它说明「斑块」和「斑块引起的神经损伤」是两件可以分开的事：斑块清掉，局部神经突的变性也消退。第三，它说明「清掉 Aβ 不等于清掉 tau 病理」：缠结和神经毡细丝原封不动。
+5.3 3 例分层报告：2006 年 JNEN
+Nicoll 2006 报告 3 例，按接种后时间分层，给出了清除过程的形态学细节（逐字译）[S0531]：
+1 例在接种后 4 个月，可见「活跃的斑块清除阶段」，特征是 "moth-eaten"（虫蚀状）斑块，以及微胶质内大量的 Aβ 吞噬。在接种后 1 至 2 年的 2 例，可见广泛区域斑块已清除（颞叶分别有 69% 与 86% 无斑块）。 3 例中被清除的皮层都有一个特征性组合：极低的斑块负荷、稀疏残留的致密斑块核心、微胶质内被吞噬的 Aβ。同时可见含 tau 的营养不良性神经突消退，但 tau 病理的其他成分（缠结与神经毡细丝）仍在，脑淀粉样血管病持续存在。
+这段描述给出了「清除」这个过程的完整形态学序列：
+| 时间点 | 形态 | 说明 |
+| 清除进行中（4 个月） | 虫蚀状斑块 + 微胶质内吞噬的 Aβ | 斑块正在被吃掉，边界变得像虫蛀 |
+| 清除后（1–2 年） | 极低斑块负荷 + 稀疏残留的致密核心 | 剩下的就是我 §1.4 说的 residual core |
+| 清除后的 tau | 斑块相关营养不良性神经突消退 | 但缠结、神经毡细丝、CAA 不动 |
+这正好解释了「致密核心 + 无神经突」这个形态的一种成因：斑块被免疫机制清除，外围的神经突损伤随之消退，剩下的核心还在。
+读者需要注意，这里有一个细节值得单独记：「营养不良性神经突消退」这件事本身，是 tau 病理的一部分可逆的证据。 但同一位作者在 2019 年的随访里说清楚了这个可逆的边界（§5.4）。
+5.4 22 例随访 15 年的尸检队列：2019 年 Brain
+这是本卷最重要的一份材料。Nicoll 等人 2019 年在 Brain 上报告了 AN-1792 试验 22 例的尸检随访，时间跨度接种后 4 个月到 15 年[S0532]。这一份材料的要点如下：
+样本构成：19 例接种、3 例安慰剂。
+诊断分布：22 例中 17 例（77%）有 AD 神经病理改变；另 5 例（23%）痴呆另有原因（进行性核上性麻痹 1、路易体病 1、血管性脑损伤 1、额颞叶变性 2）。这 5 例的存在本身就是一个提醒：临床试验入组时把非 AD 患者纳进来，会让疗效评估失真。
+斑块清除的证据：16 例确诊 AD 且接种活性成分的患者中，14 例（88%）有斑块清除的组织学证据，分级为：非常广泛 5 例、中等 4 例、非常有限 5 例、无清除 2 例。
+最极端的 2 例：接种后 14 年死亡的 2 例 AD 患者，在所有受检区域斑块都极少或检测不到。
+剂量效应：接种后外周血抗 AN-1792 抗体滴度与尸检斑块评分呈显著负相关（ρ = −0.664，P = 0.005）。
+tau 的情况：被清除斑块的皮层区域，tau 含量少于仍有斑块的皮层，但缠结的总体分布依然广泛（Braak V/VI）。
+结局（最关键的一句，逐字译）：
+「Despite modification of Alzheimer's pathology, most patients had progressed to severe dementia, notably including the five with very extensive plaque removal, possibly due to continued tau propagation.」
+译：尽管阿尔茨海默病理被改变了，多数患者仍进展为严重痴呆，特别是那 5 例斑块清除非常广泛的病人，原因可能是 tau 的持续传播。
+这句话是本卷最不舒服的一句，也是最有价值的一句。 它说明：把人脑里的斑块几乎清空，并不能阻止已经开始的 tau 传播；而那些被清空斑块的人，认知结局并没有因此变好。
+这一份证据的等级要说清：这是一项 22 例的尸检随访，不是随机对照的疗效终点分析（试验本身已中止），所以「斑块清除未改善认知」这句话不能当作「抗 Aβ 治疗无效」的证据，尼科尔本人也只用了「possibly due to continued tau propagation」这种措辞。但它足以支撑一件更弱、也更确定的事：斑块清空之后，tau 病理可以独立地继续存在并继续进展。
+
+〔引用〕S0530、S0531、S0532
+
+##### 6 「A 高 B 高 C 低」这一格的真实病例
+
+Nicoll 2019 的 Table 2 把「Braak VI 却评为 AD 神经病理改变 Low」从卷九的表上推理变成了具体病例
+
+6.1 卷九留下的问题，在这里有了人
+卷九 §0.1 第 5 条写过一句判断：「一个 Braak VI 的脑，可以被评为 AD 神经病理改变 Low」，依据是 Hyman 2012 的 24 格表：A1 + C0/C1 + B3 这一格是 Low[S0484]。
+当时这条只是一个表上的推理。Nicoll 2019 的 Table 2 把它变成了具体病例。
+6.2 Table 2 的逐例抄录与核对
+Table 2 的列是：病例号、Braak 分期、治疗状态、神经病理诊断、斑块清除的组织学证据（方法 1，半定量 −/+ /++ /+++）、Aβ 斑块评分（方法 2，定量）、脑膜脑炎、AD 神经病理改变（ABC）、其他发现[S0532]。
+神经病理确诊 AD 的 17 例：
+| 病例 | Braak | 治疗 | 清除证据 | Aβ 评分 | ABC | 落在哪一档 |
+| 1 | V/VI | 接种 | ++ | 0.7 | A3, B3, C3 | High |
+| 2 | III/IV | 接种 | ++ | 1.8 | A3, B2, C2 | Intermediate |
+| 3 | V/VI | 接种 | − | 2.1 | A3, B3, C3 | High |
+| 4 | V/VI | 接种 | + | 1.5 | A3, B3, C3 | High |
+| 6 | V/VI | 接种 | ++ | 1.6 | A3, B3, C3 | High |
+| 7 | V/VI | 接种 | +++ | 0.05 | A1, B3, C0 | Low |
+| 8 | V/VI | 接种 | +++ | 0.5 | A1, B3, C1 | Low |
+| 9 | V/VI | 接种 | ++ | 0.6 | A3, B3, C1 | Intermediate |
+| 10 | V/VI | 接种 | + | 2.9 | A3, B3, C3 | High |
+| 11 | V/VI | 接种 | + | 2.3 | A3, B3, C2 | High |
+| 15 | V/VI | 安慰剂 | − | 2.4 | A3, B3, C3 | High |
+| 16 | V/VI | 接种 | +++ | 0.4 | A3, B3, C0 | Intermediate |
+| 17 | V/VI | 接种 | + | 2.7 | A3, B3, C3 | High |
+| 19 | V/VI | 接种 | − | 2.1 | A3, B3, C3 | High |
+| 20 | V/VI | 接种 | +++ | 1.0 | A3, B3, C2 | High |
+| 21 | V/VI | 接种 | +++ | 0.6 | A3, B3, C1 | Intermediate |
+| 22 | V/VI | 接种 | + | 2.3 | A3, B3, C3 | High |
+非 AD 的 5 例（这 5 例不在本卷讨论范围内，但列出来对照，说明 ABC 也能把非 AD 认出来）：
+| 病例 | Braak | 治疗 | 诊断 | 清除 | Aβ 评分 | ABC |
+| 5 | n/a | 接种 | PSP | − | 0.1 | A1, B(n/a), C0 |
+| 12 | III/IV | 接种 | LBD（弥漫型） | ∗ | 0.1 | A2, B2, C0 |
+| 13 | III/IV | 接种 | 血管性脑损伤 | − | 0.02 | A0, B2, C0 |
+| 14 | I/II | 安慰剂 | FTLD-TDP | − | 1.5 | A3, B1, C0 |
+| 18 | I/II | 安慰剂 | FTLD-TDP | − | 0.3 | A1, B1, C0 |
+6.3 从这个表里能读出五件事
+第一，A 分和 C 分的联动方向，与「清除」这个操作完全一致。 清除证据越强（+++），A 与 C 越低：
+· +++ 的 5 例（7、8、16、20、21），Aβ 定量评分分别是 0.05、0.5、0.4、1.0、0.6 ， 全部在 1.0 以下。
+· − 的 3 例（3、15、19），评分分别是 2.1、2.4、2.1 ， 全部在 2.0 以上。
+· 中间的 + 与 ++ 混杂，但整体趋势清楚。
+第二，B 分完全不跟随。 所有确诊 AD 的病例，除病例 2（III/IV）外，Braak 分期全是 V/VI，不管斑块清得多干净。这就把「B 与 A/C 解耦」这件事从表格推理变成了实测。
+第三，出现了一个「A 也低」的极端例子。 病例 7 的 ABC 是 A1, B3, C0 ， A 只有 1（Thal 1/2 期，只有新皮质有 Aβ），C 是 0（数不到神经炎性斑块），B 是 3（Braak V/VI）。这一格在 24 格表里是 Low。
+但这位病人的尸检诊断是阿尔茨海默病。
+这里有一个必须讲清楚的矛盾：按 ABC 判据，A1 B3 C0 是「AD 神经病理改变 Low」，而 Montine 2012 的临床口径是「Low 不足以解释认知损害」[S0511]。可这位病人确实死于 AD 痴呆。
+怎么解释？3 种可能，本卷倾向于第 3 种，但 3 种都列出来：
+· 这个病例是「其他 tau 病」的误诊，Hyman 2012 脚注 5 正是这么提醒的：B3 + A1 这种组合「相对少见，出现时应考虑其他疾病、尤其是其他 tau 病」[S0484]。但 Nicoll 2019 明确把它归为 AD（依据是缠结分布 + 残留 Aβ 的形态学组合），且这位病人是接种组、有明确的斑块清除证据。
+· ABC 的「Low」是描述当下状态的，不是描述病程总量的。ABC 的「Low」说的是「此刻这三样各有几何」，而不是「这个人一生累积了多少病理」。一个斑块被清空的 AD 病人，ABC 自然低，但他的 tau 病理已经跑完。
+· ABC 体系本来就不是用来解释「经过治疗的 AD」的。ABC 体系的验证队列（NACC、成人尸检）里没有一群被清空斑块的人，所以它的临床口径在这个亚群上是否适用，本身未经检验。
+第 3 种可能是本卷的判断：ABC 是一个描述性分诊工具，它的临床口径（Low 不足以解释痴呆）建立在一个「未干预的自然病史」人群上。当你把 Aβ 人为清掉，你就走到了这个工具的适用域之外。 按项目口径，这是 L0。
+第四，「斑块清除非常广泛」的 5 例，ABC 分布在 Low / Intermediate / High 三档里都有。 5 例分别是：7（Low）、8（Low）、16（Intermediate）、20（High）、21（Intermediate）。所以「清得干净」和「ABC 判得低」并不等价，病例 20 清得最干净之一（+++），但 Aβ 评分还有 1.0，ABC 仍是 A3 B3 C2 = High。
+这说明ABC 的 A 分和「斑块负荷」不是同一个量：A 是「Aβ 分布到哪 1 期」，C 是「神经炎性斑块密度」，而「斑块清除半定量」是第 3 个量。3 个量之间相关但不重合。
+第五，5 例「非常广泛清除」的病人，全部进展为严重痴呆（§5.4 已引原文）[S0532]。这一条与第三、第 4 点合起来，就是本卷的核心结论：「C 低」不提供任何安慰。
+6.4 另一条独立证据：A 分量本来就不预测认知
+上面说的是「治疗把人造到了这个格子」，还有一条更普遍的证据：在自然人群中，A 分（Thal 期）本身对认知的独立预测力就弱。
+Serrano-Pozo 等人 2016 年在 JNEN 上用 NACC 尸检数据集建相邻类别 logit 回归模型，以 CDR-SOB 与 MMSE 为结局变量。摘要里的方向性结论是（逐字译）[S0533]：
+「Increasing CERAD scores were independently associated with higher CDR-SOB scores, whereas increasing Braak NFT stages predicted both higher CDR-SOB and lower MMSE scores. Increasing Thal amyloid stages were not significantly independently associated with either outcome measure. Increasing ABC scores predicted higher CDR-SOB and lower MMSE scores.」
+译：CERAD 分升高独立地与 CDR-SOB 升高相关；Braak 期升高同时预测 CDR-SOB 升高与 MMSE 降低；Thal 淀粉样期升高与这 2 个结局都没有显著的独立关联；ABC 总分升高则预测两者。
+Serrano-Pozo 2016 的解释（逐字译）：「these results raise the possibility that Thal amyloid stages do not substantially contribute to predicting antemortem cognition compared to CERAD neuritic plaque scores and Braak NFT stages, and suggest that the diffuse amyloid deposits participating in the assignment of Thal amyloid stages are neutral with respect to clinically detectable cognitive and functional changes.」
+译：这些结果提出一种可能，与 CERAD 神经炎性斑块分和 Braak 期相比，Thal 淀粉样期对生前认知的预测贡献不大；并提示参与 Thal 分期判定的那些弥漫性淀粉样沉积，对于可临床检测的认知与功能变化是中性的。
+这条证据的证据等级要压低用：本卷只读到摘要（§头部已说明，OUP 不放 XML 全文），所以具体样本量、各模型的系数和置信区间一律不写。摘要给的是方向性结论，够支撑「A 分量独立预测力弱」这一句，不够支撑任何效应量。
+把它与 §6.3 合起来看的含义是：ABC 3 个分量里，A 是最不像「严重度」的那一个。 它描述的是「淀粉样铺到哪」，而淀粉样铺到哪，与「这个人此刻认知如何」关系最弱。C（神经炎性斑块密度）和 B（缠结分期）才是与认知挂钩的 2 个。而燃尽型这个问题，恰好作用在 A 与 C 之间的落差上，A 高说明 Aβ 曾经铺得很广，C 低说明此刻数不到带神经突的斑块。这个落差就是「燃尽/压实」这个解释想填的洞。
+
+〔引用〕S0484、S0532、S0511、S0533
+
+##### 7 机制：斑块被压实的物理过程
+
+机制：不是「烧尽」，更像「压实」
+
+实物看过之后回到机制。这一章讲斑块被压实的物理过程，清除与压紧是 2 条不同的路。
+7.1 「燃尽」这个词背后是 2 条路径：清除与压紧
+「燃尽（burned-out）」这个隐喻自带一个因果故事：斑块先形成、再引起神经损伤、然后 Aβ 被清除掉、最后剩下一个空壳。
+2024 年 Baligács 等人在 Nature Communications 上的工作，给同一个形态提出了另一条路径：斑块从来没有被清除，只是被微胶质压紧了，而压紧的同时把周围的神经突损伤也压下去了。
+这 2 条路径的区别很实在：
+| | 燃尽路径 | 压实路径 |
+| Aβ 总量 | 减少 | 不变 |
+| 形态变化的驱动者 | 清除机制（免疫/吞噬后外排） | 活化微胶质 |
+| 神经突为什么没了 | 因为刺激源（Aβ）没了 | 因为神经突暴露面积变小 |
+| 推论 | 病在好转 | 病在变形，不是好转 |
+7.2 Baligács 2024 的实验设计与结果
+实验体系是 App^NL-G-F 小鼠（一种 Aβ 沉积模型），方法有三路：遗传学（Trem2 相关）、药理学（PLX3397 清除微胶质）、以及人微胶质异种移植（把 H9 来源的人微胶质、以及带 TREM2 R47H/R47H 突变的人微胶质移植进去）[S0534]。
+4 个与本卷直接相关的结论（逐字译）：
+结论一：微胶质参与斑块的「起始」，且不依赖它是否活化。
+「depletion of microglia before amyloid-β (Aβ) plaque deposition, leads to a reduction in plaque numbers and neuritic dystrophy, confirming their role in plaque initiation. Transplanting human microglia restores Aβ plaque formation.」
+译：在 Aβ 斑块沉积之前清除微胶质，会导致斑块数量减少、神经突起营养不良减轻，证实了它们在斑块起始中的作用；移植人微胶质可恢复 Aβ 斑块形成。
+结论二：微胶质不清除 Aβ（至少不改变总量）。
+「While microglia depletion reduces insoluble Aβ levels, soluble Aβ concentrations stay consistent, challenging the view that microglia clear Aβ.」
+译：虽然清除微胶质降低了不溶性 Aβ 水平，但可溶性 Aβ 浓度保持不变，这对「微胶质清除 Aβ」的观点提出了挑战。
+结论三（本卷核心）：晚期微胶质的作用是「压实」，不是「清除」。
+「In later stages, microglial depletion decreases plaque compaction and increases neuritic dystrophy, suggesting a protective role.」
+译：在较晚阶段，清除微胶质会降低斑块的压实程度、并增加神经突起营养不良，这提示（微胶质的压实作用）有保护性。
+同一段的总结句更直白：
+「In conclusion, microglia do not alter the overall Aβ load in the brain but compact amyloid plaques and reduce dystrophic neurites in the late stage of amyloid plaque accumulation.」
+译：总之，微胶质不改变脑内 Aβ 的总负荷，而是在淀粉样斑块累积的晚期把斑块压实、并减少营养不良性神经突。
+结论四：神经突损伤的减少是「压实的间接后果」，不是微胶质直接作用于神经元。
+「This indicates that the decrease in dystrophic neurite pathology is likely not a direct effect of the microglia on the neurons, but the indirect consequence of plaque compaction, decreasing the exposure of the neurons to amyloid plaques.」
+译：这表明营养不良性神经突病变的减少，更可能是斑块压实的间接后果：压实减少了神经元暴露于淀粉样斑块的表面积，微胶质并没有直接作用于神经元。
+7.3 TREM2 那条线的旁证
+同一篇里还有一条遗传学旁证，用于验证「压实」这个功能：移植带 TREM2 R47H/R47H 突变的人微胶质后，结果与「清除微胶质」方向一致，斑块变大、LAMP1 阳性的营养不良性神经突面积增加。原文的表述是这些突变「prevent the activation of microglia in response to amyloid plaques」，因此「not being able to build the protective response once the plaques are formed」[S0534]（无法在斑块形成后建立保护性反应）。
+这条旁证的意义在于：它把「压实」这个功能落到了一个已知的 AD 风险基因上。 TREM2 R47H 是 AD 的强风险位点（卷四已写过），而它在这里的表现是「压不紧斑块」。这给「压实不足 → 神经突暴露更多 → 损伤更重」这条链条提供了一个具体分子。
+7.4 第 2 个遗传学锚点：ABI3 S209F 让斑块压实变差，致密斑块负荷选择性下降，弥漫型与总 Aβ 不变
+这一节要回答的问题。 §7.3 把「压实」这个功能落到了 TREM2 R47H 上：这个突变让微胶质无法对斑块建立保护性反应，斑块变大、营养不良性神经突增多。一个基因位点能说明这条路径存在，不能说明它的普遍性。2026 年《Alzheimer's & Dementia》的一项工作给出了第 2 个位点，方向同样落在「压实变差」，而它的读出指标是致密核心斑块，与本卷的形态判据直接对应[S1128]。
+材料与方法。 作者构建了 Abi3^S212F 小鼠，这个位点对应人的 ABI3^S209F，是一个与 AD 相关的变异，功能上属于细胞骨架动力学调控。小鼠与 2 种人源化 Aβ 模型杂交，观测手段有 4 路：共聚焦成像、生化测定、空间转录组、单细胞分析，时间跨度覆盖整个生命周期[S1128]。
+结果 1：致密核心的压实变差，弥漫型与总 Aβ 不变。 原文的表述是这个变异造成一种功能失调的微胶质状态，这种状态降低致密核心斑块的压实程度，选择性降低致密核心负荷，不影响弥漫型 Aβ 与总 Aβ[S1128]。这一条与 §7.1 表格里「压实路径」那一列逐项对应：驱动者是微胶质，Aβ 总量不变，改变的只是形态与压实程度。
+结果 2：微胶质自身减少，涉及 2 条死亡通路。 变异导致微胶质经凋亡与焦亡 2 条通路丢失[S1128]。原文进一步限定：这种丢失需要衰老与人源 Aβ 这 2 个条件，但在没有斑块的情况下也会发生，说明这份脆弱性不依赖斑块而存在[S1128]。
+结果 3：空间转录组给出一个随年龄变化的微胶质状态。 空间转录组显示随年龄出现一种向 Abi3 高表达状态的转变，这种状态使微胶质更易退化[S1128]。
+这 3 条结果对本卷的 3 个含义。 第一个含义，压实这条路径现在有 2 个独立的遗传学锚点 TREM2 与 ABI3，2 个位点的效应方向一致，都是微胶质功能受损之后压实变差[S0534][S1128]。第 2 个含义，ABI3 这一条把「压实变差」与「致密核心负荷下降」直接连起来，比 §7.3 的「斑块变大、神经突增多」更贴近本卷的定义，因为致密核心正是本卷形态判据的第一条（§2.1）。第 3 个含义，原文的讨论把细胞骨架通路与细胞死亡通路列为治疗靶点[S1128]，这条本卷只作记录，不据此写任何治疗判断，治疗放在卷十九。
+不能推的 3 条。 第一条，「致密核心负荷下降」不等于「致密无神经突斑块增加」。ABI3 这个模型里没有做燃尽型形态的判读，本卷不能把致密核心减少读成燃尽型增多。第 2 条，这仍然是小鼠数据，人是人源化 Aβ 背景加小鼠 Abi3 位点，不等于人脑里携带 ABI3 S209F 的人。第 3 条，VOID-V10-02 问的是人脑里这 2 种成因各占多少。这一节给出的是「压实这条路径在小鼠里可以被一个基因位点单独削弱」，没有给任何人群占比。
+与 §7.2 结论二的 1 处措辞差异要写明。 §7.2 的结论二写「微胶质不清除 Aβ，可溶性 Aβ 浓度保持不变」，S1128 写「选择性降低致密核心负荷而不影响总 Aβ」。2 条在总量上一致，在「致密核心这一部分算不算被清除」上措辞不同。本卷的处理是把「致密核心负荷下降」当作压实程度改变的下游读数，不当作清除作用的证据，理由是 S1128 原文把机制归到压实减少，没有归到吞噬后外排[S1128]。
+〔溯源〕✔　本节 Abi3^S212F 对应人 ABI3^S209F、细胞骨架动力学调控这个功能归属、与 2 种人源化 Aβ 模型杂交、共聚焦成像与生化测定与空间转录组与单细胞分析这 4 路手段、覆盖整个生命周期、「功能失调的微胶质状态降低致密核心斑块压实」这句原文、选择性降低致密核心负荷而不影响弥漫型与总 Aβ、经凋亡与焦亡丢失、需要衰老与人源 Aβ 但在无斑块时也发生、随年龄转向 Abi3 高表达状态、讨论段把细胞骨架与细胞死亡通路列为靶点，全部来自 S1128 摘要原文。本节没有核到的是： S1128 摘要没有给致密核心负荷下降的具体幅度，也没有给斑块计数或面积数字，本卷因此不写任何量化结果；「2 个位点效应方向一致」这个并列是本卷做的〔L0〕，2 篇原文没有互相引用；「ABI3 这一条更贴近本卷定义」是本卷的判断〔L0〕；原文提到的 2 种人源化 Aβ 模型具体是哪 2 种，摘要没有写，本卷没有取到；ABI3 S209F 在人群中的效应量本卷没有查，卷四也没有写过这个位点，这一点留作卷四的待办。
+7.5 这一节能推到哪、不能推到哪
+能推的：
+· 「致密核心 + 无神经突」这个形态，至少有 2 种成因：免疫/吞噬后的残留（§5 的疫苗系列），与活化微胶质的压实（§7 的动物实验）。形态相同，机制不同。
+· 在压实这条路径里，Aβ 总量不变。 所以「看到致密无神经突的斑块 ⟹ Aβ 被清掉了」这个推理不成立。
+· 神经突损伤的减轻，可以是「暴露面积减少」的结果，而不是「刺激源消失」的结果。 这解释了为什么形态上「看起来好转」，而 tau 病理可以照常进展（§5.4 的疫苗随访正是这个组合）。
+不能推的：
+· 不能把这些小鼠结论直接搬到人脑。 这是 App^NL-G-F 小鼠 + 异种移植，不是人脑尸检；而且「压实」的定量指标是小鼠体系里的染色面积与大小，人脑里没有对应的一套标准测量。
+· 不能说「燃尽型就是压实的产物」。 本卷只能说：在人身上，至少有一条「清除后残留」的路径被证实（§5）；在小鼠上，至少有一条「压实」的路径被证实（§7）。2 条路径产出的形态相似，人脑里各占多少，没有数据。
+· 不能据此否定「燃尽」这个说法，本卷的立场是：这个词描述的是外观（像烧尽的灰），而这个外观可以由不同机制产生。用外观命名一个机制，是本卷认为这个词最根本的问题。
+
+〔引用〕S0534、S1128
+
+##### 8 对 p-tau217 意味着什么：3 条推论
+
+对 p-tau217 意味着什么：三条推论
+
+最后一章把形态学结论翻成血检语言，给出它对 p-tau217 的 3 条推论。
+〔溯源〕✔　本节 3 条全部是我方推断〔L0〕，依据是 [S0532]（Nicoll 2019 尸检系列，其中病例 7 与病例 8 是「Aβ 只剩新皮质、Braak V/VI、数不到神经炎性斑块、生前严重痴呆」）。这一节没有一条是文献结论：文献给的是「这种组合存在」，本节给的是「所以在报告里不能把它读成不是 AD」，后者是推论，可以被推翻，推翻路径写在各条自己的判决点里。
+本节全部是 L0（我方推断），不外推到文献。写在这里是因为它直接关系到本项目的主线。
+8.1 第一条：高 p-tau217 + 阴性 Aβ，不能读成「不是 AD」
+如果 §5 的机制在人身上普遍存在（Aβ 可以被清除而 tau 继续传播），那么会出现一类人：血浆 p-tau217 高（tau 病理在活动），Aβ PET 阴性或脑脊液 Aβ42/42:40 正常（斑块已被清除或从未多到能被检出）。
+按现行判准，这类人通常会被判为「不符合 AD 生物学定义」。因为 A 阴性。但 Nicoll 2019 的病例 7 与病例 8 恰恰是这种人：A1（Aβ 只剩新皮质）、B3（Braak V/VI）、C0 或 C1（数不到神经炎性斑块），而他们是确诊的 AD，且全部严重痴呆[S0532]。
+这一条在真实世界里还不常见（因为大规模抗 Aβ 治疗才刚开始），但它有一个已经在发生的版本：自然病程中 Aβ 被清除得比较彻底的人。这部分人占比多少，本卷没有数据，标记为待查。
+8.2 第 2 条：C 低不等于病理轻，因此「Aβ 阴性 + p-tau217 高」也不等于「假阳性」
+常规推理是：p-tau217 是「Aβ 驱动的下游」，Aβ 阴性而 p-tau217 高，说明 p-tau217 是假阳性或来自其他 tau 病。
+但 §7 的动物实验说明：神经突损伤的减轻可以只是「暴露面积变小」，而不是「Aβ 消失」，甚至 Aβ 总量可以完全不变。反过来推，神经突损伤的加重也不必然要求 Aβ 总量增加。 因此「Aβ 负荷」与「tau 磷酸化活动」两者的关系，比「线性上下游」要松。
+这一条对项目的直接含义：在解读 p-tau217 与 Aβ 的组合时，不能默认两者必须同步。 不同步的 2 种方向（A 高 tau 低、A 低 tau 高）都已经被文献单独报告过，前者是卷九 §1 脚注 4 的「A 高 B 低，怀疑血管/Lewy/海马硬化」，后者是本节。
+8.3 第 3 条：抗 Aβ 治疗普及后，会出现一个新的分类问题
+如果抗 Aβ 单抗大规模使用，就会出现一批「Aβ 被清空、tau 仍在、认知仍在恶化」的人。他们的 ABC 会是 A0–A1 + B2–B3 + C0–C1，按 24 格表落在 Not 或 Low；按 Montine 2012 的临床口径，Low 不足以解释认知损害，于是报告会写「AD 神经病理改变 Low」。而病人正死于 AD 痴呆。
+这不是一个理论问题，Nicoll 2019 的病例 7 已经把它演了一遍。
+这一条本卷只能提出问题，给不出答案。这个问题是一个明确的新空洞（见 §9）。
+
+〔引用〕S0532
+
+## 本卷参考文献
+
+[S0463] BRAAK H, ALAFUZOFF I, ARZBERGER T, et al. Staging of Alzheimer disease-associated neurofibrillary pathology using paraffin sections and immunocytochemistry[J]. Acta neuropathologica, 2006, 112(4): 389-404. https://doi.org/10.1007/s00401-006-0127-z
+[S0483] MIRRA SS, HEYMAN A, MCKEEL D, et al. The Consortium to Establish a Registry for Alzheimer's Disease (CERAD). Part II. Standardization of the neuropathologic assessment of Alzheimer's disease[J]. Neurology, 1991, 41(4): 479-486. https://doi.org/10.1212/wnl.41.4.479
+[S0484] HYMAN BT, PHELPS CH, BEACH TG, et al. National Institute on Aging-Alzheimer's Association guidelines for the neuropathologic assessment of Alzheimer's disease[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2012, 8(1): 1-13. https://doi.org/10.1016/j.jalz.2011.10.007
+[S0511] MONTINE TJ, PHELPS CH, BEACH TG, et al. National Institute on Aging-Alzheimer's Association guidelines for the neuropathologic assessment of Alzheimer's disease: a practical approach[J]. Acta neuropathologica, 2012, 123(1): 1-11. https://pubmed.ncbi.nlm.nih.gov/22101365/
+[S0512] NELSON PT, ALAFUZOFF I, BIGIO EH, et al. Correlation of Alzheimer disease neuropathologic changes with cognitive status: a review of the literature[J]. Journal of neuropathology and experimental neurology, 2012, 71(5): 362-381. https://pubmed.ncbi.nlm.nih.gov/22487856/
+[S0516] BOYLE PA, YU L, WILSON RS, et al. Person-specific contribution of neuropathologies to cognitive loss in old age[J]. Annals of neurology, 2018, 83(1): 74-83. https://pubmed.ncbi.nlm.nih.gov/29244218/
+[S0517] KAPASI A, DECARLI C, SCHNEIDER JA. Impact of multiple pathologies on the threshold for clinically overt dementia[J]. Acta neuropathologica, 2017, 134(2): 171-186. https://pubmed.ncbi.nlm.nih.gov/28488154/
+[S0518] LOVE S, CHALMERS K, INCE P, et al. Development, appraisal, validation and implementation of a consensus protocol for the assessment of cerebral amyloid angiopathy in post-mortem brain tissue[J]. American journal of neurodegenerative disease, 2014, 3(1): 19-32. https://pubmed.ncbi.nlm.nih.gov/24754000/
+[S0519] CHARIDIMOU A, BOULOUIS G, FROSCH MP, et al. The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study[J]. The Lancet Neurology, 2022, 21(8): 714-725. https://pubmed.ncbi.nlm.nih.gov/35841910/
+[S0520] MURRAY ME, GRAFF-RADFORD NR, ROSS OA, et al. Neuropathologically defined subtypes of Alzheimer's disease with distinct clinical characteristics: a retrospective study[J]. The Lancet Neurology, 2011, 10(9): 785-796. https://pubmed.ncbi.nlm.nih.gov/21802369/
+[S0522] OSSENKOPPELE R, SINGLETON EH, GROOT C, et al. Research Criteria for the Behavioral Variant of Alzheimer Disease: A Systematic Review and Meta-analysis[J]. JAMA neurology, 2022, 79(1): 48-60. https://pubmed.ncbi.nlm.nih.gov/34870696/
+[S0523] ARMSTRONG MJ, LITVAN I, LANG AE, et al. Criteria for the diagnosis of corticobasal degeneration[J]. Neurology, 2013, 80(5): 496-503. https://pubmed.ncbi.nlm.nih.gov/23359374/
+[S0526] PROBST A, BRUNNSCHWEILER H, LAUTENSCHLAGER C, et al. A special type of senile plaque, possibly an initial stage[J]. Acta neuropathologica, 1987, 74(2): 133-141. https://pubmed.ncbi.nlm.nih.gov/3673504/
+[S0527] BRAAK H, BRAAK E, OHM T, et al. Alzheimer's disease: mismatch between amyloid plaques and neuritic plaques[J]. Neuroscience letters, 1989, 103(1): 24-28. https://pubmed.ncbi.nlm.nih.gov/2476692/
+[S0528] PERL DP. Neuropathology of Alzheimer's disease[J]. The Mount Sinai journal of medicine, New York, 2010, 77(1): 32-42. https://pubmed.ncbi.nlm.nih.gov/20101720/
+[S0529] JANKOVSKA N, OLEJAR T, MATEJ R. Extracellular Amyloid Deposits in Alzheimer's and Creutzfeldt-Jakob Disease: Similar Behavior of Different Proteins?[J]. International journal of molecular sciences, 2020, 22(1): 7. https://pubmed.ncbi.nlm.nih.gov/33374972/
+[S0530] NICOLL JA, WILKINSON D, HOLMES C, et al. Neuropathology of human Alzheimer disease after immunization with amyloid-beta peptide: a case report[J]. Nature medicine, 2003, 9(4): 448-452. https://pubmed.ncbi.nlm.nih.gov/12640446/
+[S0531] NICOLL JA, BARTON E, BOCHE D, et al. Abeta species removal after abeta42 immunization[J]. Journal of neuropathology and experimental neurology, 2006, 65(11): 1040-1048. https://pubmed.ncbi.nlm.nih.gov/17086100/
+[S0532] NICOLL JAR, BUCKLAND GR, HARRISON CH, et al. Persistent neuropathological effects 14 years following amyloid-β immunization in Alzheimer's disease[J]. Brain : a journal of neurology, 2019, 142(7): 2113-2126. https://pubmed.ncbi.nlm.nih.gov/31157360/
+[S0533] SERRANO-POZO A, QIAN J, MUZIKANSKY A, et al. Thal Amyloid Stages Do Not Significantly Impact the Correlation Between Neuropathological Change and Cognition in the Alzheimer Disease Continuum[J]. Journal of neuropathology and experimental neurology, 2016, 75(6): 516-526. https://pubmed.ncbi.nlm.nih.gov/27105663/
+[S0534] BALIGÁCS N, ALBERTINI G, BORRIE SC, et al. Homeostatic microglia initially seed and activated microglia later reshape amyloid plaques in Alzheimer's Disease[J]. Nature communications, 2024, 15(1): 10634. https://pubmed.ncbi.nlm.nih.gov/39639016/
+[S0535] DICKSON TC, VICKERS JC. The morphological phenotype of beta-amyloid plaques and associated neuritic changes in Alzheimer's disease[J]. Neuroscience, 2001, 105(1): 99-107. https://pubmed.ncbi.nlm.nih.gov/11483304/
+[S0536] YAMAGUCHI H, HIRAI S, MORIMATSU M, et al. A variety of cerebral amyloid deposits in the brains of the Alzheimer-type dementia demonstrated by beta protein immunostaining[J]. Acta neuropathologica, 1988, 76(6): 541-549. https://pubmed.ncbi.nlm.nih.gov/3059748/
+[S0556] BEACH TG. A History of Senile Plaques: From Alzheimer to Amyloid Imaging[J]. J Neuropathol Exp Neurol, 2022, 81(6): 387-413. https://pubmed.ncbi.nlm.nih.gov/35595841/
+[S0557] YAMAGUCHI H, NAKAZATO Y, SHOJI M, et al. Ultrastructure of diffuse plaques in senile dementia of the Alzheimer type: comparison with primitive plaques[J]. Acta Neuropathol, 1991, 82(1): 13-20. https://pubmed.ncbi.nlm.nih.gov/1950474/
+[S0558] WISNIEWSKI HM, SADOWSKI M, JAKUBOWSKA-SADOWSKA K, et al. Diffuse, lake-like amyloid-beta deposits in the parvopyramidal layer of the presubiculum in Alzheimer disease[J]. J Neuropathol Exp Neurol, 1998, 57(7): 674-83. https://pubmed.ncbi.nlm.nih.gov/9690671/
+[S0559] THAL DR, SASSIN I, SCHULTZ C, et al. Fleecy amyloid deposits in the internal layers of the human entorhinal cortex are comprised of N-terminal truncated fragments of Abeta[J]. J Neuropathol Exp Neurol, 1999, 58(2): 210-6. https://pubmed.ncbi.nlm.nih.gov/10029103/
+[S0560] HOQ MR, FERNANDEZ A, VAGO FS, et al. Cryo-EM structures of cotton wool plaques' amyloid β and of tau filaments in dominantly inherited Alzheimer disease[J]. Acta Neuropathol, 2024, 148(1): 20. https://pubmed.ncbi.nlm.nih.gov/39147931/
+[S0561] ABRAHAMSON EE, KOFLER JK, BECKER CR, et al. 11C-PiB PET can underestimate brain amyloid-β burden when cotton wool plaques are numerous[J]. Brain, 2022, 145(6): 2161-2176. https://pubmed.ncbi.nlm.nih.gov/34918018/
+[S0568] ALMEIDA ZL, VAZ DC, BRITO RMM. Morphological and Molecular Profiling of Amyloid-β Species in Alzheimer's Pathogenesis[J]. Mol Neurobiol, 2025, 62(4): 4391-4419. https://pubmed.ncbi.nlm.nih.gov/39446217/
+[S1128] BUTLER CA, GEE MS, O'GARA K, et al. Abi3S212F Alzheimer's disease variant alters plaque structure and disrupts microglia[J]. Alzheimers Dement, 2026, 22(5): e71452. https://pubmed.ncbi.nlm.nih.gov/42092345/

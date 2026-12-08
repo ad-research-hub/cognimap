@@ -1,0 +1,226 @@
+# 卷三 NLRP3 炎症小体（脑智图谱 CogniMap · 星图分卷）
+
+> 两步激活与两种结局
+> 
+> 本卷 9 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 小胶质：数量≠状态（稳态→DAM→吞噬→清 99% 也不痴呆）
+
+##### 1 NLRP3 是什么：一个「装配式」的警报器
+
+两步激活：priming 与 activation
+
+炎症小体是细胞在感染或应激时装配起来的一类分子平台，功能是让白介素 1β 这类促炎细胞因子成熟，从而启动先天免疫防御[S1918]。本卷讲的是这类平台里的一个，也就是 NLRP3 怎么被装起来。补这一句的理由是让两个层级分开：「炎症小体」是一类平台的通名，「NLRP3」是这类平台里的一个传感器，本卷 §1.1 的三个部件只属于后者。
+1.1 部件的 3 个组成：NLRP3、ASC 与 pro-caspase-1
+NLRP3 是胞内模式识别受体，3 个结构域各有分工（结构域与组装框架的权威综述见 [S0214][S0215]）：
+| 结构域 | 作用 | 关键点 |
+| PYD（pyrin 域） | 接 ASC | 决定能不能招募接头蛋白 |
+| NACHT | 寡聚化成核 | 药几乎都作用在这附近或跨膜域 |
+| LRR（亮氨酸富集重复） | 自抑制 | 没激活时把 NACHT 压住 |
+NLRP3 本身不是一个「识别某种分子→直接激活」的受体。这一点与 TLR 完全不同，也是理解后面所有争议的关键：NLRP3 感受的是细胞内的失衡状态，不针对某一个配体。
+1.2 2 步激活：这是整条通路最实用的一个框架
+第一步 priming（启动）：TLR/NF-κB 信号让细胞转录出 NLRP3 与 pro-IL-1β。此时蛋白有了，但炎症小体没装。没有这一步，后面有信号也放不出 IL-1β。
+第 2 步 activation（激活）：各种「失衡」信号让 NLRP3 寡聚、招募 ASC、招募 pro-caspase-1 [S0214]。这一步不需要新转录，几分钟到几十分钟就能完成。
+为什么这个 2 分法重要：所有在研药都作用在第 2 步；而 AD 里 Aβ 沉积做的事，主要是不断提供第一步的刺激（通过 TLR4/CD36 等）并且同时提供第 2 步的触发（溶酶体损伤）。一个药只关第 2 步，等于在一条一直在被踩油门的路上关发动机，这就是「NLRP3 抑制剂在 AD 里可能有效但不够」的结构性原因〔L0〕。
+1.3 第 2 步到底是被什么触发的
+历史上被反复验证的几种，共同点是都指向「离子失衡 + 膜损伤」：
+| 触发 | 证据来源 | 出处 |
+| 吞噬体/溶酶体损伤（晶体类） | 二氧化硅、铝佐剂经吞噬体失稳激活 NALP3 | [S0212] |
+| 尿酸结晶（痛风） | MSU（单钠尿酸盐）结晶激活 NALP3。这条确立了「内源性危险信号」概念 | [S0211] |
+| Aβ 纤维 | 吞噬 Aβ → 溶酶体损伤 → 释放 cathepsin B → 激活 NALP3 | [S0213] |
+| 钾外流 | 低钾是多种触发的共同下游；NEK7 是这 1 步的必需中介 | [S0216][S0217] |
+[S0217] 是结构层面的关键：它给出 NEK7 如何「许可」NLRP3 组装的高分辨率机制。对做药的人，这条的意义是，NLRP3 的激活需要一个构象许可，不能用「开/关」两态描述，所以小分子可以卡在「许可」而不是「活性位点」上，这也是这类分子能做得比较特异的机制基础。
+1.4 装起来之后：2 种结局，不是一种
+这一步最容易被讲混。NLRP3 装好、caspase-1 活化之后，细胞有 2 条出路：
+| 结局 | 机制 | 后果 |
+| 分泌型 | caspase-1 切 pro-IL-1β / pro-IL-18 → 成熟 IL-1β/IL-18 释放 | 局部炎症、招募免疫细胞，细胞活着 |
+| 焦亡型 | caspase-1 切 GSDMD → N 端成孔 → 膜打孔、内容物外泄、细胞破裂 | 细胞死亡 + 大量 DAMPs 释放，炎症被放大 |
+GSDMD 是 2015 年 2 条独立工作确立的焦亡执行分子：一条证明炎症 caspase 切割 GSDMD 决定焦亡 [S0218]，另一条证明 GSDMD 既是焦亡执行者、也是 IL-1β 分泌所必需 [S0219]。（此外还有 caspase-4/5/11 直接识别胞内 LPS 的「非经典通路」，本卷不展开 ○。）
+这个区分在 AD 里为什么重要：[S0222] 在体外看到一个很关键的现象， MCC950 抑制 caspase-1 活化与 IL-1β 释放，但没有诱导焦亡。抑制炎症小体并不等于「让细胞死掉」，它可以只是把细胞从「分泌型」拉回静息。这为「长期口服、慢性病用药」提供了可行性前提。〔L0〕反过来说，如果某个药是靠堵 GSDMD 打孔，它保护的是「细胞不炸」，不是「炎症不发生」。这两件事在临床上对应不同的终点。
+
+〔引用〕S1918、S0214、S0215、S0212、S0211、S0213、S0216、S0217、S0218、S0219、S0222
+
+##### 3 AD 里的因果链：4 段，逐段都有原始研究
+
+MCI 期 caspase-1 已升高
+
+3.1 第一段证据：Aβ 激活 NLRP3（2008 年）
+[S0213]：Aβ 纤维被吞噬 → 溶酶体损伤 → cathepsin B 释放 → NALP3 激活 → IL-1β。这是把「淀粉样」与「炎症小体」接起来的第一篇，也定下了后来所有工作的模型： Aβ 通过「把溶酶体搞坏」间接激活 NLRP3，它与 NLRP3 之间没有直接结合。
+3.2 第 2 段：NLRP3 → 病理（2013，人脑 + 小鼠双证据）
+[S0220] 是本卷最重要的一篇，因为它同时给了人和小鼠：
+| 证据 | 内容 |
+| 人脑 | MCI 与 AD 脑内活化 caspase-1 显著升高，注意是 MCI 期就已经升高 |
+| 小鼠（Nlrp3−/− 或 Casp1−/− × 家族性 AD 突变） | 基本免于空间记忆丢失及其他 AD 相关表型 |
+| 机制 | 脑内 caspase-1 与 IL-1β 活化降低、Aβ 清除增强 |
+| 细胞表型 | 小胶质向 M2 表型偏移，APP/PS1 模型中 Aβ 沉积减少 |
+「MCI 期 caspase-1 已升高」这一点，与卷一里 p-tau217 在 MCI 期就开始变化的时相是一致的，两者都指向「症状出现前 10 年，脑内已经在动」。
+3.3 第 3 段证据：NLRP3 作用于 tau（2019 年）
+[S0192]（卷二续已登记）给出的是这条链上最干净的 1 组因果：
+· NLRP3 功能缺失 → tau 过度磷酸化与聚集减少，机制是调节 tau 激酶/磷酸酶平衡；
+· tau 反过来激活 NLRP3（双向）；
+· 脑内注射含纤维 Aβ 的脑匀浆诱导 tau 病理，是 NLRP3 依赖的。
+这三句合起来，才使「Aβ → 小胶质 → NLRP3 → tau」成为一条可检验的链，而不是一句口号。作者自己的结论也写得很直白：神经纤维缠结发生在 Aβ 诱导的小胶质激活的下游。
+3.4 第 4 段：ASC 斑点让炎症变得「可传播」（2017）
+[S0221] 是这条线上构思最巧的一篇，也是我认为最该被记住的一篇：
+· 小胶质经炎症小体形成 ASC 斑点，释放到胞外；
+· 释放的 ASC 斑点快速结合 Aβ，并促进 Aβ 寡聚体与聚集体的形成。ASC 斑点自己成了「种子」；
+· 海马内注射 ASC 斑点 → APPSwePSEN1dE9 小鼠的 Aβ 病理扩散；
+· 反过来，用 ASC 缺陷的 APPSwePSEN1dE9 脑匀浆，诱导不出 seeding 与扩散；
+· 共同给予抗 ASC 抗体可以阻断这个加重。
+这条把「炎症」从「伴随现象」变成了「传播机制的一环」：炎症产物本身参与播种，所以抗炎不只是对症。〔L0〕这也解释了为什么单纯抗炎药（非甾体类）在 AD 里做过那么多试验、结果都很弱。非甾体类抗炎药大多不碰 ASC 这一层。
+3.5 2025 年的新一段：NLRP3 还管代谢与吞噬
+[S0225]（Immunity 2025）是这 2 年最值得补的一条，因为它把 NLRP3 从「炎症开关」改写成「代谢开关」：
+· APP/PS1 小鼠体内 Aβ 沉积直接触发 NLRP3 活化；
+· NLRP3 缺失 → 谷氨酰胺/谷氨酸代谢增强、小胶质 Slc1a3 表达升高、线粒体与代谢活性增强；
+· 这个过程中生成的 α-酮戊二酸影响细胞功能，包括增强 Aβ 肽清除，并带来表观遗传与转录改变；
+· 这条通路在小鼠与人细胞之间保守；
+· 关键：用 NLRP3 特异性抑制剂可以在药理上模拟这个效应。
+这条的意义在于它给了一个「不靠抗炎」的机制解释： NLRP3 被抑制后，小胶质并没有「被压住」，它的代谢被切换到更能清 Aβ 的状态。这与 [S0220] 里「Aβ 清除增强」「M2 偏移」是同一件事的分子版本，隔了 12 年才对上。
+
+〔引用〕S0213、S0220、S0192、S0221、S0225
+
+##### 5 争议：NLRP3 到底管 Aβ 还是管 tau
+
+经 tau 激酶/磷酸酶平衡
+
+这是本卷最该讲清的一节，因为它直接决定「这个靶点的药该怎么设计试验」。
+支持「管 Aβ」的（都是能核到的原始研究）：
+· [S0220]：Nlrp3−/− 小鼠 Aβ 沉积减少、Aβ 清除增强；
+· [S0222]：MCC950 减少 APP/PS1 的 Aβ 蓄积；
+· [S0224]：dapansutrile 使皮层斑块数减少（P=0.03）；
+· [S0221]：ASC 斑点直接促进 Aβ 聚集与扩散。
+支持「主要管 tau/突触」的：
+· [S0192]：NLRP3 缺失减少 tau 磷酸化与聚集；Aβ 匀浆诱导 tau 病理依赖 NLRP3；
+· 卷二续 §6 已记的定位判断：作用点在下游。
+怎么把两边放在一起而不打架〔L0〕：两派并不矛盾，它们测的不是同一件事。Aβ 那一边测的是「沉积量与清除速率」， tau 那一边测的是「磷酸化与聚集」。NLRP3 更像是在调清除效率（[S0225] 给了代谢机制），而不是决定 Aβ 有没有。所以更准确的说法是：NLRP3 影响 Aβ 的「收支平衡」，影响 tau 的「形成」。
+关于用户笔记里的「可有可无」：那条结论我核不到原文，本卷按 ◐ 处理、不作为证据。但要注意，它与上面 4 篇的方向相反，而相反的常见来源是 3 类差异：模型（APP/PS1 vs AppNL-G-F）、干预时点（生病理前敲除 vs 病理已成再抑制）、终点（斑块负荷 vs 斑块数量 vs 播散能力）。写综述时这 3 项不列出来，就是在制造假矛盾。
+
+〔引用〕S0220、S0222、S0224、S0221、S0192、S0225
+
+##### 2 脑内谁在做这件事
+
+小胶质是主力、星形胶质与神经元按 ○ 处理；IL-1β 管的是「小胶质能不能募集到斑块旁」，不只是炎症副产物
+
+· 小胶质是主力：Aβ 激活小胶质 NLRP3 是 IL-1β 成熟与后续炎症事件的基础 [S0220]； Aβ 纤维经吞噬–溶酶体损伤–cathepsin B 这条路上激活 NALP3 [S0213]。
+· IL-1β 不只是「副产物」：[S0213] 明确 IL-1β 通路对小小胶质合成促炎与神经毒性因子是必需的，而且炎症小体/caspase-1/IL-1β 对小胶质向 Aβ 沉积处募集是关键的。这一条比「IL-1β 引起炎症」具体得多：它管的是「细胞能不能到位」。
+· 星形胶质、神经元是否也装 NLRP3：文献里有报道，但本卷没有核到能直接支撑 AD 场景的高质量原始研究，按 ○ 处理，不写进结论。
+
+〔引用〕S0220、S0213
+
+##### 4 药物端：唯一有口服药的炎症靶点
+
+5 个分子全停在 2 期：Dapansutrile 口服、Selnoflast、VTX2735/VTX3232；被引最多的 MCC950 在 ClinicalTrials 上零命中
+
+4.1 现状（状态一律以 2026-10-26 注册库为准）
+| 分子 | 特点 | 阶段与状态 | 适应证 | 出处 |
+| MCC950 / CRID3 | 工具化合物，被引最多 | ClinicalTrials.gov 检索 无命中 | — | 检索式见本节末 |
+| Dapansutrile（OLT1177） | 口服、NLRP3 特异 | 帕金森病 2 期 RECRUITING（本条只登记了 PD 这 1 项；其余适应证见下注） | PD | [S0204] |
+| Selnoflast（RG6418） | 口服小分子 | 动脉粥样硬化 2a 期 RECRUITING | 动脉粥样硬化 | [S0233] |
+| VTX2735 | 口服小分子 | CAPS 2 期 COMPLETED；复发性心包炎 2a 期 RECRUITING | 冷吡啉相关周期综合征 / 心包炎 | [S0231][S0232] |
+| VTX3232 | 口服、偏中枢 | 帕金森病 2a 期 COMPLETED | PD | [S0203] |
+| Inzomelid | 口服 | 健康人 1 期 COMPLETED | — | [S0234] |
+注：2026-10-26 的检索里还看到 dapansutrile 在痛风、心衰有注册记录，本卷没有逐条登记，因此不作为可引用事实；上表只列已挂 S 号的条目。
+AD 适应证：一个都没有。 检索式与日期：2026-10-26，ClinicalTrials.gov NLRP3 AND Alzheimer 仅命中 2 项与 NLRP3 抑制剂无关的研究（一项益生菌、一项 P2X7）； MCC950、CRID3 均无命中。这是「按此检索式、此日期未查到」，不是「不存在」。
+4.2 动物端的效果到底有多好（按原文数字，不加工）
+| 研究 | 干预 | 结果 |
+| [S0220] | 基因敲除（Nlrp3−/− / Casp1−/−） | 基本免于空间记忆丢失；caspase-1 与 IL-1β 活化降低；Aβ 清除增强；Aβ 沉积减少 |
+| [S0222] | MCC950（APP/PS1） | 抑制炎症小体与胶质活化；体外促 Aβ 吞噬；减少 Aβ 蓄积并改善认知；不诱导焦亡 |
+| [S0224] | dapansutrile 口服 3 个月（6→9 月龄 APP/PS1） | Morris 水迷宫学习记忆损伤被完全逆转（P=0.008）；突触可塑性被挽救（P=0.007）；皮层斑块数减少（P=0.03）；小胶质活化降低（P=0.07）；血浆代谢标志物剂量依赖性正常化 |
+| [S0223] | fenamate 类非甾体（啮齿 AD 模型） | 抑制 NLRP3 并起保护作用，说明「老药新用」这条路在机制上成立 |
+这 3 项在研药之前的工作说明一件事：在小鼠里，这条通路是「可药、有效、口服可行」的。 [S0224] 甚至给了剂量-效应与可逆性。这也是为什么它比 TREM2 更容易被产业接受：它不需要「把某个受体调到恰好的档位」，只需要「把这一步关掉」。
+4.3 为什么 AD 还是空白：3 个结构性障碍〔L0〕
+· 脑渗透。本卷没有核到各分子的 Kpuu / CSF 暴露定量数据（见第 9 节第 8 条）。但这确实是这类分子的共性工程问题：NLRP3 是胞内靶点，药必须进细胞、还要过血脑屏障；现有分子里只有 [S0203] 那条 PD 2a 在公开描述上强调中枢暴露。这是描述，不是定量证据。
+· IL-1β 不是纯坏的。IL-1β 在正常免疫防御与突触可塑性里都有生理作用（○ 通识），长期全身抑制的代价是感染风险。这与补体 C5 抑制剂面对的是同一类问题。
+· 终点难选。按 [S0192]，NLRP3 主要影响 tau 与突触；按 [S0220][S0222][S0224]，它又影响 Aβ 沉积与清除。一个靶点同时挂在 2 个终点上，注册试验就必须二选一，而这 2 个终点需要的样本量与随访时长完全不同（Aβ PET 快、认知斜率慢）。
+
+〔引用〕S0204、S0233、S0231、S0232、S0203、S0234、S0220、S0222、S0224、S0223、S0192
+
+##### 7 与前面各卷的接口位置
+
+与前面几卷怎么接
+
+| 接口 | 内容 |
+| 卷二续 §6（通路表） | 本卷是那张表里 NLRP3 1 行的展开；结论一致，细节补齐 |
+| 卷二续 §6「NLRP3 的作用点在下游」 | 本卷第 5 节给出正反两侧原始研究，并把「假矛盾」的 3 类来源写明 |
+| 卷二续 §6 补体 1 节 | 补体与炎症小体有直接接口：C3a–C3aR 经线粒体依赖的 NLRP3 激活导致突触丢失 [S0227]（综述，L4） |
+| 卷二 问题 46（TREM2 药物监测） | 那处的监测指标只写了 sTREM2/NfL/GFAP/p-tau；若将来评估 NLRP3 类药，应加 IL-18 与 ASC 斑点 [S0228] |
+| 卷二 问题 39（药物还测什么） | 同一接口，ARIA 之外的炎症读数可以补这 1 组 |
+
+〔引用〕S0227、S0228
+
+##### 8 我方判断〔L0，可被推翻〕
+
+定位是联合治疗里的减速器不是单药；若只能选一个终点选 tau/突触，理由是 S0192 的因果链比 Aβ 端干净
+
+〔溯源〕✔　本节 4 条全部是我方判断〔L0〕，判断依据在 §1–§7 各自的来源里，本节不引入新文献。第 2 条点到的 [S0192] 是「激酶与磷酸酶机制」那一环的原始研究，它是 4 条里唯一有直接文献支撑的一条；第 1、3、4 条是推论，可以被推翻，推翻的办法写在各条自己的理由里。
+· NLRP3 是「放大器」，不是「起因」。 它把 Aβ 造成的溶酶体损伤转成持续的 IL-1β 与 ASC 播种，再把 tau 病理推上去。所以它的药最合理的定位是联合治疗里的「减速器」，不是单药治愈路线。
+· 如果只能选一个终点，选 tau/突触而不是斑块。 理由：[S0192] 的因果链更干净（有激酶/磷酸酶机制），而 Aβ 端的效果更像「收支平衡」的调节，容易被斑块负荷的测量误差吞掉。
+· 口服小分子是这条线真正的优势。 与 TREM2 抗体（要跨血脑屏障、要选表位）相比， NLRP3 抑制剂是「化学分子 + 已知靶点 + 可滴定」，这是它比 TREM2 更可能先跑出来的结构性原因。
+· 对 IVD：ASC 斑点是「机制读数」，不是「诊断指标」。 它的价值在药物试验里证明靶点被关掉，而不是在门诊区分 AD 与不是 AD。要做产品，先解决三件事：颗粒计数的标准化、跨平台桥接、与 NfL/GFAP 的增量验证。
+
+〔引用〕S0192
+
+##### 9 本卷没有做的事（诚实清单）
+
+8 条未做，最硬的一条是各分子的脑内暴露一个数都没有；要做靶点比较，Kpuu 这一列必须先补
+
+· 用户笔记里的 Srinivasan 2023 没有核到（作者/期刊/年份/摘要关键词四路检索均无命中），本卷不引用其结论，视为 ◐；如果用户能给出 DOI 或标题，可补登。
+· 非经典炎症小体通路（caspase-4/5/11 识 LPS）没有展开，按 ○ 处理。
+· 星形胶质与神经元是否在 AD 中装 NLRP3，没有核到足够证据，未写结论。
+· MCC950 为什么没进临床，本卷只报告「注册库检索无命中」，不推测原因。
+· 没有做任何疗效的定量合并；第 4.2 节的 P 值均为单项研究报告值，未跨研究合并。
+· ASC 斑点的检测性能（AUC/Se/Sp）没有系统检索，[S0228][S0229] 报的是组间差异与复合指标，不是诊断效能，不能当卷一那种口径用。
+· 未评估长期抑制 NLRP3 的感染风险，只作为结构性问题提出，没有数据。
+· 各分子的脑内暴露（Kpuu / CSF 浓度）没有核到定量数据，第 4.3 节只写了「这是共性工程问题」，没有给任何分子一个具体数字。要做靶点比较，这一列必须先补。
+
+〔引用〕S0228、S0229
+
+#### 星座 · 检测的三条轴（诊断 A/T→分期 Core1/2 与 Centiloid→监测 NfL/GFAP/p-tau 速率）
+
+##### 6 生物标志物：这条线上最实际、也最被低估的一块
+
+ASC 斑点是可传播的种子
+
+NLRP3 本身是胞内蛋白，直接测血里没有意义。能测的是它的产物：
+| 候选 | 现实状况 | 出处 |
+| IL-1β | 半衰期短、外周浓度低、昼夜波动，临床上几乎不作为 AD 标志物 | ○ 通识 |
+| IL-18 | 比 IL-1β 稳定，但特异性差（感染、肿瘤、代谢病都升） | ○ 通识 |
+| ASC 斑点（单分子计数 + dSTORM） | 2024 年建立的方法：测单个胞外 ASC 斑点的数量、大小与形状；在早期 PD 与 AD 患者血清中数量增加、形态改变，与脑内和 CSF 的变化一致；并与 Aβ、p-tau、α-syn 聚集体组合成复合指标 | [S0228] |
+| 血浆 ASC | 与 NfL、GFAP、Aβ42/40 同批比较，用于早期认知变化 | [S0229] |
+| 血清/CSF NLRP3、ASC、caspase-1 | 在颅脑创伤人群中做过检测可行性与相关性（非 AD，但证明 3 项都能在体液里测到） | [S0230] |
+为什么 [S0228] 值得单独说：它测的是颗粒的数量与形态，浓度不在它的测量项里。这在方法学上属于「单分子/单颗粒」这一类，与卷一里 p-tau217 的免疫平台不是同一个技术族；它对样本处理、成像、算法都更敏感，跨实验室复现的难度显著高于浓度型标志物。〔L0〕我的判断：ASC 斑点短期内不会成为常规临床项目，但很可能会先出现在药物试验的机制性亚组分析里。因为它是少数能直接反映「炎症小体有没有被真关掉」的读数。
+一个必须提醒的坑：[S0229] 是把 ASC 与 NfL/GFAP/Aβ42/40 放在同一批样本里比的，这类研究里 ASC 的增量价值必须在多变量模型里看，单看「组间有差异」没有意义， NfL 和 GFAP 已经占了很大的方差。
+
+〔引用〕S0228、S0229、S0230
+
+## 本卷参考文献
+
+[S0192] ISING C, VENEGAS C, ZHANG S, et al. NLRP3 inflammasome activation drives tau pathology[J]. Nature, 2019, 575(7784): 669-673. https://doi.org/10.1038/s41586-019-1769-z
+[S0203] Zomagen Biosciences Ltd. A Phase 2a, Single Site, Open-Label Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of VTX3232 in Participants With Early-Stage Parkinson's Disease: NCT06556173[EB/OL]. ClinicalTrials.gov, 2024[2026-10-26]. https://clinicaltrials.gov/study/NCT06556173. https://clinicaltrials.gov/study/NCT06556173
+[S0204] Cambridge University Hospitals NHS Foundation Trust. Anti-inflammatory Intervention With Dapansutrile (OLT1177®) for Parkinson's Disease Modification (DAPA-PD): A Randomised Double-Blind, Placebo-Controlled Phase II Trial: NCT07157735[EB/OL]. ClinicalTrials.gov, 2026[2026-10-26]. https://clinicaltrials.gov/study/NCT07157735. https://clinicaltrials.gov/study/NCT07157735
+[S0211] MARTINON F, PÉTRILLI V, MAYOR A, et al. Gout-associated uric acid crystals activate the NALP3 inflammasome[J]. Nature, 2006, 440(7081): 237-241. https://doi.org/10.1038/nature04516
+[S0212] HORNUNG V, BAUERNFEIND F, HALLE A, et al. Silica crystals and aluminum salts activate the NALP3 inflammasome through phagosomal destabilization[J]. Nature immunology, 2008, 9(8): 847-856. https://doi.org/10.1038/ni.1631
+[S0213] HALLE A, HORNUNG V, PETZOLD GC, et al. The NALP3 inflammasome is involved in the innate immune response to amyloid-beta[J]. Nature immunology, 2008, 9(8): 857-865. https://doi.org/10.1038/ni.1636
+[S0214] BROZ P, DIXIT VM. Inflammasomes: mechanism of assembly, regulation and signalling[J]. Nature reviews. Immunology, 2016, 16(7): 407-420. https://doi.org/10.1038/nri.2016.58
+[S0215] SWANSON KV, DENG M, TING JP. The NLRP3 inflammasome: molecular activation and regulation to therapeutics[J]. Nature reviews. Immunology, 2019, 19(8): 477-489. https://doi.org/10.1038/s41577-019-0165-0
+[S0216] HE Y, ZENG MY, YANG D, et al. NEK7 is an essential mediator of NLRP3 activation downstream of potassium efflux[J]. Nature, 2016, 530(7590): 354-357. https://doi.org/10.1038/nature16959
+[S0217] SHARIF H, WANG L, WANG WL, et al. Structural mechanism for NEK7-licensed activation of NLRP3 inflammasome[J]. Nature, 2019, 570(7761): 338-343. https://doi.org/10.1038/s41586-019-1295-z
+[S0218] SHI J, ZHAO Y, WANG K, et al. Cleavage of GSDMD by inflammatory caspases determines pyroptotic cell death[J]. Nature, 2015, 526(7575): 660-665. https://doi.org/10.1038/nature15514
+[S0219] HE WT, WAN H, HU L, et al. Gasdermin D is an executor of pyroptosis and required for interleukin-1β secretion[J]. Cell research, 2015, 25(12): 1285-1298. https://doi.org/10.1038/cr.2015.139
+[S0220] HENEKA MT, KUMMER MP, STUTZ A, et al. NLRP3 is activated in Alzheimer's disease and contributes to pathology in APP/PS1 mice[J]. Nature, 2013, 493(7434): 674-678. https://doi.org/10.1038/nature11729
+[S0221] VENEGAS C, KUMAR S, FRANKLIN BS, et al. Microglia-derived ASC specks cross-seed amyloid-β in Alzheimer's disease[J]. Nature, 2017, 552(7685): 355-361. https://doi.org/10.1038/nature25158
+[S0222] DEMPSEY C, RUBIO ARAIZ A, BRYSON KJ, et al. Inhibiting the NLRP3 inflammasome with MCC950 promotes non-phlogistic clearance of amyloid-β and cognitive function in APP/PS1 mice[J]. Brain, behavior, and immunity, 2017, 61: 306-316. https://doi.org/10.1016/j.bbi.2016.12.014
+[S0223] DANIELS MJ, RIVERS-AUTY J, SCHILLING T, et al. Fenamate NSAIDs inhibit the NLRP3 inflammasome and protect against Alzheimer's disease in rodent models[J]. Nature communications, 2016, 7: 12504. https://doi.org/10.1038/ncomms12504
+[S0224] LONNEMANN N, HOSSEINI S, MARCHETTI C, et al. The NLRP3 inflammasome inhibitor OLT1177 rescues cognitive impairment in a mouse model of Alzheimer's disease[J]. Proceedings of the National Academy of Sciences of the United States of America, 2020, 117(50): 32145-32154. https://doi.org/10.1073/pnas.2009680117
+[S0225] MCMANUS RM, KOMES MP, GRIEP A, et al. NLRP3-mediated glutaminolysis controls microglial phagocytosis to promote Alzheimer's disease progression[J]. Immunity, 2025, 58(2): 326-343.e11. https://doi.org/10.1016/j.immuni.2025.01.007
+[S0227] GE TQ, GUAN PP, WANG P. Complement 3a induces the synapse loss via C3aR in mitochondria-dependent NLRP3 activating mechanisms during the development and progression of Alzheimer's disease[J]. Neuroscience and biobehavioral reviews, 2024, 165: 105868. https://doi.org/10.1016/j.neubiorev.2024.105868
+[S0228] LOBANOVA E, ZHANG YP, EMIN D, et al. ASC specks as a single-molecule fluid biomarker of inflammation in neurodegenerative diseases[J]. Nature communications, 2024, 15(1): 9690. https://doi.org/10.1038/s41467-024-53547-0
+[S0229] CYR B, CURIEL CID R, LOEWENSTEIN D, et al. The Inflammasome Adaptor Protein ASC in Plasma as a Biomarker of Early Cognitive Changes[J]. International journal of molecular sciences, 2024, 25(14): 7758. https://doi.org/10.3390/ijms25147758
+[S0230] AIHEMAITINIYAZI A, MA K, XU J, et al. Detection of NLRP3, ASC, and Caspase-1 in serum and cerebrospinal fluid of traumatic brain injury patients: implications for short-term prognosis[J]. Acta neurologica Belgica, 2025, 125(3): 745-755. https://doi.org/10.1007/s13760-025-02761-8
+[S0231] Zomagen Biosciences Ltd. A Phase 2A, Single-Arm Study to Evaluate the Safety and Clinical Activity of VTX2735 in Participants With Cryopyrin-Associated Periodic Syndrome (CAPS): NCT05812781[EB/OL]. ClinicalTrials.gov, 2023[2026-10-26]. https://clinicaltrials.gov/study/NCT05812781. https://clinicaltrials.gov/study/NCT05812781
+[S0232] Zomagen Biosciences Ltd. A Phase 2a, Open-Label Pilot Study to Evaluate the Safety/Tolerability, Efficacy, Pharmacokinetics, and Pharmacodynamics of VTX2735 in Participants With Recurrent Pericarditis: NCT06836232[EB/OL]. ClinicalTrials.gov, 2025[2026-10-26]. https://clinicaltrials.gov/study/NCT06836232. https://clinicaltrials.gov/study/NCT06836232
+[S0233] Genentech, Inc. A Phase IIa, Multicenter, Randomized, Double-blind, Placebo-controlled Study of the Efficacy, Safety, Pharmacodynamics, and Pharmacokinetics of Selnoflast in Reducing Vascular Inflammation in Patients With Atherosclerosis at Risk for Major Adverse Cardiac Events: NCT07448038[EB/OL]. ClinicalTrials.gov, 2026[2026-10-26]. https://clinicaltrials.gov/study/NCT07448038. https://clinicaltrials.gov/study/NCT07448038
+[S0234] Inflazome UK Ltd. A Phase 1, Randomised, Double-Blind, Placebo Controlled, Single and Multiple Ascending Dose Study to Determine the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Food Effect of Inzomelid in Healthy Adult Participants as Well as an Open Label Cohort to Confirm the Safety, Pharmacokinetics, and Pharmacodynamics of Inzomelid in Adult Patients With Cryopyrin-Associated Periodic Syndromes: NCT04015076[EB/OL]. ClinicalTrials.gov, 2019[2026-10-26]. https://clinicaltrials.gov/study/NCT04015076. https://clinicaltrials.gov/study/NCT04015076
+[S1918] SCHRODER K, TSCHOPP J. The inflammasomes[J]. Cell, 2010, 140(6): 821-832. https://pubmed.ncbi.nlm.nih.gov/20303873/

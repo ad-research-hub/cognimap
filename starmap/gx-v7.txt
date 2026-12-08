@@ -1,0 +1,261 @@
+# 卷七 tau 片段图谱（脑智图谱 CogniMap · 星图分卷）
+
+> 胞内是切出来的、胞间是漏出来的、血里是稀释后幸存的
+> 
+> 本卷 12 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · tau 从磷酸化到认知（tau→磷酸化 217/181/231→聚集→播散→突触丢失→认知）
+
+##### 1 按隔室分开问的原因：同一段残基在 3 个隔室含义不同
+
+为什么这个问题必须按隔室分开问
+
+用户的原话是「tau 在胞内、胞间、血液都有哪些片段，如何产生，对应有哪些研究，seeding 能力怎样」。这五问不能合在一起答，因为同一段残基在 3 个隔室里是 3 种不同的东西：
+| 隔室 | 片段怎么来的 | 决定了什么 | 我们测到的性质 |
+| 胞内 | 被蛋白酶切出来（主动加工） | 会不会聚、会不会被分泌 | 半衰期、聚集倾向、播种力 |
+| 胞间（ISF/突触） | 分泌 + 漏出 + 局部再切 | 能不能到达 CSF | 浓度、片段谱 |
+| CSF / 血 | 从 ISF 汇入 + 沿途被切/被清 | 抗体能不能测到 | 只反映「幸存者」 |
+3 条硬理由：
+· ISF ≠ CSF。ISF tau 显著高于 CSF tau，且两者不相关[S0392]。所以「CSF 片段谱 = 脑内片段谱」这个默认假设，在最基础的层面就不成立。
+· 同一个片段名在两处的含义可能相反。CSF tau368/t-tau 在 AD 是降低的、与 tau-PET 强负相关[S0319]；而组织里 N368 片段只占不溶物的不到 0.1%[S0421]。一个是「液体里剩下多少」，一个是「固体里占多少」，方向不同不代表有人做错。
+· 血浆里还多一层稀释。血总 tau 与 CSF 总 tau 相关只有 rho=0.23，而刻意避开 big tau 的脑源 tau 抗体把相关拉到 0.85（n=609）[S0401]。片段话题在血浆这一层，必须先解决「测的是不是脑源」，再讨论「测的是哪一段」。
+〔L0-1〕我方推断：这个领域的大量争议其实是「用 A 隔室的结论去解释 B 隔室的现象」造成的，而不是数据冲突。判断一篇 tau 片段论文该不该采信，第一步要落在它的样本来自哪个隔室、抗体表位落在哪一段上，结论放到后面看。
+
+〔引用〕S0392、S0319、S0421、S0401
+
+##### 2 坐标系：能追到残基的片段名，和追不到的
+
+4 套命名并行且坐标系不统一；NTA-tau 是捕获策略不是确定序列，拿它与 tau368 比高低结论必然是假的
+
+这个领域最难读的地方在命名没有统一坐标系这一处，机制本身反而好读。现有 4 套并行：
+· 按结尾位置命名（N-123、N-224、tau368），意思是「到这 1 位为止，后面没了」。这种命名不告诉你起点在哪[S0318][S0319]。
+· 按包含的关键残基命名（MTBR-tau243、eMTBR-tau243），意思是「这一段里含 243」，用于定量时通常监测 243–254 这十几个残基[S0416][S0404]。
+· 按分子量命名（17 kDa、20 kDa），最模糊，只能横向比较，不能跨研究对齐[S0422][S0427]。
+· 按操作定义命名（NTA-tau）：「含 N 端的片段」是一个捕获策略，不是一段确定的序列。所以 NTA-tau 的浓度不能与 tau368 或 MTBR-tau243 做「谁多谁少」的比较[S0428][S0320]。
+这带来一个具体风险：如果把 NTA-tau（捕获所有含 N 端的片段）和 tau368（C 端截断、含 N 端与否不明）放进同一张表里比「升高/降低」，结论必然是假的。NTA-tau 与 tau368 的集合关系没定义。
+〔溯源〕✔　4 套命名各有原文依据，逐条可核。
+这 4 套在图上怎么落：见 §0.3 图的 C 层，同一条轴上，4 套命名的片段各自标了自己的来源，而斜纹条（NTA-tau、17 kDa、20 kDa）是「只能这么画」的那几类。
+〔L0-2〕我方推断：要真正解决这个问题，需要的是一张「表位—残基区间」对照表，再发一个标志物解决不了这件事，把每个在用抗体的免疫原区间标出来。我在公开文献里没找到这样一张全的表，8 种商品化 p-tau 检测的头对头研究只写到「靶向不同磷酸化位点、不同片段」这个粒度[S0431]，没公布具体区间。
+
+〔引用〕S0318、S0319、S0416、S0404、S0422、S0427、S0428、S0320、S0431
+
+##### 3 胞内：五把刀，7 个切点
+
+胞内：五把刀，七个切点
+
+这 5 把刀并不都在同一个位置。凝血酶与原凝血酶由神经元和胶质细胞表达，并且在 AD 脑的神经原纤维缠结里能查到蓄积 [S0424]。切 tau 的那个酶，本身就在产物最后沉积的地方。这一点让「切出来的片段就地成核」讲得通，不需要假定先切完、再搬到别处去聚。
+| 蛋白酶 | 切点 | 产物 | 在体证据强度 |
+| 执行者 caspase | D421 | ΔTau / TauC3 | 强，转基因小鼠与 AD 脑中早于缠结出现，且产物在 AD 脑 HMW 组分里[S0130][S0432] |
+| legumain（AEP，δ-secretase） | N167 / N255 / N296 / N368 | N368 等 C 端截断片段 | 中，体外酶切 + 敲除小鼠验证「脑内确实靠它切」，但 AD 与对照可溶部分相当[S0421] |
+| calpain-1 | 摘要未给残基 | 17 kDa 片段 | 中，培养神经元，Aβ 诱导，calpain 抑制剂（非 caspase 抑制剂）可阻断[S0422] |
+| calpain-2 | 224（在 224 与 225 之间） | N-224（以 224 结尾的 N 端片段） | 强，FRET 肽底物 + 胶内质谱 + 化学抑制 + CAPN2 敲低 4 路一致；同一体系里 calpain-1 不切该位点，见 §3.1[S1127] |
+| 凝血酶 | R155-G156（起始）、R209-S210、R230-T231、K257-S258、K340-S341 | 多个片段，先切 R155 再双向推进 | 强，人脑胞质提取物 + 纯化酶 + 特异抑制剂三路一致[S0423] |
+| 组织蛋白酶 L（溶酶体） | 近 C 端（摘要未给具体残基） | F2、F3 | 中。可诱导神经元模型，机制链完整[S0425] |
+7 个能写名字的切点：D421、N167、N255、N296、N368、R155、K340。其余（R209、R230、K257）也在原文表里，但产物是否稳定存在没写。
+三件容易被忽略的事：
+· 切点落在哪个结构域，决定产物会不会聚。D421 在 C 端尾，切掉尾巴后产物更容易成核[S0130]；N368 也在 C 端侧，产物在 ThT 试验里易聚集[S0421]；而 F2/F3 是从重复域切出来的，重复域本身就是聚集核心[S0425]。「切在 C 端」和「切在重复域」是两件不同的事，不能混为一谈。
+· 同一把刀有多个切点，不代表多个切点都重要。凝血酶列了 5 个位点，但原文明确「起始切点在 R155-G156，之后才双向推进」[S0423]，列在表里的位点，不等于在体内都被用到这个程度。
+· calpain 这块要分开写 2 件事。 2005 年那篇只给 17 kDa 这个分子量，没给残基[S0422]；2020 年那篇把一个 calpain 切点定到了 224，酶是 calpain-2 而不是 calpain-1，产物是 N-224[S1127]。所以「calpain 切在哪里」这个问题现在有一个核到的答案（224），但它对应的是 N-224，与 17 kDa 条带是否同一个分子，本卷没有找到任何研究对照过，理由见 §3.1。我在别处见过把 17 kDa 写成「tau 45-230」的说法，这个区间到本轮为止仍然没有任何登记来源，本卷继续不写。
+〔溯源〕✔　五把刀各自有原文；残基编号逐个来自原文，未补推。
+7 个切点在骨架上的位置：见 §0.3 图的 A 层（切点用酶的颜色标在结构域块下方；calpain-1 与组织蛋白酶 L 因原文未给残基，图上不标位置。这本身就是一条信息）。
+3.1 calpain-2 在 224 位切开 tau：4 路验证给出了酶的身份，同时留下 2 个新问题
+这一节要回答的问题。 §0.2 的表里，N-224 是第 2 行：一条以 224 位结尾的 N 端片段，人 CSF 里能测到，AD 时升高。N-224 的切点位置在 2016 年由 CSF 肽段鉴定给出[S0318]，但「哪把刀切在这个位置」当时没有答案。§3 的表里 calpain 那一行只写得出分子量 17 kDa。这一节讲 2020 年那项工作如何用 4 路方法把 224 位这个切点的酶定到 calpain-2，以及它同时留下的 2 个新问题[S1127]。
+第 1 路是 FRET 肽底物。 作者按 tau 的 220 到 228 位这 9 个残基合成一条肽，两端接 1 对荧光共振能量转移染料。切割发生后两端分开，荧光信号上升，因此这条肽可以把切割活性变成一个可读的数。结果是：calpain-2 能切这条肽，脑蛋白提取物也能切，calpain-1 不能[S1127]。
+第 2 路是胶内质谱。 作者把对 FRET 底物有活性的凝胶条带切下来，做胶内胰酶消化与质谱分析，检出的亚基是 calpain-2，没有检出 calpain-1[S1127]。这一路的作用是把「活性来自哪个蛋白」从抑制剂推断变成序列证据。
+第 3 路是耗竭与化学抑制。 calpain-2 被耗竭或被化学抑制之后，这条肽的切割被压制[S1127]。
+第 4 路是基因敲低。 作者在 SH-SY5Y 神经母细胞瘤细胞里敲低 calpain-2 的催化亚基基因 CAPN2，条件培养基里的 N-224 下降 76.4%[S1127]。这一路把结论从「体外肽能被切」推到「细胞里这个片段的产生依赖这个酶」。
+4 路合起来的结论是：224 位这个切点由 calpain-2 执行，calpain-1 在同一个体系里不切这个位点[S1127]。
+第一个新问题：与 2005 年那篇的分工没有解开。 S0422 把 17 kDa 片段的产生归给 calpain-1 的激活，实验体系是培养海马神经元加 Aβ 聚集体，产物是一条 17 kDa 的带[S0422]。S1127 的体系是合成肽加细胞系，产物是 N-224。2 篇的体系不同，产物不同，本卷不认为它们必然矛盾：calpain-1 可能在神经元里通过别的位点或通过间接途径促成 17 kDa 产物，而 224 位这个具体位点由 calpain-2 执行。要把这 2 条分开，需要一个在同一体系里同时敲低 calpain-1 与 calpain-2、并同时测 17 kDa 条带与 N-224 的变化的实验。本卷没有检索到这样的实验。
+第 2 个新问题：17 kDa 与 N-224 按分子量算对不上。 以 aa1 起始、以 aa224 结尾的片段长 224 个残基，按平均残基质量约 110 Da 计算，对应约 24 到 25 kDa。这个数与 17 kDa 相差 7 到 8 kDa，不是一个小差别。本卷列出 3 种可能，3 种都无法用现有摘要判定〔L0〕：第一种，17 kDa 条带的起始位点不在 aa1，它在 N 端还少了一段，因此比 N-224 短；第 2 种，tau 片段在十二烷基硫酸钠凝胶上的迁移不按序列长度走，表观分子量偏离真实值；第 3 种，2 篇测的确实是 2 个不同的分子。这段算术是本卷做的，S0422 与 S1127 都没有做这个比较，也没有互相引用。
+这 2 个问题对 VOID-V7-02 的处置。 该空洞问的是「calpain 切出的 17 kDa 片段的确切残基区间」。本轮补检把「calpain 切在哪里」这半边回答了：224 位有 4 路验证。另一半没有回答：17 kDa 条带对应哪段残基，仍然没有出处，而且按分子量算它与 N-224 对不上。因此这一条空洞只被部分回答，仍开着，voids.csv 里保留 open 状态，附注写明已确认的切点与未解的部分。
+〔溯源〕✔　本节 220 到 228 这 9 个残基的肽、FRET 这个检测方式、calpain-2 与脑蛋白提取物能切而 calpain-1 不能、胶内胰酶消化与质谱检出 calpain-2 亚基而无 calpain-1、耗竭与化学抑制压制切割、SH-SY5Y 细胞与 CAPN2 敲低后 N-224 下降 76.4%，全部来自 S1127 摘要原文。S0422 的 calpain-1、17 kDa、培养海马神经元加 Aβ 聚集体这 3 条来自 S0422 摘要与其登记记录。本节没有核到的是： aa1 到 224 的分子量 24 到 25 kDa 是本卷按平均残基质量算的〔L0〕，2 篇原文都没有给这个数；「calpain-1 可能在别的位点或通过间接途径促成 17 kDa」这个调和说法是本卷的推断〔L0〕，没有任何来源这样写；3 种可能原因同样是本卷列的〔L0〕；S1127 摘要没有说明它测的 N-224 是否从 aa1 起始，本卷按片段命名惯例（以 N 端起始、以 224 结尾）处理，这一点未在原文核实；「在 224 与 225 之间」这个措辞是按「以 224 结尾」推的，原文写的是切点在 224 位。
+
+〔引用〕S0424、S0130、S0432、S0421、S0422、S1127、S0423、S0425、S0318
+
+##### 4 磷酸化反而保护 tau 不被切这条结论
+
+一条反直觉：磷酸化反而保护 tau 不被切
+
+〔溯源〕✔　本节 3 组对照全部来自 [S0423]：GSK-3β 磷酸化之后除 R155-G156 起始切点外多数切割被抑制；AD 脑提纯的 PHF-tau 比去磷酸化的更抗凝血酶水解。「磷酸化越高越难被切」这个方向由这 3 组数据直接给出，不需要额外推断。限制：该实验是体外体系加脑组织提取物，在体速率不能由此推算。
+这条单独一节，因为它会改变很多推理方向。
+凝血酶那篇做了 3 组对照[S0423]：
+· tau 被 GSK-3β 磷酸化后，除 R155-G156 这个起始切点外，多数切割被抑制；
+· AD 脑提纯的 PHF-tau 比碱性磷酸酶去磷酸化后更抗凝血酶水解；
+· 磷酸化程度越高，越难被切。
+这与「磷酸化 → 病理 → 片段增多」这条常见叙事方向相反。这 3 组对照不是推翻那条叙事。因为片段还能从别的刀来、还能靠分泌出来。但它确实说明：「磷酸化」和「片段化」是 2 个可以解耦的变量。
+〔L0-3〕我方推断：如果磷酸化保护 tau 不被降解，那么「p-tau 升高」可能是清除受阻的结果，而不只是「激酶活性增强的结果」。这个推断可以证伪：在磷酸化位点突变（不可磷酸化）的小鼠里，tau 的周转应该更快。我这一轮没有检索这类实验的直接数据。
+〔L0-4〕我方推断（更谨慎的一条）：因为磷酸化和片段化可以解耦，用「片段浓度」去反推「磷酸化程度」在原理上就不成立。如果哪份材料写「某片段升高说明磷酸化加重」，那是把 2 个独立变量绑在一起了。
+
+〔引用〕S0423
+
+##### 5 胞间：片段谱在突触就已经形成
+
+三层都已是截断 tau：突触体以 20 kDa 增多、ISF 至少 10 个片段、CSF 主带 26–28 kDa 无全长
+
+3 层的证据，从内到外：
+第一层：突触小体。人 AD 皮质突触体制备里，20 kDa tau 片段与 tau 二聚体增多；用末端特异抗体检测发现多数突触末端的 tau 缺 C 端[S0427]。在「神经元还没死、只是突触在丢」的这个层面，tau 已经是截断的了。
+第 2 层：ISF。微透析给出：至少 10 个片段，覆盖全长；片段谱跨模型、跨病理阶段、跨脑区相似；随病程 ISF tau 浓度下降、磷酸化上升；ISF 能在 HEK293-Tau 生物传感器细胞里诱导聚集，但免疫去除「磷酸化 tau」而非「片段」才显著削弱播种能力，且超速离心后只有一部分 tau 有播种力[S0394]。
+第 3 层：CSF。主带 26–28 kDa，任何样本都无完整 tau，多数含氨基端，碱性磷酸酶处理不改变电泳行为[S0414]。AD 与卒中患者还多出几条更小的带，注意这是 1997 年的免疫印迹，分辨率远低于今天的质谱，"几条带" 不等于 "几个片段"。
+〔溯源〕✔　3 层各自来自原始研究，层级不同、方法不同，不能合并成一个数字。
+〔L0-5〕我方推断：「片段谱跨模型、跨阶段、跨脑区相似」这一条最有分量。这个跨模型一致性意味着片段化更像一条稳定的加工通路，而不是病理程度的读数。如果成立，那么「片段谱变了 = 病重了」这个用法就要谨慎；真正随病程变的是浓度和磷酸化，不是谱型。
+
+〔引用〕S0427、S0394、S0414
+
+##### 7 「至少 10 种片段」的出处与适用边界
+
+「至少十种片段」这句话的出处与边界
+
+用户提到「tau 10 种阶段片段」。这句话的唯一出处是 S0394 的摘要原话：小鼠 tau 转基因模型的脑 ISF 里，人 tau 是截断的，至少包含 10 个不同的片段，覆盖整个 tau 蛋白[S0394]。
+4 个不能越过的边界：
+· 物种：小鼠 tau 转基因模型，不是人。
+· 隔室：脑 ISF，不是 CSF，更不是血。
+· 方法：微透析 + 生化分析，摘要没给这 10 个片段各自的残基区间。
+· 数字是下限：「至少 10 个」不等于「总共 10 个」。
+所以不能说成「人的 tau 有 10 种片段」。人能追到残基的、目前登记在册的是这么几个：
+| 人的样本里已命名的 | 残基信息 | 出处 |
+| N-123 系列 | 以 aa123 结尾 | [S0318] |
+| N-224 系列 | 以 aa224 结尾 | [S0318] |
+| tau368 | 切在 N368 后 | [S0319] |
+| MTBR-tau243 | 含 243（监测 243–254） | [S0416] |
+| big tau 系列（exon 4a-L） | 235–242 / 294–308 / 379–395 / 429–442 / 452–461 | [S0404] |
+| big tau exon 6 片段 | 545–552 | [S0404] |
+| 小 tau 0N 型 | 45–67 | [S0404] |
+| 总 tau 参考肽 | 212–221（小 tau 编号）/ 633–642（按 big tau 编号） | [S0404] |
+[S0404]这篇 2026 年的工作（S0404，Ann Neurol，开放获取）是目前唯一一篇把人脑、脊髓、外周神经、CSF 4 个隔室按同一套肽段坐标做横向定量的研究，所以它的肽段编号体系可以直接当这个领域的参考坐标用。注意它有 2 套编号：涉及 big tau 时按 2N4R-big 序列编（如 633–642），涉及小 tau 时按小 tau 序列编（如 212–221），引用时必须说明是哪套，否则同一个数字会指 2 个位置。
+〔溯源〕✔　表中每个区间都来自原文；「至少 10 个」的原始表述已在段首引原文。
+
+〔引用〕S0394、S0318、S0319、S0416、S0404
+
+##### 8 seeding：片段是必要条件，不是充分条件
+
+支持播种最硬的是抗 TauC3 抗体能阻断活性；反证是 ISF 去掉磷酸化才掉播种力、N368 在脑不溶物不到 0.1%
+
+这是用户问的第五件事，也是这个专题里最容易一句话说错的地方。把正反两边的证据都摆出来：
+支持「片段能播种」
+· F2/F3：组织蛋白酶 L 切出的 F2/F3「高度淀粉样化、并能播种 tau 聚集」；而且 F1 因为没能完全进溶酶体、贴膜形成寡聚体，可能是聚集的前体[S0425]。这是机制链最完整的一条。
+· TauC3（D421）：存在于人 AD 脑有播种能力的高分子量组分里；用抗 TauC3 抗体能显著阻断该组分在 FRET 播种试验中的活性[S0432]。这是「特定片段 ↔ 播种能力」最直接的因果线索。
+· N368：体外 ThT 试验里易聚集[S0421]；ΔTau 促进成核依赖的纤丝形成[S0130]。
+刹车（同样重要）
+· ISF 里去除磷酸化 tau 才显著削弱播种，去除片段不削弱；超速离心后只有一小部分 tau 有播种力[S0394]。如果片段本身就是种子，去除片段应该掉活性。但结果不是。
+· N368 片段在 AD 脑不溶物里不到 0.1%，可溶部分 AD 与对照相当[S0421]。「体外易聚集」没有变成「在体大量沉积」。
+· Asp421 截断的非纤丝聚集体不随 Braak 分期显著增加，对认知损害贡献不显著[S0426]。体外能成核，不等于在体改了病程。
+· 播种有构象选择性：AD RT-QuIC 能区分不同构象的聚集体，说明「能不能播种」不只取决于序列长度[S0434]。
+〔溯源〕✔　正反两边各有 3–4 条原始研究，全部可核。
+所以正确的说法是：片段化提高了成核与播种的概率（切掉 C 端尾、暴露重复域、改变构象），但决定播种的是「片段 × 构象 × 修饰 × 寡聚状态 × 局部浓度」的组合。单独一个「片段」不是种子。
+〔L0-7〕我方推断：S0394 那个结果（去 p-tau 有效、去片段无效）比它看起来重要。这条结果提示 ISF 里的播种活性可能主要挂在磷酸化的那一小部分上，而不是挂在「片段」这个类别上。如果成立，那么「片段化 → 播种」这条链的中间环节应该是「片段化让某些位点更容易被磷酸化」，而不是「片段本身有毒」。这个推断可以证伪：在磷酸化位点突变的 tau 上重复片段化 + 播种试验。
+〔L0-8〕我方推断（用于产品判断）：既然播种力集中在「极少数分子」，那么用总量（t-tau、NTA-tau）去估计播种负荷，天花板很低；反过来，能特异识别聚集体构象的方法（MTBR-tau243、RT-QuIC 类）才有机会接近「播种负荷」这个量。这也是为什么 MTBR-tau243 与 tau-PET 的关联（R²=0.56）明显高于各种总量指标[S0417]。
+
+〔引用〕S0425、S0432、S0421、S0130、S0394、S0426、S0434、S0417
+
+##### 10 流传较广但缺证据的 4 种说法与各自的错处
+
+六个流传但站不住的说法
+
+| 说法 | 错在哪 | 正确写法 |
+| ① 「CSF 里的 tau 是完整 tau」 | 1997 年免疫印迹就否了：主带 26–28 kDa，任何样本无完整 tau[S0414] | 「CSF tau 以片段为主，几乎检不到完整分子」 |
+| ② 「tau 片段是死后降解的伪影」 | 活体微透析在 ISF 里就能测到 ≥10 个片段[S0394]；突触小体里已有 20 kDa 片段[S0427] | 「片段化是活体常态，不是取材伪影」 |
+| ③ 「legumain 切 tau 驱动缠结形成」 | N368 片段在 AD 脑不溶物里 <0.1%，可溶部分与对照相当[S0421] | 「legumain 生理性切 tau；N368 片段基本留在可溶相，对包涵体贡献小」 |
+| ④ 「D421 切割导致认知下降」 | Asp421 非纤丝聚集体不随 Braak 显著增加、对认知贡献不显著[S0426] | 「D421 切割是缠结病理的早期事件之一，但与认知的因果链未建立」 |
+| ⑤ 「总 tau 是 1 个统一的量」 | N 端与中区表位的总 tau 表现不同；商品化 p-tau 检测靶向不同片段[S0320][S0431] | 「总 tau」必须带平台与表位限定 |
+| ⑥ 「片段越短越容易播种」 | 播种有构象选择性，不是长度的函数[S0434]；ISF 里只有一小部分 tau 有播种力[S0394] | 「播种能力取决于构象与修饰的组合，不能按长度排序」 |
+另有一条不是错误、但需要提醒的引用习惯：S0430 摘要里 NTA-tau 的 AUC 写 0.88，但括号里的 95%CI 写成 [0.91, 0.95]，区间不含点估计，这是原文的排版或录入错误。本卷只引用点估计 0.88，不引用该区间。
+〔溯源〕✔　6 条错误各自有原文对照。
+
+〔引用〕S0414、S0394、S0427、S0421、S0426、S0320、S0431、S0434、S0430
+
+##### 11 L0 判断（我方推断，可被推翻）
+
+L0-2 说这个领域最缺的是「表位—残基区间」对照表；每条判断都写明什么能推翻它
+
+| 编号 | 判断 | 依据 | 什么能推翻它 |
+| L0-1 | 领域争议多为「跨隔室套用结论」所致，不是数据冲突 | ISF≠CSF[S0392]；tau368 液体比值与组织含量方向不同[S0319][S0421] | 出现同一隔室、同一方法、同一样本的前后矛盾 |
+| L0-2 | 最缺的对照物是「表位—残基区间」对照表，新标志物排在后面 | 8 种检测只写到「不同片段」粒度[S0431] | 厂商公开免疫原区间后，差异可被完全解释 |
+| L0-3 | p-tau 升高可能部分是清除受阻，而非仅激酶活性增强 | 磷酸化抑制酶切[S0423] | 不可磷酸化突变小鼠的 tau 周转未见加快 |
+| L0-4 | 用片段浓度反推磷酸化程度在原理上不成立 | 两变量可解耦[S0423] | 在某隔室中两者被证明严格同向 |
+| L0-5 | 片段谱稳定，随病程变的是浓度与磷酸化，不是谱型 | 谱型跨模型/阶段/脑区相似[S0394] | 在人 CSF 纵向队列里发现谱型随分期系统改变 |
+| L0-6 | 商品化 p-tau 差异中有一部分来自「测的是不同片段」而非准确性 | [S0431]+[S0320] | 头对头研究用同一抗体测同一片段仍有差异 |
+| L0-7 | 「片段化→播种」的中间环节可能是「让位点更易磷酸化」 | 去 p-tau 有效、去片段无效[S0394] | 在不可磷酸化 tau 上片段化仍产生播种力 |
+| L0-8 | 总量指标对「播种负荷」的天花板低 | MTBR-tau243 与 tau-PET R²=0.56 高于总量类[S0417] | 某个总量指标与 tau-PET 的 R² 超过构象类指标 |
+
+〔引用〕S0392、S0319、S0421、S0431、S0423、S0394、S0320、S0417
+
+##### 14 证据边界（诚实清单）
+
+28 条来源 27 条只读摘要，唯一读全文的是 S0404；calpain、cathepsin L、D421 三条体外体系不能外推在体速率
+
+〔溯源〕✔　本节是自查表，逐条指向本卷各节的来源与登记表字段，不引入新文献。28 条来源里唯一读了全文的是 [S0404]；体外体系的 3 条（calpain 的 [S0422]、cathepsin L 片段 [S0425]、D421 成核 [S0130]）不能外推到人脑在体速率，这一点写在第 2 条；[S0437] 只读到一处摘要，故本卷不引它的任何结论，写在第 7 条。
+· 本卷 28 条新来源中，27 条只读摘要（retrieved_from=abstract）。唯一读了全文的是 S0404（开放获取，PMC13587115），本卷 §7 的残基区间与「CSF 中 big tau <1%」全部来自该全文。
+· 大段机制结论来自体外/细胞模型：calpain（S0422）、cathepsin L 的 F2/F3（S0425）、D421 成核（S0130）都是培养体系，不能直接外推到人脑在体速率。
+· 「每个片段播种力多强」没有可比数据。现有播种证据来自不同试验体系（ThT、FRET biosensor、RT-QuIC），单位不同、灵敏度不同，不能排成一张强弱表。本卷只分「有播种证据 / 无播种证据 / 在体不成立」三档，不做定量排序。
+· 残基编号有 2 套并行体系（小 tau 序列 vs 2N4R-big 序列）。S0404 同时用了 2 套，本卷引用时逐处注明；但不同论文之间默认按各自习惯编号，跨论文对齐时必错。
+· S0430 的 95%CI 有排版错误（0.88 配 [0.91,0.95]），本卷只引点估计。
+· S0419 / S0420 / S0429 / S0435 / S0436 / S0437 的摘要被期刊截断（结构式摘要只到「Results」开头）。本卷只引用摘要里已经写出的数字，没有一句话来自我推测的下半段。
+· S0437（2026）我只读到「CSF C2N-…」这一处，所以本卷没有引用它的任何结论。S0437 出现在登记表里是为了留号，不是为了支撑论断。
+<!-- REFS_AUTO -->
+
+〔引用〕S0404、S0422、S0425、S0130、S0437、S0430、S0419、S0420、S0429、S0435、S0436
+
+#### 星座 · 检测的三条轴（诊断 A/T→分期 Core1/2 与 Centiloid→监测 NfL/GFAP/p-tau 速率）
+
+##### 6 血液：能测到的只是「出得来又没被清掉」的那几段
+
+eMTBR-tau243 对 tau-PET β=0.72 优于 %p-tau217；NTA-tau 的方差里 tau 病理占 52.5%、Aβ 病理只 4.3%
+
+血浆这一层，把 3 个角色的定位分清：
+| 标志物 | 它到底是什么 | 它反映什么 | 关键数字 |
+| eMTBR-tau243 | 内源切割、含 243 的 MTBR 片段 | 不溶 tau 聚集体 | 与 tau-PET β=0.72 / R²=0.56，与认知 β=0.60 / R²=0.40，优于 %p-tau217 与 %p-tau205[S0417] |
+| NTA-tau | 「含 N 端的 tau 片段」捕获 | tau 沉积 | 方差里 tau 病理 52.5%、Aβ 病理 4.3%[S0428] |
+| p-tau181 / 205 / 217 / 231 | 特定磷酸化位点所在的那 1 段 | 以 Aβ 相关为主，早期最敏感 | 血浆 pTau-217 预测 tau-PET 阳性 AUC 0.89；与 NTA-tau（0.88）合用提高敏感性[S0430] |
+一个必须说清的分工：NTA-tau 与 eMTBR-tau243 不是同一件事的 2 种测法。NTA-tau 抓「还带着 N 端的那群片段」，eMTBR-tau243 抓「被内源切到只剩含 243 的中段」。按 §2 的坐标系，它们的集合关系没定义，不能互相校验，也不能放在一张表里比高低。
+一个方向性的发现：NTA-tau 的方差分解显示 tau 病理贡献 52.5%、Aβ 4.3%[S0428]，而 p-tau 系列的强项恰恰是「Aβ 早期就能动」，%p-tau217 在 Aβ-PET 转阳前就开始升[S0436]。所以「更贴 tau」和「更早」是 2 个不同的优化目标，不可能用同一个标志物同时拿满。
+〔溯源〕✔　3 行数字分别来自 3 篇原始研究，样本量与队列在 §14 列明。
+〔L0-6〕我方推断：卷六留下的 VOID-V6-05（p-tau 抗体与 big tau 的交叉反应）在这里可以收窄成一个更可查的问题，8 种商品化 p-tau 检测既然「靶向不同的 tau 片段」[S0431]，那么它们对同一批样本的表现差异里，至少有一部分来自「测的是不同片段」，而不是「测得准不准」。要拆开，需要厂商公布每个抗体的免疫原区间（§2 提到的那张表）。
+
+〔引用〕S0417、S0428、S0430、S0436、S0431
+
+##### 9 对产品端的 4 个直接含义
+
+对产品端的四个直接含义
+
+· 「换个表位就是换一个产品」。同一平台上 N 端表位与中区表位的总 tau，诊断表现与时间轨迹不同[S0320]；8 种商品化 p-tau 检测靶向不同位点、不同片段[S0431]。做竞品对比时，第一件事是把每个抗体的免疫原区间查清楚，查不到就在表里标「未公开」，而不是假设它们测同一个东西。
+· 「更早」和「更贴病理」是 2 条不同的产品路线。%p-tau217 在 Aβ-PET 转阳前就开始升[S0436]，适合筛查；eMTBR-tau243 更贴不溶 tau 聚集体[S0417]，适合分期与疗效监测。一个产品同时做到两件事的概率不高。
+· 「总 tau」这个词在对外材料里要加限定。现有临床验证的总 tau 检测打的是中区表位[S0320]。写「血总 tau」时必须问一句：哪家的、打哪一段。
+· 比值常常比绝对值有用。tau368/t-tau 在 AD 降低且与 tau-PET 强负相关[S0319]，且比 p-tau181/p-tau217 更好地反映认知与新皮质 tau[S0419]；在 FTLD 里 tau368 相关比值还能帮助区分 FTLD-tau 与 FTLD-TDP[S0420]。原因是比值把「神经元总量」这个共同项约掉了。
+〔溯源〕✔　4 条各自挂在已登记来源上。
+
+〔引用〕S0320、S0431、S0436、S0417、S0319、S0419、S0420
+
+## 本卷参考文献
+
+[S0130] RISSMAN RA, POON WW, BLURTON-JONES M, et al. Caspase-cleavage of tau is an early event in Alzheimer disease tangle pathology[J]. J Clin Invest, 2004, 114(1): 121-130. https://doi.org/10.1172/jci20640
+[S0318] CICOGNOLA C, BRINKMALM G, WAHLGREN J, et al. Novel tau fragments in cerebrospinal fluid: relation to tangle pathology and cognitive decline in Alzheimer's disease[J]. Acta neuropathologica, 2019, 137(2): 279-296. https://doi.org/10.1007/s00401-018-1948-2
+[S0319] BLENNOW K, CHEN C, CICOGNOLA C, et al. Cerebrospinal fluid tau fragment correlates with tau PET: a candidate biomarker for tangle pathology[J]. Brain : a journal of neurology, 2020, 143(2): 650-660. https://doi.org/10.1093/brain/awz346
+[S0320] SNELLMAN A, LANTERO-RODRIGUEZ J, EMERŠIČ A, et al. N-terminal and mid-region tau fragments as fluid biomarkers in neurological diseases[J]. Brain : a journal of neurology, 2022, 145(8): 2834-2848. https://doi.org/10.1093/brain/awab481
+[S0392] YAMADA K, CIRRITO JR, STEWART FR, et al. In vivo microdialysis reveals age-dependent decrease of brain interstitial fluid tau levels in P301S human tau transgenic mice[J]. The Journal of neuroscience : the official journal of the Society for Neuroscience, 2011, 31(37): 13110-13117. https://doi.org/10.1523/jneurosci.2569-11.2011
+[S0394] BARINI E, PLOTZKY G, MORDASHOVA Y, et al. Tau in the brain interstitial fluid is fragmented and seeding-competent[J]. Neurobiology of aging, 2022, 109: 64-77. https://doi.org/10.1016/j.neurobiolaging.2021.09.013
+[S0401] GONZALEZ-ORTIZ F, TURTON M, KAC PR, et al. Brain-derived tau: a novel blood-based biomarker for Alzheimer's disease-type neurodegeneration[J]. Brain : a journal of neurology, 2023, 146(3): 1152-1165. https://doi.org/10.1093/brain/awac407
+[S0404] KOPPISETTI RK, BARTHÉLEMY NR, HORIE K, et al. Distribution of Big Tau Isoforms in the Human Central and Peripheral Nervous System[J]. Annals of neurology, 2026, 100(4): 709-736. https://doi.org/10.1002/ana.78300
+[S0414] JOHNSON GV, SEUBERT P, COX TM, et al. The tau protein in human cerebrospinal fluid in Alzheimer's disease consists of proteolytically derived fragments[J]. Journal of neurochemistry, 1997, 68(1): 430-433. https://doi.org/10.1046/j.1471-4159.1997.68010430.x
+[S0416] HORIE K, SALVADÓ G, BARTHÉLEMY NR, et al. CSF MTBR-tau243 is a specific biomarker of tau tangle pathology in Alzheimer's disease[J]. Nature medicine, 2023, 29(8): 1954-1963. https://doi.org/10.1038/s41591-023-02443-z
+[S0417] HORIE K, SALVADÓ G, KOPPISETTI RK, et al. Plasma MTBR-tau243 biomarker identifies tau tangle pathology in Alzheimer's disease[J]. Nature medicine, 2025, 31(6): 2044-2053. https://doi.org/10.1038/s41591-025-03617-7
+[S0419] SIMRÉN J, BRUM WS, ASHTON NJ, et al. CSF tau368/total-tau ratio reflects cognitive performance and neocortical tau better compared to p-tau181 and p-tau217 in cognitively impaired individuals[J]. Alzheimer's research & therapy, 2022, 14(1): 192. https://doi.org/10.1186/s13195-022-01142-0
+[S0420] KAC PR, COUSINS KAQ, SZADZIEWSKA A, et al. Tau368 improves p-tau diagnostic accuracy for FTLD-tau from FTLD-TDP[J]. Acta neuropathologica, 2026, 151(1): 71. https://doi.org/10.1007/s00401-026-03042-1
+[S0421] SCHLEGEL K, AWWAD K, HEYM RG, et al. N368-Tau fragments generated by legumain are detected only in trace amount in the insoluble Tau aggregates isolated from AD brain[J]. Acta neuropathologica communications, 2019, 7(1): 177. https://doi.org/10.1186/s40478-019-0831-2
+[S0422] PARK SY, FERREIRA A. The generation of a 17 kDa neurotoxic fragment: an alternative mechanism by which tau mediates beta-amyloid-induced neurodegeneration[J]. The Journal of neuroscience : the official journal of the Society for Neuroscience, 2005, 25(22): 5365-5375. https://doi.org/10.1523/jneurosci.1125-05.2005
+[S0423] ARAI T, GUO JP, MCGEER PL. Proteolysis of non-phosphorylated and phosphorylated tau by thrombin[J]. The Journal of biological chemistry, 2005, 280(7): 5145-5153. https://doi.org/10.1074/jbc.m409234200
+[S0424] ARAI T, MIKLOSSY J, KLEGERIS A, et al. Thrombin and prothrombin are expressed by neurons and glial cells and accumulate in neurofibrillary tangles in Alzheimer disease brain[J]. Journal of neuropathology and experimental neurology, 2006, 65(1): 19-25. https://doi.org/10.1097/01.jnen.0000196133.74087.cb
+[S0425] WANG Y, MARTINEZ-VICENTE M, KRÜGER U, et al. Tau fragmentation, aggregation and clearance: the dual role of lysosomal processing[J]. Human molecular genetics, 2009, 18(21): 4153-4170. https://doi.org/10.1093/hmg/ddp367
+[S0426] JARERO-BASULTO JJ, LUNA-MUÑOZ J, MENA R, et al. Proteolytic cleavage of polymeric tau protein by caspase-3: implications for Alzheimer disease[J]. Journal of neuropathology and experimental neurology, 2013, 72(12): 1145-1161. https://doi.org/10.1097/nen.0000000000000013
+[S0427] SOKOLOW S, HENKINS KM, BILOUSOVA T, et al. Pre-synaptic C-terminal truncated tau is released from cortical synapses in Alzheimer's disease[J]. Journal of neurochemistry, 2015, 133(3): 368-379. https://doi.org/10.1111/jnc.12991
+[S0428] LANTERO-RODRIGUEZ J, SALVADÓ G, SNELLMAN A, et al. Plasma N-terminal containing tau fragments (NTA-tau): a biomarker of tau deposition in Alzheimer's Disease[J]. Molecular neurodegeneration, 2024, 19(1): 19. https://doi.org/10.1186/s13024-024-00707-x
+[S0429] LANTERO-RODRIGUEZ J, TISSOT C, SNELLMAN A, et al. Plasma and CSF concentrations of N-terminal tau fragments associate with in vivo neurofibrillary tangle burden[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2023, 19(12): 5343-5354. https://doi.org/10.1002/alz.13119
+[S0430] WOO MS, TISSOT C, LANTERO-RODRIGUEZ J, et al. Plasma pTau-217 and N-terminal tau (NTA) enhance sensitivity to identify tau PET positivity in amyloid-β positive individuals[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2024, 20(2): 1166-1174. https://doi.org/10.1002/alz.13528
+[S0431] WOJDAŁA AL, VANBRABANT J, BAYOUMY S, et al. Analytical and clinical performance of eight Simoa® and Lumipulse® assays for automated measurement of plasma p-tau181 and p-tau217[J]. Alzheimer's research & therapy, 2024, 16(1): 266. https://doi.org/10.1186/s13195-024-01630-5
+[S0432] NICHOLLS SB, DEVOS SL, COMMINS C, et al. Characterization of TauC3 antibody and demonstration of its potential to block tau propagation[J]. PloS one, 2017, 12(5): e0177914. https://doi.org/10.1371/journal.pone.0177914
+[S0434] KRAUS A, SAIJO E, METRICK MA, et al. Seeding selectivity and ultrasensitive detection of tau aggregate conformers of Alzheimer disease[J]. Acta neuropathologica, 2019, 137(4): 585-598. https://doi.org/10.1007/s00401-018-1947-3
+[S0435] MCDADE EM, BARTHÉLEMY NR, WANG G, et al. The relationship of soluble tau species with Alzheimer's disease amyloid plaque removal and tau pathology[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2025, 21(9): e70689. https://doi.org/10.1002/alz.70689
+[S0436] COLLIJ LE, SALVADÓ G, HORIE K, et al. Trajectories of plasma and CSF MTBR-tau243 and phosphorylated-tau species across the Alzheimer's disease continuum[J]. Nature communications, 2026, 17(1): 3400. https://doi.org/10.1038/s41467-026-71732-1
+[S0437] LEE J, OLAFSON E, TOTH B, et al. Evaluation of CSF and plasma tau species as fluid surrogate candidates for tau PET in prodromal to moderate Alzheimer's disease[J]. Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026, 22(7): e71604. https://doi.org/10.1002/alz.71604
+[S1127] CICOGNOLA C, SATIR TM, BRINKMALM G, et al. Tauopathy-Associated Tau Fragment Ending at Amino Acid 224 Is Generated by Calpain-2 Cleavage[J]. J Alzheimers Dis, 2020, 74(4): 1143-1156. https://pubmed.ncbi.nlm.nih.gov/32144989/

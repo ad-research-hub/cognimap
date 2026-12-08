@@ -1,0 +1,299 @@
+# 卷五 小胶质细胞（脑智图谱 CogniMap · 星图分卷）
+
+> 起源、状态、吞噬三层、ARIA、改造五条路
+> 
+> 本卷 11 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 淀粉样先于 tau（APP→Aβ42→斑块+血管壁→ARIA 的解剖学前提）
+
+##### 6 ARIA：小胶质细胞在血管壁上的实际行为
+
+主语是 CAA，主角还包括 T 细胞与免疫复合物
+
+这是用户明确提出的问题，也是本卷最需要精确的一节。
+6.1 先把 ARIA 的 2 个型分清楚
+[S0121]（2011，阿尔茨海默病协会工作组）给出了至今仍在使用定义：
+| 型别 | 影像表现 | 病理含义 |
+| ARIA-E | FLAIR 上高信号 | 血管源性水肿（vasogenic edema）和/或沟内积液（sulcal effusion） |
+| ARIA-H | GRE/T2* 上低信号 | 含铁血黄素沉积，包括微出血与表面含铁血黄素沉积（superficial siderosis） |
+读者需要注意：ARIA 分为 2 类：一个是「水漏出来」（E），一个是「血漏出来」（H）。临床上严重程度、处理方式、预后都不同。把它们混成一句「脑水肿和脑出血」，会丢掉分级与监测的关键信息。
+6.2 共同因素：血管壁上的 Aβ（CAA）
+[S0121] 原文写得很克制：ARIA 的病因仍不清楚，但现有数据支持「血管淀粉样（vascular amyloid）」是共同因素。 [S0282]（2023，Brain 综述）把这条讲得更完整： CAA 是 Aβ 优先沉积在血管壁（而不是脑实质）的状态，在 AD 患者中的检出率可高达 90%；血管壁 Aβ 沉积会导致血管逐渐僵硬、管壁脆性增加。
+这句话解释了 ARIA 为什么「必然」存在：只要药是把 Aβ 从脑内清出去，血管壁上那份 Aβ 也会被清。而那里正是血管壁本身。靶点本来就分布在那里，药没有选错。
+6.3 机制：免疫复合物 → 小胶质与 T 细胞浸润 → 局部炎症
+[S0282] 原文的机制描述可以直译成一句流程：
+可溶性 Aβ 被转运到血管壁 → 抗体介导地移除血管壁上的 Aβ → 抗 Aβ 复合物在血管壁处引起局部炎症，表现为小胶质与 T 细胞向该区域浸润。
+同一篇还写了 CAA-ri（CAA 相关炎症）的活跃期特征： CAA 阳性血管壁周围出现活化的小胶质、T 细胞以及含 Aβ 的多核大细胞，这代表一种自发的抗 Aβ 自身免疫反应。
+[S0284] 从另一个角度补上证据：脑脊液中的抗 Aβ 自身抗体在 CAA-ri 样事件中起关键作用，并可作为 ARIA 的候选生物标志物。
+把这 2 条合起来，机制链是：
+血管壁 Aβ（CAA）
+↓ 抗体结合 → 免疫复合物
+小胶质 + T 细胞浸润到血管周围
+↓
+局部炎症 + 血管通透性↑（→ ARIA-E）/ 血管壁脆性↑（→ ARIA-H）
+6.4 改口后的表述：血管周围巨噬细胞才是主力
+用户的原话是「Aβ 修饰类单抗目前沉积在血管壁，小胶质细胞去吞血管壁导致脑水肿和脑出血副作用」。改 3 个地方：
+· 在血管壁沉积的主体是 Aβ，药只是把它带出来。药是静脉输进去的抗体；被沉积的是病人自己的 Aβ（在血管壁形成 CAA）。这句话的主语错了，后面全跟着错；
+· 「小胶质去吞血管壁」不准确。小胶质不是去「吃」血管壁这个结构，而是被血管壁处的免疫复合物吸引过来、在那里活化并释放炎症介质。动作是「浸润 + 炎症」，不是「啃食」；
+· 主角不止小胶质。[S0282] 明确写了 T 细胞也在浸润群体里。如果只盯小胶质，会漏掉适应性免疫这一半。
+改后的准确表述：
+抗 Aβ 单抗在清除脑内 Aβ 的同时，也会清除沉积在血管壁上的 Aβ（CAA）。抗体与血管壁 Aβ 形成免疫复合物，吸引小胶质与 T 细胞向血管周围浸润，局部炎症使血管通透性升高（ARIA-E，血管源性水肿）或血管壁脆性增加（ARIA-H，微出血/含铁血黄素沉积）。 APOE-ε4 携带者与既往有多发微出血者风险更高（[S0283]）。
+6.5 风险因素：2 个最有用的
+[S0283] 汇总了 lecanemab、aducanumab、gantenerumab、donanemab、bapineuzumab 5 项试验的数据，给出的 ARIA-E 风险因素是：APOE-ε4 携带状态 与 既往多发脑微出血。这条在临床上可以直接用。这条结论意味着治疗前的 MRI 微出血计数就是风险分层工具，不需要新的生物标志物。
+6.6 这个校准对药物开发意味着什么
+〔L0〕3 点判断：
+· 「减少 ARIA」不应该是「抑制小胶质」。小胶质正是清除 Aβ 的执行者；把它们压住，疗效也会一起掉。这与 §4 的结论一致：要调状态，不要消灭细胞；
+· 可能的正确方向是「减少血管壁 Aβ 负荷」或「改变抗体与血管壁 Aβ 的结合特性」。〔L0〕这解释了为什么不同抗体的 ARIA 率差异很大，表位、剂量、对血管壁 Aβ 的亲和力都可能是变量；但本卷没有核到把这些因素分开的定量研究，这一条只能作为假设；
+· 监测指标应当是「血管周围的炎症与渗漏」，不是「小胶质活性」。这给 IVD 留了一个口子：血浆 GFAP 在 ARIA 期间会升高（卷二续已记过这条接口），它反映的是星形胶质反应（血管渗漏的下游），而不是小胶质本身。
+
+〔引用〕S0121、S0282、S0284、S0283
+
+#### 星座 · 小胶质：数量≠状态（稳态→DAM→吞噬→清 99% 也不痴呆）
+
+##### 1 先把它当一个正常细胞：起源、身份、更新
+
+卵黄囊来源、自我维持，不等于外周巨噬
+
+1.1 它从哪来：卵黄囊，不是骨髓
+[S0267] 用命运图谱回答了这个问题：成年脑内的小胶质来自胚胎期卵黄囊的原始巨噬细胞，在血脑屏障形成之前迁入中枢，此后靠原位增殖自我维持。这条结论推翻了一个流传很久的假设：「脑内小胶质由骨髓单核细胞不断补充」。
+这个知识点为什么重要：
+· 它是「小胶质替换治疗」所有技术难点的根源（细胞要自己进脑，而不是从血里滚进来）；
+· 它解释了为什么全身照射+骨髓移植对脑内小胶质影响有限（[S0288] 也是靠「再生窗口的竞争优势」而不是简单补充才做到高比例替换）；
+· 它意味着小胶质的年龄等于病人的年龄，一个 80 岁的人，脑内小胶质已经自我更新了几 10 年，带着几 10 年的复制史和 DNA 损伤史。
+1.2 区分小胶质细胞与外周巨噬细胞的 3 个标记
+形态学不够用，靠分子签名。[S0270] 给出小胶质的TGF-β 依赖分子签名（如 P2ry12、Tmem119、Hexb 等）。这份签名是后来所有小胶质研究的方法学基准：没有这份签名，说「这是小胶质」是不严谨的，尤其在疾病状态下，小胶质会表达大量与外周巨噬细胞重叠的基因（如 CD68、CD11b），单靠 2 个标记必然混淆。
+1.3 它一直在动：所谓「静息态」
+教科书曾把小胶质画成「静息时呈分支状、激活后变阿米巴状」。 [S0268] 用活体双光子成像直接推翻了这个画面：所谓静息的小胶质，其突起每分钟都在高速伸缩，持续扫描整个脑实质，几十分钟就能扫过一遍自己的领地。 [S0269] 进一步显示，局部损伤释放的 ATP 能在分钟级内引导突起定向伸向损伤点。
+所以「静息（resting）」这个词现在应该读作「 surveilling（监视中）」。小胶质在静息态并未睡着，它在巡逻；「激活」指从巡逻切换到执行，与「从静止到运动」不是一回事。
+
+〔引用〕S0267、S0288、S0270、S0268、S0269
+
+##### 2 状态图谱：为什么「M1/M2」这个说法要小心
+
+M1/M2 是体外二分，人脑内是连续状态
+
+2.1 从 2 分法到连续谱
+早期研究借用了外周巨噬细胞的 M1（促炎）/M2（抗炎）2 分法。这套词在 AD 领域已经不够用了：单细胞测序发现小胶质的状态是连续的、可叠加的，而且同一个细胞可以同时表达「促炎」和「吞噬」相关的基因。 [S0271] 在小鼠与人脑里同时展示了空间与时间上的异质性，说明「一种状态」这种说法本身要打引号。
+2.2 几个必须知道的状态名
+| 状态 | 全称/含义 | 关键特征 | 出处 |
+| DAM | disease-associated microglia | 依赖 TREM2 的 2 步转换；吞噬与脂代谢基因上调 | [S0150] |
+| MGnD | microglial neurodegenerative phenotype | 由 TREM2–APOE 通路驱动；与 DAM 高度重叠 | [S0151] |
+| LDAM | lipid-droplet-accumulating microglia | 衰老脑内脂滴蓄积、吞噬能力下降、促炎因子分泌增加 | [S0274] |
+| WAM | white matter-associated microglia | 白质衰老驱动，与髓鞘碎片清理相关 | [S0275] |
+| ARM | activated response microglia | 在斑块周围出现的 1 类反应性状态（人脑单细胞图谱中也有对应群体） | [S0272] |
+读这些名字时的 3 个提醒：
+· 它们是「状态」，不按「类型」划分。同一个细胞在不同时间可以进出这些状态；
+· 命名来自聚类，不是来自功能。一个 cluster 被叫做 DAM，只说明它的转录组与疾病相关，不说明它一定有害；
+· 人和小鼠不完全一样。[S0273] 的跨物种单细胞比较明确指出：灵长类的小胶质程序与啮齿类存在分歧，小鼠里定义的「状态」不能直接搬到人。
+
+〔引用〕S0271、S0150、S0151、S0274、S0275、S0272、S0273
+
+##### 3 它平时在干什么：八件事，只有两件和免疫有关
+
+别把它只当免疫细胞
+
+这一节是本卷的基础。多数科普只讲「免疫监视」和「吞噬」，漏掉了后面六件。
+3.1 突触修剪：把用不上的连接剪掉
+[S0279] 证明小胶质在发育期参与突触修剪，且这个过程对正常脑发育是必需的； [S0280] 进一步给出机制：小胶质以神经活动依赖和补体依赖的方式塑造出生后神经环路。最上游的机制来自 [S0107]，经典补体级联（C1q、C3）标记需要被消除的突触，小胶质上的 CR3 受体识别 C3 片段并执行吞噬。
+这条通路在 AD 里被劫持了：[S0108] 显示在 AD 小鼠模型里， Aβ 寡聚体会触发补体 C1q 沉积到突触上，导致小胶质在斑块形成之前就开始过度吞噬突触，而阻断 C1q、C3 或 CR3 都能挽救。这是「early synapse loss」最直接的因果证据。
+3.2 清除凋亡细胞：不清就会出现「尸体堆积」
+[S0276] 显示小胶质通过凋亡耦联吞噬塑造成年海马的神经发生，新生细胞里没活下来的那些，是被小胶质清掉的。这不是「顺手打扫」，清除本身参与决定神经发生的净产出。
+3.3 给神经元「踩刹车」
+[S0277] 发现小胶质对神经元活动实施负反馈调控：神经元过度活跃时，小胶质通过特定机制抑制其活动。这条发现的意义是概念性的，小胶质不只是免疫细胞，它是神经环路的一部分。〔L0〕这解释了一个临床观察：抑制小胶质活性的药物（如 CSF1R 抑制剂）理论上可能改变癫痫阈值，这在 AD 试验的安全监测里值得留意，但本卷没有核到直接数据。
+3.4 清理髓鞘碎片，参与白质稳态
+[S0275] 显示白质衰老会驱动小胶质进入特定状态（WAM），与髓鞘碎片的清理相关。为什么这条对 AD 重要：白质病变在老年脑和 AD 里都很常见，而它长期被当成「血管问题」忽略。小胶质在其中的角色，是近 5 年才被认真对待的。
+3.5 小胶质细胞对 tau 传播的作用方向
+[S0278] 是这一条的关键证据：清除小胶质或抑制外泌体合成，都能阻断 tau 在脑内的传播。这说明 tau 的「扩散」需要小胶质参与，被动扩散解释不了。〔L0〕这与卷三 NLRP3 那节讲的「ASC 斑点是可传播的种子」（[S0221]）是同一类逻辑：炎症产物本身参与病理的扩散，抗炎不只是对症。
+3.6 在斑块周围「筑墙」
+小胶质不全是坏的。[S0127] 显示小胶质在斑块周围形成一道屏障，阻止神经毒性原纤维性 Aβ42 向周围组织扩散；[S0149] 显示 TREM2 介导的早期小胶质反应限制斑块的扩散与毒性。[S0152] 还发现 TREM2 缺失会增加 Aβ 播种但减少斑块周围 ApoE。
+这些证据合起来说明一件事：小胶质在 AD 里的作用是双相的，早期限制扩散（保护），后期持续活化并吞噬突触（有害）。把「小胶质」当成单一方向的靶点，是这个领域最容易犯的错。
+3.7 感知并响应系统信号
+小胶质表面表达大量受体（TREM2、CX3CR1、P2RY12、TLR 家族等），能感知外周炎症、代谢状态甚至肠道信号。本卷没有系统检索这一块，只作为「它不只是局部细胞」的提示（见 §11 第 6 条）。
+3.8 参与血管与血脑屏障的维持
+小胶质与血管周围巨噬细胞在血管周围空间共存，参与血管张力与屏障功能的调节。这一条在 §6 讲 ARIA 时会再用到，ARIA 的发生部位正是这个空间。
+
+〔引用〕S0279、S0280、S0107、S0108、S0276、S0277、S0275、S0278、S0221、S0127、S0149、S0152
+
+##### 4 必须解释的矛盾：清掉 99% 的小胶质，小鼠为什么没事
+
+致病的是状态不是数量
+
+这是本卷最值得停下来想 5 分钟的地方。
+[S0286] 给成年小鼠用 CSF1R 抑制剂，清除了脑内 约 99% 的小胶质；结果是：小鼠没有表现出行为或认知异常，撤药后小胶质快速再生。而另一方面，[S0108] 说补体依赖的突触吞噬会导致突触丢失与认知损害。
+看起来矛盾，其实不矛盾。两者的差别在 3 点：
+| 维度 | Elmore 2014（清除） | Hong 2016（吞噬） |
+| 干预对象 | 细胞（把细胞拿走） | 通路（细胞还在，只是吞得更凶） |
+| 状态 | 急性、可逆、7 天内 | 慢性、持续、在病理背景下 |
+| 后果 | 没有细胞去吃 → 也没有炎症输出 | 细胞持续吞噬 + 释放炎症因子 |
+结论：真正致病的不是「小胶质存在」，也不是「小胶质吃得多」，而是「在病理刺激下持续激活并释放炎症介质」这个状态。〔L0〕这条推论对药物研发的意义很大：目标应该是「改变状态」，不是「消灭细胞」。这也解释了为什么 CSF1R 抑制剂在 AD 里没有被当作主流路线推进，它解决的是「有没有细胞」，而不是「细胞在什么状态」。
+[S0287] 换了个角度验证同一件事：在 24 月龄（老年）小鼠里，用 CSF1R 抑制剂把旧小胶质换掉、让新的长起来，28 天后空间记忆改善，小胶质的密度与形态也恢复。这说明「状态」是可以被重置的，衰老小胶质不是不可逆的。
+
+〔引用〕S0286、S0108、S0287
+
+##### 5 「吞神经元」到底怎么吞：必须分开的 3 个层次
+
+九成应是突触
+
+用户的原话是「小胶质细胞负责吞掉斑块和受损神经元，吞神经元吞多了就会导致功能、认知的下降」。这句话里其实混了三件不同的事。分开讲，每一件都有原始证据。
+5.1 第一层：吞突触（最常见，也最容易被说成「吞神经元」）
+正常的：发育期修剪多余突触，[S0279][S0280]。 AD 里的：Aβ 寡聚体 → 补体 C1q 沉积到突触 → C3 → 小胶质 CR3 → 吞噬（[S0108]）。决定结论的是时间点：这个吞噬发生在斑块大量形成之前，突触丢失由免疫机制主动执行，「斑块压坏」解释不了。
+「吞多了为什么认知下降」的机制解释：突触是记忆的物理载体。突触数量减少 → 可塑性储备下降 → 在同样的病理负荷下更早跨过认知阈值。这是一条剂量-效应关系，不是「吃一个突触掉 1 分」的线性关系。〔L0〕所以临床上的表现是「认知斜率变陡」，而不是「某天突然变差」；这也解释了为什么抗 Aβ 抗体能在斑块清除后仍然只带来有限的认知获益，已经丢掉的突触不会因为斑块清掉就长回来。
+5.2 第 2 层：吞整个神经元胞体（phagoptosis）
+[S0281] 给这个过程起了名字：原发吞噬导致的细胞死亡（phagoptosis）。 phagoptosis 的关键特征是：细胞被吃掉时还没有死（暴露了「吃我」信号，如磷脂酰丝氨酸外翻），所以死亡的原因是「被吃了」，而不是「先死了再被清理」。
+这一层在 AD 里的证据强度：比第一层弱得多。本卷没有核到「AD 患者脑内大量神经元被 phagoptosis 吃掉」的直接定量证据。〔L0〕我的判断：它更像是一个在特定条件下（如急性炎症、缺血）被触发的路径，而不是 AD 病程的主线。把它当成主因，会误导对药物靶点的选择。
+5.3 第 3 层：吃了但消化不了（这才是最被忽略的一层）
+这一层最接近「小胶质功能失常」的本质。
+[S0274] 描述了一类在衰老脑内出现的小胶质：胞内蓄积脂滴（LDAM），它们的特征是吞噬能力下降、促炎因子分泌增加。问题出在消化：吃进去的材料消化不掉，卡在溶酶体那一环，细胞随后转入炎症状态。
+这条与卷二续里 TREM2 的代谢功能（[S0148]：TREM2 维持小胶质代谢适应性）是同一个方向：小胶质的「消化能力」依赖线粒体代谢与溶酶体功能，一旦这条供给线断了，吞噬就从「清理」变成「负担」。
+3 层放在一起的完整图像：
+| 层次 | 动作 | 正常作用 | AD 里的异常 | 证据强度 |
+| 吞突触 | 补体标记 + CR3 识别 | 修剪无用连接 | 被 Aβ 劫持，过度吞噬 | 强（[S0108] 有阻断实验） |
+| 吞胞体 | phagoptosis | 有限 | 可能存在，非主线 | 弱（本卷未核到 AD 定量证据） |
+| 消化失败 | 溶酶体/脂代谢 | 降解被吞物 | 脂滴蓄积、转为促炎 | 中（[S0274] 有表型，机制待细） |
+
+〔引用〕S0279、S0280、S0108、S0281、S0274、S0148
+
+##### 7 小胶质改造：4 条路，各自的真实进度
+
+靶点结合成立不等于临床获益
+
+用户说「小胶质细胞改造也是未来药物开发的靶点」。这句话对，但「改造」有 4 种完全不同的技术路线，成熟度差得很远。下面这张表是本卷最实用的 1 页。
+| 路线 | 做什么 | 代表证据 | 现在到哪 1 步 | 主要风险 |
+| ① 清除—再生 | CSF1R 抑制剂清掉旧细胞，撤药让新的长起来 | [S0286] 清除约 99%；[S0287] 老年鼠替换后空间记忆改善 | 动物充分，人体验证少 | 长期 CSF1R 抑制的全身效应；清除期间的空窗 |
+| ② 细胞替换 | 用骨髓/干细胞来源细胞替换脑内小胶质 | [S0288] 近完全、均一替换；[S0289] 高效策略；[S0292] iPSC 来源小胶质 | 动物 + 遗传性脑病个案 | 需要清髓预处理；嵌合效率；长期安全性 |
+| ③ 工程化受体 | 给细胞装 CAR 或其他识别模块 | [S0293] 抗炎型 CAR-小胶质靶向 Aβ | 临床前（2026） | 递送（怎么把 CAR 送进脑内小胶质）、持久性、脱靶 |
+| ④ 状态调控 | 不改细胞身份，只改它的状态 | TREM2 激动剂 [S0200][S0201][S0202]；抗 CD33 [S0197]；补体抑制 | 已有临床阶段项目 | 状态是连续谱，难以「精准调到某一档」 |
+| ⑤ 基因编辑 | 直接修正致病基因 | [S0297] 全脑 Cas9 切割致病基因 | 动物概念验证 | 递送与脱靶；仅适用于明确致病基因者 |
+7.1 第①条：清除—再生，被低估的一条
+[S0286] 的 2 个发现都反直觉：清除 99% 小胶质后小鼠行为正常；停药后小胶质快速再生。这说明成年脑内存在一个小胶质祖细胞池，可以在几天内把空缺填满。
+[S0287] 把这个机制用在「衰老」上：24 月龄小鼠替换后 28 天，空间记忆改善。这是「小胶质的状态可被重置」最直接的证据。〔L0〕它的临床转化难点不在机制，在安全性： CSF1R 抑制剂是全身给药的，而 CSF1R 也表达在破骨细胞、组织巨噬细胞上；长期用会出现骨代谢与肝毒性问题。这条路线如果要走临床，必须解决脑选择性。
+7.2 第②条：细胞替换，进展比想象中快
+[S0288] 的关键发现值得单独说：他们做到了近完全且均一的小胶质替换，而高嵌合率的原因在稀少的供体细胞于再生窗口里获得竞争优势，与外周细胞进入脑内的数量无关。能完成小胶质替换的是造血干细胞，而不是更下游的髓系或单核祖细胞。
+[S0290] 解决的是替换后的一个工程问题：给供体细胞装一个抗抑制剂的 CSF1R 变体，这样在用药选择压力下，工程化细胞有生存优势。这是「选择」而不是「移植」，思路很聪明。 [S0291] 则证明了替换能阻止小胶质病（microgliopathy）的进展，说明这条路线的适应证可能先是遗传性脑白质病，而不是 AD。
+对 AD 的含义〔L0〕：AD 没有「单一坏细胞」可以换掉，替换的收益逻辑不如遗传病清晰。短期更现实的场景是「替换 + 基因修正」组合。
+7.3 第③条：工程化，2026 年刚起步
+[S0293]（2026）做的是抗炎型 CAR-小胶质：把识别 Aβ 的模块与抗炎输出组合在一个细胞里。这项研究的立论很直接，现有抗 Aβ 抗体的 2 个短板是清除不彻底与治疗相关的神经炎症，所以用「会自己找 Aβ、且不引发炎症的细胞」来替代。
+这条路线必须说清的 2 个现实问题：
+· 递送：CAR 构建体要进入脑内小胶质。目前的做法多依赖病毒载体或体外改造后回输，两者的效率与安全性都还没有人体数据；
+· 可及性：个体化细胞治疗的成本结构，与 AD 这种大规模慢病人群不匹配。〔L0〕这也是我认为它「10 年内难成主流」的原因，卡在医疗经济学，不在科学。
+7.4 第④条：状态调控，已经在临床
+这是目前唯一有临床阶段项目的路线，卷二续已详述（TREM2 激动剂、抗 CD33、补体）。这里只补一条本卷新增的证据：[S0294] 显示 IL-33–PU.1 转录重编程可以驱动小胶质进入特定功能状态； [S0296] 显示 VCAM1–ApoE 通路引导小胶质的趋化与斑块定位。 2 条都指向同一件事：小胶质的状态是可以被特定分子开关拨动的，而不是只有「活化/不活化」两档。
+[S0295] 从人脑单核转录组给出了一个更宏观的图景： AD 脑内的失调是细胞类型特异的，不同细胞类型走的是不同通路。〔L0〕这对靶点选择的含义是：先确定「你要修的是哪种细胞的状态」，再选分子。
+
+〔引用〕S0286、S0287、S0288、S0289、S0292、S0293、S0200、S0201、S0202、S0197、S0297、S0290、S0291、S0294、S0296、S0295
+
+##### 8 可能被漏掉的七件事（用户没问，但值得知道）
+
+补盲区
+
+8.1 小胶质的「年龄」等于你的年龄
+小胶质靠自我更新维持（[S0267]），所以一个 80 岁的人，脑内小胶质已经复制了几 10 年。复制性衰老、DNA 损伤累积、线粒体功能下降都会叠加。这解释了一个现象：同样的 Aβ 负荷，老年人小胶质的反应比年轻人差。〔L0〕这也是为什么抗 Aβ 抗体在早期（病理刚起、小胶质还有储备）效果更好，到晚期不仅效果差、ARIA 风险还更高。
+8.2 人鼠差异比想象中大
+[S0273] 的跨物种单细胞比较明确指出：灵长类的小胶质程序与啮齿类存在分歧。这条对读文献有直接影响：小鼠里「敲掉某基因改善认知」的结论，到了人身上可能完全不成立。因为那个基因在人小胶质里根本不表达，或者表达在不同的状态里。〔L0〕卷二续里 TREM2 的 T96K 悖论（体外功能获得、体内风险增加）就是这类差异的一个实例。
+8.3 小胶质有明显的区域异质性
+不同脑区的小胶质在密度、形态、转录组上都不同；白质里还有专门的 WAM 亚群（[S0275]）。实践含义：取脑组织做研究时，「取哪一块」会影响结论；做影像组学时，「哪个脑区先变」本身就是信息。
+8.4 它有「保护性」的一面，而且可能是早期的主要作用
+[S0127]（斑块周围屏障）、[S0149]（TREM2 限制扩散）、[S0152]（TREM2 缺失增加播种） 3 条都指向「小胶质在早期是限制病理扩散的」。这直接反驳了「小胶质越活跃越糟」的简单叙事。〔L0〕正确的表述应该是「早期不足、晚期过度」：早期小胶质功能不足（如 TREM2 变异）→ 斑块扩散更快；晚期持续活化 → 突触被吞、炎症放大。
+8.5 它参与 tau 的传播，不只是 Aβ
+[S0278] 是这一条的核心：清除小胶质或抑制外泌体合成都阻断 tau 传播。配合 [S0153]（TREM2 缺失在 tau 病模型里减轻神经炎症并保护），可以看出小胶质在 Aβ 与 tau 2 个阶段的角色不同： Aβ 阶段偏「限制扩散」，tau 阶段偏「放大损伤」。〔L0〕这与卷三 NLRP3 的定位（Aβ 与 tau 之间的放大器）是同一个结构。
+8.6 小胶质不只是免疫细胞，它是神经环路的一部分
+[S0277] 的负反馈调控、[S0276] 对神经发生的塑造、[S0280] 的活动依赖修剪， 3 条合起来说明：把小胶质当成「脑内的警察」是不完整的，它同时是「园丁」。〔L0〕这带来一个安全性提醒：任何以「抑制小胶质」为机制的药，都可能影响正常环路功能，而不只是抑制病理。
+8.7 我们的模型大多来自「斑块周围」，而人脑的病理分布不同
+小鼠模型的斑块密集、病程快；人脑的病理更弥散、病程几 10 年。 [S0282] 提到 CAA 在 AD 患者中检出率高达 90%，而多数小鼠模型并不突出 CAA。所以「小鼠里没有 ARIA」不能说明「人里也不会有」，这是一个典型的模型-临床落差，也是 ARIA 在临床阶段才暴露的原因之一。
+
+〔引用〕S0267、S0273、S0275、S0127、S0149、S0152、S0278、S0153、S0277、S0276、S0280、S0282
+
+##### 9 本卷与前面各卷的衔接位置
+
+这一卷和前面四卷是怎么扣上的
+
+| 接口 | 本卷补上了什么 |
+| 卷二（诊断） | 卷二讲 p-tau217 测的是「神经元损伤的下游产物」；本卷说明上游是谁在损伤，小胶质吞突触、释放炎症因子 |
+| 卷二续 §2–§4（TREM2） | 卷二续讲 TREM2 是「开关」；本卷讲这个开关装在什么细胞上（卵黄囊来源、自我更新、TGF-β 签名），以及为什么 TREM2 缺失的后果在早期是扩散加快、晚期是炎症减轻（[S0149][S0152][S0153]） |
+| 卷二续 §5（CD33） | CD33 是抑制性受体，本卷 §2.2 的「状态连续谱」解释了为什么「抑制抑制性受体」不等于「无限激活」，状态有上限，且方向依背景而变 |
+| 卷三（NLRP3） | 卷三讲炎症小体在细胞内部装配；本卷讲这个细胞在脑内的位置与动作。两者合起来才是「小胶质如何把 Aβ 损伤转成持续炎症」的完整图 |
+| 卷四（GWAS） | 卷四说 AD 风险信号富集在髓系细胞的增强子上（[S0249]）；本卷说明这些增强子调控的基因，最终作用在哪些具体功能上，修剪、吞噬、趋化、代谢 |
+| 卷一（IVD 产品） | 若做「小胶质相关标志物」（sTREM2、GFAP、YKL-40），本卷给出解释框架：sTREM2 反映脱落，GFAP 反映星形胶质对下游损伤的反应，两者都不是「小胶质活性」的直接读数 |
+9.1 必须点出的概念混乱：「激活」被说成了开关
+文献里常见的「microglial activation」这个词，在中文里被译成「小胶质激活」，很容易被理解成「开关从关到开」。本卷 §2 讲的连续谱说明这个理解是错的。准确的说法应该是「小胶质进入某种状态」，而且要说明是哪一种（吞噬型、炎症型、脂滴型、修复型）。〔L0〕如果一份对外材料只写「抑制小胶质激活」，它在科学上是不完整的，你抑制的是哪一种状态？这个问题答不出来，就说明还没想清楚。
+
+〔引用〕S0149、S0152、S0153、S0249
+
+##### 10 我方判断〔L0，可被推翻〕
+
+清掉 99% 小胶质细胞小鼠没事、让细胞持续活化才出事；所以可药的是「状态转换的开关」，不是细胞本身
+
+· 小胶质不是「越安静越好」。 §8.4 的 3 条证据说明早期的小胶质功能不足会让病理扩散更快。任何以「全面抑制小胶质」为策略的药，可能在人身上重演「Aβ 清得更慢」的结局。这与卷二续里 AL002（TREM2 激动）的教训是同一枚硬币的两面。
+· 真正可药的靶点是「状态转换的开关」，不是「细胞本身」。支持这个判断的是 §4 的对照：清掉 99% 细胞小鼠没事，但让细胞持续活化就出事。 IL-33–PU.1（[S0294]）、VCAM1–ApoE（[S0296]）、TREM2–APOE（[S0151]）都是这类开关。
+· 小胶质改造的 4 条路里，最先落地的不是最先进的那条。排序应该是：状态调控（已在临床）> 清除—再生（动物充分）> 细胞替换（遗传病先行）> 工程化 CAR（临床前）。把 CAR-小胶质当成近期希望，是误判了医疗经济学的约束。
+· ARIA 的预防不该打小胶质的主意。按 §6.3 的机制链，干预点应该在「血管壁 Aβ 负荷」或「免疫复合物的形成」，而不是「抑制执行清除的细胞」。〔L0〕这也是我判断「抗 Aβ 抗体的 ARIA 率差异主要来自表位与剂量」的原因。但这条本卷没有定量证据。
+· 对 IVD 从业者，这条线最现实的机会在「治疗前的风险分层」，新标志物排在其后。 [S0283] 已经给出 2 个现成的分层因子（APOE-ε4、既往微出血），它们分别对应基因检测与影像，没有一项需要新开发的血检项目。如果要找增量，方向应该是能预测 ARIA 的血浆指标，而 GFAP 是目前最有希望的一个（见 §9 表格最后一行）。
+
+〔引用〕S0294、S0296、S0151、S0283
+
+##### 11 本卷没有做的事（诚实清单）
+
+ARIA 的机制本卷只转了综述，S0121 原文自己写 etiology remains unclear；要做靶点判断必须回原始研究
+
+· 没有系统检索小胶质与外周免疫/肠道菌群的交互（§3.7 只作为提示）。这块文献量很大，本卷只给了「它不只是局部细胞」这一句判断，没有展开。
+· ARIA 的分子机制没有定论，本卷按综述转述。[S0121] 原文写的是「etiology remains unclear」，本卷引的机制链来自 [S0282] 的综述表述，不是我核到的原始实验。如果要做靶点判断，这一条必须回到原始研究。
+· 没有定量数据支持「小胶质吞噬速率」与「认知斜率」的关系。§5.1 的剂量-效应描述是〔L0〕推断，本卷没有核到把「突触吞噬量」与「认知下降速率」放在一起建模的研究。
+· 没有检索小胶质在 tau 病中的区域性差异，[S0153] 只引了「TREM2 缺失在 tau 模型里保护」这一个结论。
+· CAR-小胶质只引了 2026 年一篇（[S0293]），该领域其他工作（如抗肿瘤 CAR-小胶质）未纳入，因此本卷不能给出「这条路线整体进展」的判断，只能给出「AD 方向刚起步」。
+· 没有评估 CSF1R 抑制剂的临床安全性数据。§7.1 说的「骨代谢与肝毒性」是〔L0〕基于靶点生物学的一般判断，本卷没有核到具体临床试验的安全性数字，写进对外材料前必须补。
+· 「小胶质替换」在 AD 里没有任何人体数据。[S0288][S0291] 都是小鼠或遗传病模型。
+· 没有讨论小胶质在血管性痴呆、Lewy 体痴呆中的角色，只聚焦 AD。
+· 人鼠差异的具体清单没有列（[S0273] 只引了「存在分歧」这一结论），若要判断某个小鼠结论能否外推，需要逐基因核对，本卷没做。
+
+〔引用〕S0121、S0282、S0153、S0293、S0288、S0291、S0273
+
+## 本卷参考文献
+
+[S0107] STEVENS B, ALLEN NJ, VAZQUEZ LE, et al. The classical complement cascade mediates CNS synapse elimination[J]. Cell, 2007, 131(6): 1164-78. https://pubmed.ncbi.nlm.nih.gov/18083105/
+[S0108] HONG S, BEJA-GLASSER VF, NFONOYIM BM, et al. Complement and microglia mediate early synapse loss in Alzheimer mouse models[J]. Science, 2016, 352(6286): 712-716. https://pubmed.ncbi.nlm.nih.gov/27033548/
+[S0121] SPERLING RA, JACK CR, BLACK SE, et al. Amyloid-related imaging abnormalities in amyloid-modifying therapeutic trials: recommendations from the Alzheimer's Association Research Roundtable Workgroup[J]. Alzheimers Dement, 2011, 7(4): 367-385. https://doi.org/10.1016/j.jalz.2011.05.2351
+[S0127] CONDELLO C, YUAN P, SCHAIN A, et al. Microglia constitute a barrier that prevents neurotoxic protofibrillar Aβ42 hotspots around plaques[J]. Nat Commun, 2015, 6: 6176. https://doi.org/10.1038/ncomms7176
+[S0148] ULLAND TK, SONG WM, HUANG SC, et al. TREM2 Maintains Microglial Metabolic Fitness in Alzheimer's Disease[J]. Cell, 2017, 170(4): 649-663.e13. https://doi.org/10.1016/j.cell.2017.07.023
+[S0149] WANG Y, ULLAND TK, ULRICH JD, et al. TREM2-mediated early microglial response limits diffusion and toxicity of amyloid plaques[J]. The Journal of experimental medicine, 2016, 213(5): 667-675. https://doi.org/10.1084/jem.20151948
+[S0150] KEREN-SHAUL H, SPINRAD A, WEINER A, et al. A Unique Microglia Type Associated with Restricting Development of Alzheimer's Disease[J]. Cell, 2017, 169(7): 1276-1290.e17. https://doi.org/10.1016/j.cell.2017.05.018
+[S0151] KRASEMANN S, MADORE C, CIALIC R, et al. The TREM2-APOE Pathway Drives the Transcriptional Phenotype of Dysfunctional Microglia in Neurodegenerative Diseases[J]. Immunity, 2017, 47(3): 566-581.e9. https://doi.org/10.1016/j.immuni.2017.08.008
+[S0152] PARHIZKAR S, ARZBERGER T, BRENDEL M, et al. Loss of TREM2 function increases amyloid seeding but reduces plaque-associated ApoE[J]. Nature neuroscience, 2019, 22(2): 191-204. https://doi.org/10.1038/s41593-018-0296-9
+[S0153] LEYNS CEG, ULRICH JD, FINN MB, et al. TREM2 deficiency attenuates neuroinflammation and protects against neurodegeneration in a mouse model of tauopathy[J]. Proceedings of the National Academy of Sciences of the United States of America, 2017, 114(43): 11524-11529. https://doi.org/10.1073/pnas.1710311114
+[S0197] Alector Inc. A Phase I Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Single and Multiple Doses of AL003 in Healthy Participants and in Participants With Mild to Moderate Alzheimer's Disease: NCT03822208[EB/OL]. ClinicalTrials.gov, 2019[2026-10-26]. https://clinicaltrials.gov/study/NCT03822208. https://clinicaltrials.gov/study/NCT03822208
+[S0200] Sanofi. A Phase 2, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of 48-week SAR448851 Treatment Followed by Open-label Extension in Participants With Early Alzheimer's Disease: NCT07688213[EB/OL]. ClinicalTrials.gov, 2026[2026-10-26]. https://clinicaltrials.gov/study/NCT07688213. https://clinicaltrials.gov/study/NCT07688213
+[S0201] Novartis Pharmaceuticals. A Phase 2, Randomized, Double-blind, Placebo-controlled Parallel Group Study of VHB937 in Amyotrophic Lateral Sclerosis (ALS) Over 40 Weeks Followed by an Open Label Extension (ASTRALS): NCT06643481[EB/OL]. ClinicalTrials.gov, 2024[2026-10-26]. https://clinicaltrials.gov/study/NCT06643481. https://clinicaltrials.gov/study/NCT06643481
+[S0202] Novartis Pharmaceuticals. A Randomized, Placebo-controlled, Parallel Group, 72-week Study to Evaluate the Efficacy and Safety of VHB937 in Participants With Early Alzheimer's Disease Followed by an Extension: NCT07094516[EB/OL]. ClinicalTrials.gov, 2025[2026-10-26]. https://clinicaltrials.gov/study/NCT07094516. https://clinicaltrials.gov/study/NCT07094516
+[S0221] VENEGAS C, KUMAR S, FRANKLIN BS, et al. Microglia-derived ASC specks cross-seed amyloid-β in Alzheimer's disease[J]. Nature, 2017, 552(7685): 355-361. https://doi.org/10.1038/nature25158
+[S0249] NOVIKOVA G, KAPOOR M, TCW J, et al. Integration of Alzheimer's disease genetics and myeloid genomics identifies disease risk regulatory elements and genes[J]. Nature communications, 2021, 12(1): 1610. https://doi.org/10.1038/s41467-021-21823-y
+[S0267] GINHOUX F, GRETER M, LEBOEUF M, et al. Fate mapping analysis reveals that adult microglia derive from primitive macrophages[J]. Science (New York, N.Y.), 2010, 330(6005): 841-845. https://doi.org/10.1126/science.1194637
+[S0268] NIMMERJAHN A, KIRCHHOFF F, HELMCHEN F. Resting microglial cells are highly dynamic surveillants of brain parenchyma in vivo[J]. Science (New York, N.Y.), 2005, 308(5726): 1314-1318. https://doi.org/10.1126/science.1110647
+[S0269] DAVALOS D, GRUTZENDLER J, YANG G, et al. ATP mediates rapid microglial response to local brain injury in vivo[J]. Nature neuroscience, 2005, 8(6): 752-758. https://doi.org/10.1038/nn1472
+[S0270] BUTOVSKY O, JEDRYCHOWSKI MP, MOORE CS, et al. Identification of a unique TGF-β-dependent molecular and functional signature in microglia[J]. Nature neuroscience, 2014, 17(1): 131-143. https://doi.org/10.1038/nn.3599
+[S0271] MASUDA T, SANKOWSKI R, STASZEWSKI O, et al. Spatial and temporal heterogeneity of mouse and human microglia at single-cell resolution[J]. Nature, 2019, 566(7744): 388-392. https://doi.org/10.1038/s41586-019-0924-x
+[S0272] OLAH M, MENON V, HABIB N, et al. Single cell RNA sequencing of human microglia uncovers a subset associated with Alzheimer's disease[J]. Nature communications, 2020, 11(1): 6129. https://doi.org/10.1038/s41467-020-19737-2
+[S0273] GEIRSDOTTIR L, DAVID E, KEREN-SHAUL H, et al. Cross-Species Single-Cell Analysis Reveals Divergence of the Primate Microglia Program[J]. Cell, 2019, 179(7): 1609-1622.e16. https://doi.org/10.1016/j.cell.2019.11.010
+[S0274] MARSCHALLINGER J, IRAM T, ZARDENETA M, et al. Lipid-droplet-accumulating microglia represent a dysfunctional and proinflammatory state in the aging brain[J]. Nature neuroscience, 2020, 23(2): 194-208. https://doi.org/10.1038/s41593-019-0566-1
+[S0275] SAFAIYAN S, BESSON-GIRARD S, KAYA T, et al. White matter aging drives microglial diversity[J]. Neuron, 2021, 109(7): 1100-1117.e10. https://doi.org/10.1016/j.neuron.2021.01.027
+[S0276] SIERRA A, ENCINAS JM, DEUDERO JJ, et al. Microglia shape adult hippocampal neurogenesis through apoptosis-coupled phagocytosis[J]. Cell stem cell, 2010, 7(4): 483-495. https://doi.org/10.1016/j.stem.2010.08.014
+[S0277] BADIMON A, STRASBURGER HJ, AYATA P, et al. Negative feedback control of neuronal activity by microglia[J]. Nature, 2020, 586(7829): 417-423. https://doi.org/10.1038/s41586-020-2777-8
+[S0278] ASAI H, IKEZU S, TSUNODA S, et al. Depletion of microglia and inhibition of exosome synthesis halt tau propagation[J]. Nature neuroscience, 2015, 18(11): 1584-1593. https://doi.org/10.1038/nn.4132
+[S0279] PAOLICELLI RC, BOLASCO G, PAGANI F, et al. Synaptic pruning by microglia is necessary for normal brain development[J]. Science (New York, N.Y.), 2011, 333(6048): 1456-1458. https://doi.org/10.1126/science.1202529
+[S0280] SCHAFER DP, LEHRMAN EK, KAUTZMAN AG, et al. Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner[J]. Neuron, 2012, 74(4): 691-705. https://doi.org/10.1016/j.neuron.2012.03.026
+[S0281] BROWN GC, NEHER JJ. Eaten alive! Cell death by primary phagocytosis: 'phagoptosis'[J]. Trends in biochemical sciences, 2012, 37(8): 325-332. https://doi.org/10.1016/j.tibs.2012.05.002
+[S0282] HAMPEL H, ELHAGE A, CHO M, et al. Amyloid-related imaging abnormalities (ARIA): radiological, biological and clinical characteristics[J]. Brain : a journal of neurology, 2023, 146(11): 4414-4424. https://doi.org/10.1093/brain/awad188
+[S0283] DORAN SJ, SAWYER RP. Risk factors in developing amyloid related imaging abnormalities (ARIA) and clinical implications[J]. Frontiers in neuroscience, 2024, 18: 1326784. https://doi.org/10.3389/fnins.2024.1326784
+[S0284] DIFRANCESCO JC, LONGONI M, PIAZZA F. Anti-Aβ Autoantibodies in Amyloid Related Imaging Abnormalities (ARIA): Candidate Biomarker for Immunotherapy in Alzheimer's Disease and Cerebral Amyloid Angiopathy[J]. Frontiers in neurology, 2015, 6: 207. https://doi.org/10.3389/fneur.2015.00207
+[S0286] ELMORE MR, NAJAFI AR, KOIKE MA, et al. Colony-stimulating factor 1 receptor signaling is necessary for microglia viability, unmasking a microglia progenitor cell in the adult brain[J]. Neuron, 2014, 82(2): 380-397. https://doi.org/10.1016/j.neuron.2014.02.040
+[S0287] ELMORE MRP, HOHSFIELD LA, KRAMÁR EA, et al. Replacement of microglia in the aged brain reverses cognitive, synaptic, and neuronal deficits in mice[J]. Aging cell, 2018, 17(6): e12832. https://doi.org/10.1111/acel.12832
+[S0288] SHIBUYA Y, KUMAR KK, MADER MM, et al. Treatment of a genetic brain disease by CNS-wide microglia replacement[J]. Science translational medicine, 2022, 14(636): eabl9945. https://doi.org/10.1126/scitranslmed.abl9945
+[S0289] XU Z, RAO Y, HUANG Y, et al. Efficient Strategies for Microglia Replacement in the Central Nervous System[J]. Cell reports, 2020, 32(6): 108041. https://doi.org/10.1016/j.celrep.2020.108041
+[S0290] CHADAREVIAN JP, LOMBROSO SI, PEET GC, et al. Engineering an inhibitor-resistant human CSF1R variant for microglia replacement[J]. The Journal of experimental medicine, 2023, 220(3): e20220857. https://doi.org/10.1084/jem.20220857
+[S0291] WU J, WANG Y, LI X, et al. Microglia replacement halts the progression of microgliopathy in mice and humans[J]. Science (New York, N.Y.), 2025, 389(6756): eadr1015. https://doi.org/10.1126/science.adr1015
+[S0292] SVOBODA DS, BARRASA MI, SHU J, et al. Human iPSC-derived microglia assume a primary microglia-like state after transplantation into the neonatal mouse brain[J]. Proceedings of the National Academy of Sciences of the United States of America, 2019, 116(50): 25293-25303. https://doi.org/10.1073/pnas.1913541116
+[S0293] DING X, HU X, XUE W, et al. Anti-inflammatory CAR-microglia targeting Aβ for Alzheimer's disease therapy[J]. Frontiers in immunology, 2026, 17: 1820099. https://doi.org/10.3389/fimmu.2026.1820099
+[S0294] LAU SF, CHEN C, FU WY, et al. IL-33-PU.1 Transcriptome Reprogramming Drives Functional State Transition and Clearance Activity of Microglia in Alzheimer's Disease[J]. Cell reports, 2020, 31(3): 107530. https://doi.org/10.1016/j.celrep.2020.107530
+[S0295] LAU SF, CAO H, FU AKY, et al. Single-nucleus transcriptome analysis reveals dysregulation of angiogenic endothelial cells and neuroprotective glia in Alzheimer's disease[J]. Proceedings of the National Academy of Sciences of the United States of America, 2020, 117(41): 25800-25809. https://doi.org/10.1073/pnas.2008762117
+[S0296] LAU SF, WU W, WONG HY, et al. The VCAM1-ApoE pathway directs microglial chemotaxis and alleviates Alzheimer's disease pathology[J]. Nature aging, 2023, 3(10): 1219-1236. https://doi.org/10.1038/s43587-023-00491-1
+[S0297] DUAN Y, YE T, QU Z, et al. Brain-wide Cas9-mediated cleavage of a gene causing familial Alzheimer's disease alleviates amyloid-related pathologies in mice[J]. Nature biomedical engineering, 2022, 6(2): 168-180. https://doi.org/10.1038/s41551-021-00759-0

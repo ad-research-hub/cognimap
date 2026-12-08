@@ -1,0 +1,418 @@
+# 卷四十四 铁代谢与铁死亡、双硫死亡（脑智图谱 CogniMap · 星图分卷）
+
+> 全库「铁」78 次里真正指铁代谢的只有 44 次，覆盖 §1 至 §9 的 13 个机制词一次都没有出现；人脑毛细血管转铁蛋白受体的解离常数 5.6±1.4 nmol/L、最大结合量 8.0±1.5 ng/mg 蛋白；GPX4、SLC7A11 与膜脂质过氧化三个要件各有原始体系；人 AD 脑只有 4-HNE 与硫代巴比妥酸反应物两个不专属铁死亡的指标升高，有化学身份的氧化磷脂定量为零；去铁酮 81 例随机分组降了海马 QSM 而认知下降更快
+> 
+> 本卷 11 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 铁与铁死亡：三个要件的原始体系与两套不等的证据（铁怎么穿过血脑屏障四道关口、进细胞后被谁锁住与出口被谁关掉、正常人脑的铁在哪些区域最高、铁死亡的三个分子要件各自的原始体系是什么物种、人脑里的铁升高能不能支持「铁死亡发生过」、把脑铁降下来对病人是好是坏、以及双硫死亡与铜死亡这两个 2022 年后概念各走到哪一步）
+
+##### 0 导读：铁出现过 78 次，铁的机制要件一个都没被单独写过
+
+78 次里真正指铁代谢的只有 44 次；铁调素、膜铁转运蛋白、SLC7A11、ACSL4、LPCAT3、FSP1、NCOA4、芬顿、QSM、双硫死亡、铜死亡等 13 个词全库 0 次
+
+卷二十五 §9.2 是全库唯一带“铁死亡”的标题。那一节写铜腙小鼠模型里长期声光 gamma 刺激减轻脱髓鞘、促进少突胶质生成、减弱少突胶质铁死亡引起的细胞死亡[S1072]，落点在刺激疗效，铁死亡只是被顺带提到的下游事件。其余 23 次“铁死亡”都散在别的句子里作修饰语。
+本卷补中间那一层。铁从血到脑要过转铁蛋白受体、膜铁转运蛋白与铜蓝蛋白，进细胞后被铁蛋白锁住、被铁调素关掉出口，锁不住时在芬顿反应里产生能抽氢的自由基，最后由 GPX4 与 FSP1 两条系统决定膜上的脂质过氧化物清不清得掉。五个环节各有独立的原始论文与物种限制，本卷分开写，再把“人身上证到哪一步”单独写两章。
+0.1 立项判据：13 个词在全库 0 次，铁死亡的 24 次里 0 次讲机制
+用 scripts/census.py 扫全库，本次实测 53 个文件、1,857,595 字符。任务单记 66 次“铁”、8 次“铁蛋白”，本次复算得 78 次与 13 次，差额来自卷四十至卷四十三落盘后语料变长；下面一律用实测值。
+| 词 | 全文出现 | 带这个词的标题 |
+| 铁 | 78 | 3（其中 2 个是“铁律”“缺铁性贫血”） |
+| 铁死亡 | 24 | 1 |
+| 铁蛋白 | 13 | 0 |
+| 铁蛋白自噬 | 3 | 0 |
+| 转铁蛋白 | 4 | 0 |
+| 转铁蛋白受体 | 4 | 0 |
+| 脂质过氧化 | 6 | 0 |
+| GPX4 | 2 | 0 |
+| 焦亡 | 13 | 0 |
+| 铁调素 | 0 | 0 |
+| 膜铁转运蛋白 | 0 | 0 |
+| SLC7A11 | 0 | 0 |
+| ACSL4 | 0 | 0 |
+| LPCAT3 | 0 | 0 |
+| FSP1 | 0 | 0 |
+| NCOA4 | 0 | 0 |
+| 芬顿 | 0 | 0 |
+| QSM | 0 | 0 |
+| 定量磁化率 | 0 | 0 |
+| 双硫死亡 | 0 | 0 |
+| disulfidptosis | 0 | 0 |
+| 铜死亡 | 0 | 0 |
+| cuproptosis | 0 | 0 |
+第一，78 次“铁”里真正指铁代谢的只有 44 次。 扣掉“铁律”3 次、“缺铁”7 次与嵌在“铁死亡”里的 24 次，剩下 44 次没有一处给出浓度、亲和力或区域分布数值。
+第二，13 个词一次都没有出现。 铁调素与膜铁转运蛋白是脑铁出口的调控者；SLC7A11、ACSL4、LPCAT3 是铁死亡三个执行环节的分子身份；FSP1 与 NCOA4 是两条旁路；芬顿反应是铁破坏膜的化学解释；QSM 与定量磁化率是唯一无创测脑铁的影像方法；双硫死亡与铜死亡是 2022 年后才提出的概念。13 个词覆盖了 §1 至 §9。
+第三，铁死亡 24 次只有一个标题，且那个标题的主语是声光刺激。 一个出现 24 次却只当修饰语的词，比 0 次的词更能说明结构缺口：写的人反复借用这个概念，每次都绕开机制要件。GPX4 只出现 2 次、焦亡 13 次且 0 标题，这两个词在本库里也只当标签用。
+0.2 本卷要回答的 7 个问题
+第一个问题：铁怎么穿过血脑屏障，四道关口各由什么蛋白负责。 争议点是 DMT1 参不参与内皮跨细胞这一步（见 §1.4）。
+第 2 个问题：铁进入细胞后被谁锁住、出口被谁关掉，两个方向在 AD 脑里各是什么读数。 四个蛋白的定量状态见 §2。
+第 3 个问题：正常人脑的铁在哪些区域最高，随年龄与性别怎么变。 25 个候选协变量里只有 3 类显著（见 §3）。
+第 4 个问题：铁死亡的分子要件有哪几个，每个要件的原始证据是什么物种。 分在 §4 至 §6。
+第 5 个问题：人脑里的铁升高有多少证据，能不能支持“铁死亡发生过”。 跨 §7 与 §8 两章。
+第 6 个问题：把脑铁降下来对病人是好是坏。 一条 81 例的随机对照试验给出方向相反的答案（见 §8.4）。
+第 7 个问题：双硫死亡与铜死亡各是什么、证据到哪。 两节分写，各给提出年份、原始体系与当前重复次数（见 §9）。
+0.3 来源分级与本卷的三处口径差异
+61 条来源里 53 条是 L2 原始研究、8 条是 L4。8 条综述或评论只用来定分类与假说结构、不给数字：转铁蛋白受体[S1853]、脑内铁转运[S1854]、铁蛋白结构[S1861]、神经炎性斑块[S1894]、双硫死亡[S1901]、铜稳态[S1906]、铜与神经退行[S1907]、铜死亡命名[S1908]。
+第一处口径差异：材料。 同一句“脑铁升高”在尸检组织、在体 QSM 影像、脑脊液、人 iPSC 细胞、小鼠模型五种材料上是五个量。尸检测每克组织的铁含量，QSM 测磁敏感度（单位 ppb，受髓鞘与钙化干扰），脑脊液铁蛋白测分泌蛋白浓度，细胞测胞内不稳定铁池。本卷凡人体数据必注明尸检、影像还是体液。
+第二处口径差异：“铁升高”与“铁死亡发生”是两个命题。 前者只要一个铁含量或磁敏感度读数，后者要“铁依赖的脂质过氧化导致膜破裂”整条链。两者之间缺三个环节：脂质过氧化产物的直接定量、产物与死亡的时序、抑制铁死亡能否挽救。§8.5 逐条列出。
+第三处口径差异：概念年龄。 铁死亡 2012 年提出[S0480]，铜死亡 2022 年提出[S1902]，双硫死亡 2023 年提出[S1896]。三个概念的证据年龄差 11 年与 1 年，能承受的表述强度完全不同，本卷对三个概念一律写年份与重复次数。
+0.4 三档判断：可以对外说、只在限定条件下说、不能说
+对外能说的 3 条。 正常人脑铁在苍白球最高、白质最低，尸检与 1.5T QSM 给出同一排序[S1863][S1864]。脑脊液铁蛋白预测轻度认知障碍向 AD 转化，ADNI 队列 302 人随访 7 年[S1879]。去铁酮 15 mg/kg 每日 2 次用 12 个月，海马 QSM 下降 0.36 ppb，认知下降更快（交互 β=-0.50）[S1893]。
+只在限定条件下说的 4 条。 铁死亡在体外依赖 GPX4-GSH 轴、SLC7A11 与 ACSL4，限定在癌细胞系、成纤维细胞与可诱导敲除小鼠[S1868][S1869][S1874]。双硫死亡限定在 SLC7A11 高表达叠加葡萄糖饥饿或 NADPH 耗竭[S1896][S1897]。铜死亡限定在铜离子载体加依赖线粒体呼吸的细胞，人体证据只有 208 例肿瘤标本的相关性染色[S1902]。人脑铁蓄积集中在铁蛋白轻链高表达的小胶质亚群[S1888]。
+不能说的 4 类。 不能说 AD 脑里“发生了铁死亡”，缺脂质过氧化的直接定量（§8.5）。不能把 QSM 读成铁浓度，更不能读成铁死亡（§7.1）。不能把体外结论推到人脑（§4、§8）。不能把 2022 与 2023 年提出的两个概念写成定论（§9.5）。
+0.5 与相邻各卷的分工
+与卷二十五的分工。 铜腙模型里 40 Hz 声光刺激减轻脱髓鞘、促进少突胶质生成、减弱铁死亡这一组结果归卷二十五 §9.2，引 [S1072]。本卷在 §0 与 §10.4 各提一次，不复述刺激参数与疗效。
+与卷三十二的分工。 少突胶质作为脑内主要储铁细胞这一条归卷三十二的细胞生物学部分。本卷 §2.1 只写一次细胞归属，随后凡涉及铁蛋白在两套胶质里的分工一律写“见卷三十二”；髓鞘结构、g-ratio、髓鞘水分数与磁化转移比全部不写。
+与卷三十一的分工。 线粒体呼吸链、三羧酸循环与乳酸穿梭归卷三十一。本卷 §6.4 只写线粒体在铁死亡里的必要性边界：胱氨酸剥夺引起的铁死亡需要线粒体，GPX4 抑制引起的不需要[S1876]。
+与卷二十九、卷十三、卷九、卷十五的分工。 APOE 的脂质代谢归卷二十九、风险基因通路归卷十三，本卷只保留 §8 里 apoE 抑制铁蛋白自噬这一条机制与其在 608 例尸检里的交互[S0585]。斑块与缠结的病理分级归卷九，小胶质激活表型归卷十五与卷二续，本卷 §7.5 只写铁蓄积落在哪个亚群。
+0.6 本卷九章按什么顺序排：铁怎么进来，进来之后怎么致死
+本卷九章跟着铁走一遍：从它进脑开始，到它把细胞弄死为止。
+前三章讲来路与分布：进入脑要过四道关口（§1）、进入细胞之后被谁锁住、出口被谁关掉（§2）、以及脑内各区的铁排序（§3）。
+中间三章讲铁多了之后怎么致死，按三个要件排：GPX4-GSH 轴（§4）、SLC7A11（§5）、膜脂质过氧化（§6）。三个要件是并列关系，缺一个就不构成铁死亡。
+后两章回到人脑：影像与尸检两套证据各能说到哪一步（§7），以及这条链在人脑组织里断在哪一环（§8）。
+最后一章处理两个 2022 年之后出现的同类概念（§9），看它们各自的原始体系与重复次数。
+
+〔引用〕S1072、S1853、S1854、S1861、S1894、S1901、S1906、S1907、S1908、S0480、S1902、S1896、S1863、S1864、S1879、S1893、S1868、S1869、S1874、S1897、S1888、S1876、S0585
+
+##### 1 铁进入脑要过四道关口，每道关口都有独立的分子身份
+
+人血脑屏障转铁蛋白受体的解离常数 5.6±1.4 nmol/L、最大结合量 8.0±1.5 ng/mg 蛋白；四道关口里第一道 1984 年就定了，第三道的机制至今有争议
+
+铁在血浆里结合在转铁蛋白上，转铁蛋白结合脑毛细血管内皮腔面的受体，铁进入内皮细胞后释放，再由腔外表面交给星形胶质与细胞外液。四道关口里第一道的分子身份 1984 年就定了，第三道的机制至今有争议。
+1.1 转铁蛋白受体在脑毛细血管腔面，1984 年的抗体实验只证明它在外面
+材料与方法。 Jefferies 等 1984 年在 Nature 报告[S1851]。用抗大鼠与人转铁蛋白受体的单克隆抗体做免疫标记，比较脑与其他组织毛细血管的染色，并把抗体注射进大鼠血流后观察能否标记到内皮。
+结果。 抗体标记脑毛细血管、不标记其他组织毛细血管；经静脉注射后仍能标记，说明受体位于内皮腔面、从血侧可及。作者据此提出这些受体可能负责把结合铁的转铁蛋白送进脑组织。
+边界。 这一条能证明受体在腔面、从血侧可及，是“铁有一条受体介导通路”的最早形态学证据。铁真的被运过去没有测：1984 年没有跨内皮通量，也没有受体密度；摘要里“possible that”是作者自己的限定。
+1.2 人脑毛细血管的结合常数是 5.6 nmol/L，最大结合量 8.0 ng/mg
+材料与方法。 Pardridge 等 1987 年在 Metabolism 报告[S1852]。材料是分离的人脑毛细血管，方法是用 125I 标记的人全铁转铁蛋白做结合与内吞实验，Scatchard 作图求动力学常数，另用抗受体单抗做组织化学确认。
+结果。 结合与内吞都依赖温度；结合可被全铁转铁蛋白饱和，胰岛素、生长抑素与加压素都不能饱和；解离常数 448±110 ng/mL，折合 5.6±1.4 nmol/L；最大结合量 8.0±1.5 ng/mg 蛋白。作者把这一亲和力与血脑屏障上胰岛素、胰岛素样生长因子 I 与 II 的受体放在同一数量级比较。
+边界。 这是本卷唯一的人体来源常数，离体毛细血管悬液与活体在温度、血流与内皮两侧蛋白浓度上都不同。
+1.3 转胞吞的量对不上铁通量，主流模型改成内皮细胞内吞后释铁
+材料与方法。 Moos 与 Morgan 2000 年在 Cell Mol Neurobiol 发表综述[S1853]，汇总转铁蛋白与受体在血脑屏障、血脑脊液屏障与细胞膜三道界面上的作用。
+结果。 综述给出两条候选机制：全铁转铁蛋白复合物整体经受体介导转胞吞穿过内皮；或受体介导内吞后铁在内皮细胞内释放、转铁蛋白回到血侧、铁单独入脑。作者判定转胞吞确有发生但量上不足以解释实测转运速率，主要通路应是第二条。另给一条发育事实：大鼠血浆到脑的铁转运速率在生后最初几周达峰，随后迅速降到低值。
+边界。 这一条证明“整体转胞吞”这个简单模型在定量上不成立，是 §1.5 讨论腔外释铁的前提。发育曲线来自大鼠，综述是 L4，只引判断不引数字。
+1.4 DMT1 在神经元与室管膜高表达，穿过内皮这一步可能不经过 DMT1
+材料与方法。 Burdo 等 2001 年在 J Neurosci Res 报告[S1855]。用免疫组化与免疫印迹比较正常大鼠与 Belgrade 大鼠脑内二价金属转运体 1（DMT1）与金属转运蛋白 1（MTP1，即膜铁转运蛋白旧名）的分布；Belgrade 大鼠带 DMT1 缺陷，脑铁低于正常。
+结果。 正常大鼠 DMT1 在纹状体、小脑、丘脑神经元、第三脑室室管膜细胞与全脑血管细胞表达最高；MTP1 在皮质锥体神经元强，血管内皮与室管膜不表达。Belgrade 大鼠 DMT1 免疫组化信号普遍下降，免疫印迹看不到下降，作者据此判断该蛋白没有为慢性铁转运缺陷做代偿上调。
+两个方向相反的读法。 室管膜与内皮都有 DMT1，支持“DMT1 参与铁进脑”；Moos 2007 年的综述明确写 DMT1 不参与铁穿过脑毛细血管内皮[S1854]。定位证据与通量模型给出相反判断，本卷并列写出不裁决，并入 §10.3 的未解问题。免疫印迹与免疫组化不一致这一点也提示抗体或半定量本身有偏差。
+1.5 星形胶质缺转铁蛋白受体，靠铜蓝蛋白把铁交给膜铁转运蛋白
+材料与方法。 Jeong 与 David 2003 年在 J Biol Chem 用铜蓝蛋白敲除小鼠纯化的中枢神经系统星形胶质做铁外排实验[S1856]；De Domenico 等 2007 年在 EMBO J 做膜铁转运蛋白的稳定性与泛素化实验[S1857]；Moos 等 2007 年的综述给出腔外释铁模型[S1854]。
+结果。 星形胶质的铁外排需要 GPI 锚定型铜蓝蛋白：缺 GPI 型或分泌型铜蓝蛋白时，膜铁转运蛋白单独不能排铁；两者在细胞表面共定位并物理结合[S1856]。膜铁转运蛋白在缺铜蓝蛋白时被迅速内化降解，用酵母亚铁氧化酶或铁螯合剂移除细胞外亚铁可维持其表面定位，带铁状态的膜铁转运蛋白被泛素连接酶在 K253 位泛素化，K253A 突变使其在缺亚铁氧化酶时仍留在表面[S1857]。综述提出的模型是星形胶质释放柠檬酸与 ATP，在腔外表面把铁从转铁蛋白上夺下，形成低分子量铁复合物在细胞外液循环[S1854]。
+边界。 这一条证明铜蓝蛋白与膜铁转运蛋白是一个耦合单元，铜蓝蛋白缺失通过降低膜铁转运蛋白稳定性造成铁滞留。三篇证据都在小鼠星形胶质与原代细胞，人体只有疾病表型。
+
+〔引用〕S1851、S1852、S1853、S1855、S1854、S1856、S1857
+
+##### 2 铁进入细胞后被铁蛋白锁住，出口被铁调素关掉
+
+铁蛋白外壳由 24 个亚基组成、分 FTH 与 FTL 两型，FTH 带亚铁氧化酶活性；脑内铁主要存在少突胶质里
+
+上一章讲铁怎么进脑，这一章讲它进入细胞之后被谁锁住，以及出口被谁关掉。进出两端合起来才决定细胞内铁的浓度。
+2.1 铁蛋白由 24 个 FTH 与 FTL 亚基组成，脑内的铁主要存在少突胶质里
+结构事实。 铁蛋白是中空储铁蛋白，外壳由 24 个亚基组成，亚基分重链 FTH 与轻链 FTL 两型；FTH 带亚铁氧化酶活性，FTL 只管储铁与稳定。综述另汇总细胞外铁蛋白与外泌体铁蛋白的发现，提出铁蛋白不只在胞内储铁[S1861]。
+细胞归属。 大鼠脑内，含铁蛋白、转铁蛋白与铁的主要细胞类型在全部年龄段都是少突胶质；神经元在各脑区都有颗粒状铁沉积并随年龄更明显，而神经元铁蛋白免疫染色不同步增加；小胶质带铁蛋白与铁，海马最丰富，接近衰老时数量明显增多[S1862]。
+这一节的分工。 亚基组成是全细胞共通的，细胞归属是脑区特异的。少突胶质作为主体储铁细胞这一点归卷三十二，本卷只留这一句。神经元铁蓄积不伴铁蛋白同步上升，说明不稳定铁池与总铁可以脱钩，§8.5 会用到。
+2.2 铁调素在脑内由星形胶质与小胶质产生，神经元不产生
+材料与方法。 Urrutia 等 2013 年在 J Neurochem 报告[S1859]。材料是大鼠脑原代神经元、星形胶质与小胶质三种培养，处理是肿瘤坏死因子 α、白细胞介素 6 与脂多糖，读出是 DMT1、膜铁转运蛋白与铁调素的表达与总铁含量。
+结果。 三种炎性刺激使三种细胞的 DMT1 表达都升高；铁调素只在星形胶质与小胶质被诱导，神经元里检测不到；外源铁调素使三种细胞的膜铁转运蛋白表达都下降。净结果是神经元与小胶质铁蓄积增加，星形胶质不增加。作者称这一组数据首次在脑细胞里建立炎症与铁蓄积的因果联系。
+边界。 这一条证明炎症通过 DMT1 上调与膜铁转运蛋白下调的组合同步抬高铁，且细胞类型之间有分工：产铁调素的是胶质，受影响最大的是神经元与小胶质。三种细胞都是大鼠原代培养，浓度与刺激时长无法换算到人的血浆细胞因子水平。
+2.3 AD 脑的铁调素与膜铁转运蛋白同时降低，与系统性炎症的方向相反
+材料与方法。 Raha 等 2013 年在 Acta Neuropathol Commun 报告[S1858]。材料是人 AD 脑与 APP 转基因小鼠，方法是海马裂解液蛋白定量加组织化学定位。
+结果。 人 AD 海马裂解液里铁调素与膜铁转运蛋白的蛋白量都显著降低。组织化学显示两个蛋白在正常脑广泛分布、在神经元与星形胶质共定位；AD 脑里铁调素表达降低并局限于神经毡、血管与受损神经元。APP 转基因小鼠随病程把铁蛋白轻链堆到斑块核心。作者对膜铁转运蛋白降低的解释是脑缺血、炎症、神经元丢失与衰老叠加，对铁调素降低则说原因不清楚。
+边界。 两个蛋白在 AD 脑里同向下降，与 §2.2 里“炎症抬高铁调素”的方向相反，说明系统性炎症模型不能直接套到 AD 脑。摘要只写显著降低，没有百分比、例数或校正变量，本卷不写降幅。
+2.4 血浆铁调素在 AD 上没有增量价值，在血管性痴呆上有
+材料与方法与结果。 2025 年 Alzheimers Res Ther 的两队列研究测血浆铁调素、p-tau181、淀粉样复合指标与神经丝轻链[S1860]。AD 诊断上，铁调素与神经丝轻链都没有在 p-tau181 加淀粉样复合指标之上提高 AUC；血管性痴呆诊断上两个指标联合的 AUC 显著高于单用神经丝轻链；CADASIL 患者与对照无显著差异。
+边界。 这一条把 §2.3 的组织学发现与临床可用性分开：组织里方向明确，血浆里没有分辨力。阴性诊断结果与阴性机制结果不是同一件事，本卷不据此否定铁调素在 AD 发病中的作用。摘要没给具体 AUC，不写。
+
+〔引用〕S1861、S1862、S1859、S1858、S1860
+
+##### 3 脑铁的区域排序在尸检与影像上一致，年龄与性别各改一部分
+
+尸检铁含量与 1.5T 定量磁化率给出同一套排序：苍白球最高、白质最低；25 个候选协变量里只有 3 类显著
+
+来路与去路说清之后，这一章看铁在脑内各区的排序，以及年龄与性别各改动排序的哪一部分。
+3.1 尸检与 QSM 给出同一套排序，苍白球最高、白质最低
+两套互不依赖的测量。 尸检一侧是 Connor 等 1992 年在三个皮质区做的定量，材料取自正常成年、老年与 AD 三组，测转铁蛋白、铁蛋白与铁三项[S1863]。影像一侧是 Bilgic 等 2012 年的 1.5T 定量磁化率成像，用两种正则化算法与需要两个场强的 FDRI 对照，并以已发表的尸检铁含量做外部效标[S1864]。
+结果。 尸检给出两条分布规律：正常脑白质的转铁蛋白高于灰质；铁蛋白全脑约比转铁蛋白多 10 倍，且与铁一样在灰白质分布均匀[S1863]。QSM 给出与尸检一致的排序，白质最低、苍白球最高，两种算法与 FDRI 三者排序完全一致[S1864]。
+边界。 两套方法的“一致”只在排序上。QSM 的磁敏感度受髓鞘、钙化与其他金属影响，尸检铁含量受取材与死后间隔影响，两套数不能互换。
+3.2 年龄让纹状体磁敏感度线性上升，红核走非线性
+材料与方法。 Persson 等 2015 年在 NeuroImage 报告[S1865]。183 名健康志愿者，年龄 44.7±14.2 岁、范围 20 至 69 岁、女性 49%，1.5T QSM 测八个皮质下核团，用结构方程模型分解年龄与性别。
+结果。 苍白球最高、丘脑最低，与 1958 年的组织学排序一致。年龄与纹状体磁敏感度呈最强的线性上升；红核的非线性年龄趋势最明显，丘脑枕与黑质次之；壳核、丘脑与齿状核几乎没有非线性成分。各核团之间的铁增加彼此相关，作者解释为一个共同的年龄相关过程。
+边界。 横断面设计只能给“同龄人之间的差异”，不能给“同一个人随年龄的变化”。作者在讨论里明确写需要纵向设计才能确定个体内变化速率，本卷不把这条曲线当年增长速率用。
+3.3 女性黑质磁敏感度更低，51 岁以后皮质下总磁敏感度下降
+结果。 同一批 183 人里，校正年龄后女性黑质磁敏感度低于男性；丘脑枕的磁敏感度在男性随年龄线性上升，在女性呈非线性并在中年后趋平；预计已绝经（51 岁以上）的女性皮质下灰质总磁敏感度低于同龄男性与年轻女性[S1865]。
+为什么单列。 把男女合并算均值，会把女性绝经后的下降与男性同期的上升抵消成一条平线。本卷凡引 QSM 数值必注明性别构成，§7 的四项人体研究里有 3 项以女性为主或占多数。摘要只给方向与显著性，绝经与磁敏感度的关系是横断面组间比较。
+3.4 决定因素里只有 BMI 与吸烟显著，血清铁与四个多态性都不显著
+材料与方法。 Pirpamer 等 2016 年在 Neurobiol Aging 报告[S1866]。314 名社区健康人，年龄 38 至 82 岁，3T R2* 映射，FreeSurfer 自动分区，测 25 个候选决定因素。
+结果。 体重指数与 32 个脑区中 15 个的 R2 显著相关，最强在杏仁核、内侧颞叶与海马；年龄与吸烟与深部灰质 R2 相关，吸烟落在基底节。性别、灰质体积、血清铁、以及四个铁代谢相关单核苷酸多态性（rs1800562、rs3811647、rs1799945、rs1049296）与 R2* 都不显著。作者把体重指数的分布描述为以内侧颞叶为中心的类 AD 分布。
+边界。 这一条证明血清铁不能替代脑铁，是反对“抽血查铁推断脑铁”的直接依据。样本 314 人对中等效应量的检验力有限，不能据此判定那四个多态性与脑铁无关。
+3.5 AD 的转铁蛋白一致降低，铁与铁蛋白的变化不一致
+结果。 三个皮质区的尸检定量显示，AD 组转铁蛋白一致降低、白质最明显；铁与铁蛋白的变化方向不一致，有的区域升、有的区域不变[S1863]。作者的解释是转铁蛋白降低意味着铁的动员与利用下降，铁的可利用性下降会加重过氧化损伤。
+与常见叙述的差别。 “AD 脑铁升高”在文献里出现频率很高，这份最早的定量研究给出的恰恰是“铁与铁蛋白变化不一致”。30 年后的大型队列确实报告了铁升高[S1880][S1881]，但落点是下颞叶皮质与特定核团，不是全部皮质区。本卷把两个时代的读数并列，不合并成一句“AD 脑铁升高”。1992 年这篇没有按基因型、斑块负荷或病程分层，样本量与绝对值摘要都没给，只有组间方向。
+
+〔引用〕S1863、S1864、S1865、S1866、S1880、S1881
+
+##### 4 铁死亡的第一个要件是 GPX4-GSH 轴，证据从细胞系走到可诱导敲除小鼠
+
+2026 年 Cell 分析致病错义突变 p.R152H，体系含小鼠时空敲除与神经元特异表达、患者 iPSC 来源皮质神经元与前脑类器官
+
+铁多了之后怎么把细胞弄死，从第一个要件讲起。三个要件缺一个就不构成铁死亡，所以它们必须分开给证据。
+4.1 铁死亡的原始定义只给铁依赖与非凋亡，没给脂质产物的化学身份
+材料与方法。 Dixon 等 2012 年在 Cell 提出这个名字[S0480]。体系是 RAS 转化的成纤维细胞，工具化合物是 erastin，对照是凋亡、坏死与自噬三类已知死亡。
+结果。 erastin 引起的死亡依赖细胞内铁、不依赖其他金属；形态学、生化与遗传三方面都与凋亡、坏死、自噬不同；ferrostatin-1 抑制癌细胞里的这种死亡，也抑制大鼠脑片器官型培养里的谷氨酸诱导死亡。erastin 与谷氨酸都抑制 system x(c)- 的胱氨酸摄取，造成抗氧化防御的缺口。
+定义里没给的部分。 2012 年原文没有给出脂质过氧化产物的化学身份，也没有 GPX4。把“铁依赖的死亡”写成“脂质过氧化已定量”是越界，化学身份要到 §6.2 才补上。
+4.2 RSL3 把 GPX4 从 12 个诱导剂的共同中介里定出来
+材料与方法。 Yang 等 2014 年在 Cell 报告[S1868]。先用靶向代谢组学找 12 个铁死亡诱导剂的共同中介，再用亲和探针加化学蛋白质组学找第二个化合物的直接靶点。
+结果。 一类化合物通过耗竭谷胱甘肽使谷胱甘肽过氧化物酶失活；RSL3 被亲和探针直接拉下 GPX4。RSL3 在 BJeLR 细胞里 2 μM 致死时胞内谷胱甘肽不变，却产生脂质活性氧。GPX4 过表达与敲低分别改变 12 个铁死亡诱导剂的致死率，对 11 个其他机制化合物无影响；177 个癌细胞系敏感性谱里弥漫大 B 细胞淋巴瘤与肾细胞癌最敏感。
+边界。 全文没有给 RSL3 与 GPX4 的结合常数或半数抑制浓度，只有“直接结合”与“抑制过氧化物酶活性”两条定性结论。177 个细胞系全部是癌细胞系，不含神经元。
+4.3 可诱导 Gpx4 敲除小鼠把缺失足以致死做成遗传学证据
+材料与方法。 Angeli 等 2014 年在 Nat Cell Biol 报告[S1869]。工具是他莫昔芬诱导的 CreERT2;Gpx4fl/fl 小鼠，年龄 8 至 10 周、体重 22 至 24 g。
+结果。 Gpx4 缺失引起急性肾衰竭并致死，不依赖 Alox15；铁死亡抑制剂 Liproxstatin-1 显著延长生存，第 9 天的 TUNEL 阳性小管细胞明显减少；100 nM Liproxstatin-1 可保护人原代肾近端小管上皮细胞。作者用同一套体系筛出一批抑制剂，把体外与在体的表型相关性当作筛选加速器。
+边界。 这一条证明 GPX4 缺失在整只动物身上足以造成铁死亡，是铁死亡从工具化合物走向遗传学的转折。肾脏表型不能推给脑，脑里的表现需要神经元特异敲除（见 §4.4）。
+4.4 GPX4 的神经保护靠膜锚定，催化活性只占一半
+材料与方法。 2026 年 Cell 的一项研究分析致病错义突变 GPX4 p.R152H[S1870]，体系包括小鼠时空敲除与神经元特异表达、患者 iPSC 来源皮质神经元、前脑类器官。
+结果。 p.R152H 破坏 GPX4 的膜锚定，催化活性受损不大；小鼠时空敲除 Gpx4 或神经元特异表达 GPX4R152H 都引起皮质与小脑神经元变性，伴进行性神经炎症；患者 iPSC 来源神经元与类器官的铁死亡易感性升高且对铁死亡抑制敏感；蛋白质组学在受累脑里看到类 AD 签名。
+这一条改变了什么。 它把“GPX4 的神经保护等于酶活”拆成酶活与膜定位两件事：催化活性接近正常的突变体仍能引起神经退行，说明 GPX4 必须在膜上才能清除膜上的过氧化物。§8.2 据此不把“蛋白量低”读成“酶活低”。
+4.5 FSP1 与泛醌构成不依赖谷胱甘肽的第二条抑制系统
+两篇同期论文。 Doll 等与 Bersuker 等 2019 年同时在 Nature 发表[S1877][S1878]。Doll 等用表达克隆筛能补偿 GPX4 缺失的基因，Bersuker 等用合成致死 CRISPR 筛选，两条独立路线都指向 AIFM2，重命名为 FSP1。
+结果。 豆蔻酰化把 FSP1 招募到质膜，作为氧化还原酶用 NAD(P)H 还原辅酶 Q10，还原型泛醇在膜上捕获脂质过氧自由基、阻断过氧化物传播；FSP1 表达在数百个癌细胞系里与铁死亡抗性正相关，在肺癌细胞与小鼠移植瘤里介导抗性；药理学抑制 FSP1 与 GPX4 抑制剂强协同[S1877][S1878]。
+为什么单列。 只写 GPX4-GSH 会得到一个错误推论：谷胱甘肽正常就意味着不会铁死亡。两篇同月同刊、互不引用的独立论文是本卷最强的独立重复案例（见 §9.5）。
+
+〔引用〕S0480、S1868、S1869、S1870、S1877、S1878
+
+##### 5 铁死亡的第二个要件是 SLC7A11，方向由表达量决定
+
+erastin 抑制 system xc- 的效价比柳氮磺吡啶强 1000 倍以上；SLC7A11 低、中、高三档同源细胞系把方向钉在表达量上
+
+第二个要件。这个要件的方向不是固定的，由表达量决定，这一点与上一章那个要件不同。
+5.1 erastin 抑制 system xc- 的效价比柳氮磺吡啶强 1000 倍以上
+材料与方法。 Dixon 等 2014 年在 eLife 报告[S1867]。筛选体系是人星形细胞瘤 CCF-STTG1 的谷氨酸释放实验，读出是 system xc- 活性；另用 HT-1080 纤维肉瘤与工程化成纤维细胞做致死实验。
+结果。 某些 erastin 类似物抑制 system xc- 的效价比此前最好的抑制剂柳氮磺吡啶强 1000 倍以上，最强化合物 21 抑制谷氨酸释放的效价低于 5 nM。抑制胱氨酸-谷氨酸交换后出现内质网应激并上调 CHAC1；索拉非尼也抑制 system xc-，同类其他激酶抑制剂不抑制；医院记录与不良事件报告里索拉非尼治疗者的代谢与表型改变与其他激酶抑制剂治疗者不同。
+边界。 这一条证明 system xc- 有一个可被小分子高效占据的位点，占据后走铁死亡。摘要与全文都只写“低于 5 nM”，没有完整剂量-反应曲线，本卷不写半数抑制浓度；索拉非尼那一组是回顾性记录。CHAC1 是内质网应激的共同下游，本卷只把它当靶点占位读数。
+5.2 同一个 786-O 背景里，中度与高度过表达给出相反结局
+材料与方法。 2023 年 Nat Commun 的一项研究构建了 SLC7A11 低、中、高三种表达水平的 786-O 同源细胞系[S1871]，处理是过氧化氢，读出是胱氨酸与二硫化物含量、NADP+/NADPH 比值与死亡。
+结果。 中度过表达在过氧化氢下对细胞有利，高度过表达反而显著增加死亡。机制是高胱氨酸摄取叠加过氧化氢造成胱氨酸与其他二硫化物毒性蓄积、NADPH 耗竭、氧化还原系统崩溃，随后快速死亡，作者把这种死亡标注为“可能是双硫死亡”。同一研究里高度过表达促进肿瘤生长却抑制转移。
+这一条为什么重要。 它把“SLC7A11 是保护因子”改成有条件的：保护还是致死取决于表达量落在哪一档。§9 写双硫死亡时靠这一条把两个概念接上，因为双硫死亡的前提就是 SLC7A11 高表达叠加 NADPH 供应不足。
+5.3 SLC7A11 高表达既是铁死亡的刹车，也是双硫死亡的油门
+两个方向的机制。 正向是胱氨酸进口后还原成半胱氨酸，供谷胱甘肽合成，谷胱甘肽是 GPX4 的辅底物，所以 SLC7A11 高表达压住铁死亡[S1867][S1871]。反向是胱氨酸进口超过细胞还原能力时，二硫化物在胞内蓄积、NADPH 被耗光，肌动蛋白骨架蛋白形成异常二硫键并崩溃，细胞死亡[S1896]。
+两个阈值。 表达量在中低档时正向占优，在高档且还原力不足时反向占优。2024 年的综述把这一对关系写成 SLC7A11 的两面性，并指出两面性由还原当量决定[S1901]。本卷沿用这个表述，把“还原当量不足”具体化为两个可测条件：葡萄糖饥饿与 NADP+/NADPH 比值升高。
+边界。 人脑里 SLC7A11 的表达分布与还原当量都没有在体读数，三类胶质细胞各自的水平也没有人体定量，本卷不写“人脑某类细胞处于高档表达”。
+
+〔引用〕S1867、S1871、S1896、S1901
+
+##### 6 铁死亡的第三个要件是膜脂质过氧化，化学身份在 2017 年才定
+
+单倍体 KBM7 插入突变筛出 9 个参与非凋亡死亡的基因，含 ACSL4 与 LPCAT3；另一化合物 CIL56 的致死依赖从头脂质合成限速酶 ACC1
+
+第三个要件，也是三个里最晚被定性的一个：膜脂质过氧化的化学身份直到 2017 年才定下来。
+6.1 单倍体遗传筛选把 ACSL4 与 LPCAT3 拉进铁死亡通路
+材料与方法与结果。 Dixon 等 2015 年在 ACS Chem Biol 对单倍体 KBM7 细胞做大规模插入突变，再用小分子诱导非凋亡死亡做正选择，筛出 9 个参与非凋亡死亡的基因，其中包括脂肪酸代谢的 ACSL4 与磷脂重塑的 LPCAT3；另一个化合物 CIL56 的致死依赖从头脂质合成的限速酶 ACC1[S1872]。
+为什么单列。 ACSL4 把多不饱和脂肪酸接上辅酶 A，LPCAT3 把脂肪酸装进磷脂，两个酶合起来说明“哪一种脂质”可以被氧化，在此之前铁死亡的下游只有一个笼统说法。摘要没给各基因的富集倍数，本卷不写排序。
+6.2 氧化只发生在磷脂酰乙醇胺的花生四烯酰与肾上腺酰上
+材料与方法。 Kagan 等 2017 年在 Nat Chem Biol 报告[S1875]。方法是定量氧化脂质组学加反向遗传学，材料是 GPX4 受抑的细胞。
+结果。 氧化发生在内质网相关区室，只针对磷脂酰乙醇胺一类磷脂，且只针对花生四烯酰（AA）与肾上腺酰（AdA）两个脂酰基；抑制 ACSL4 阻断 AA 与 AdA 酯化进磷脂酰乙醇胺，是一条特异的抗铁死亡救援路径；脂氧合酶生成双氧化与三氧化的 15-氢过氧-双酰磷脂酰乙醇胺作为死亡信号；维生素 E 抑制脂氧合酶并保护。
+边界。 这一条把铁死亡的脂质过氧化定到化学身份，本卷凡写“脂质过氧化”都以它为定义来源。人脑里发生的是不是同一组分子没有证据，2025 年的综述仍把铁死亡的临床生物标志物写成仍在发现阶段[S1881]。
+6.3 ACSL4 决定膜上长链 ω6 多不饱和脂肪酸的含量
+两条独立路线。 Doll 等 2017 年在 Nat Chem Biol 用全基因组 CRISPR 筛选加抗性细胞系表达谱，两条路线都指向 ACSL4[S1874]；Yuan 等 2016 年在 Biochem Biophys Res Commun 用敏感与抗性细胞系对比加敲低、过表达双向验证[S1873]。
+结果。 Gpx4 与 Acsl4 双敲细胞对铁死亡明显抗性；ACSL4 让细胞膜富含长链 ω6 多不饱和脂肪酸；ACSL4 在基底样乳腺癌细胞系里优先表达并预测其敏感性；噻唑烷二酮类药理学抑制 ACSL4 减轻小鼠铁死亡模型的组织损伤[S1874]。铁死亡敏感细胞（HepG2、HL60）ACSL4 表达高、抗性细胞（LNCaP、K562）低，ACSL1、ACSL3、ACSL5、ACSL6 与敏感性不相关；ACSL4 通过产生 5-羟基二十碳四烯酸起作用，zileuton 抑制这条通路[S1873]。
+这一节的分量。 三篇论文、两种筛选方法、四个细胞系把“脂质组成决定易感”从相关性推到可操作：改 ACSL4 就能改敏感性。三篇全部在细胞系与小鼠，没有人体组织定量。
+6.4 线粒体的必要性取决于上游入口，胱氨酸剥夺需要而 GPX4 抑制不需要
+材料与方法与结果。 Gao 等 2019 年在 Mol Cell 把铁死亡按诱导方式分成胱氨酸剥夺与 GPX4 抑制两类[S1876]。胱氨酸剥夺引起线粒体膜电位超极化与脂质过氧化物蓄积，抑制三羧酸循环或电子传递链可减轻死亡；GPX4 抑制引起的铁死亡不需要这条线粒体通路；阻断谷氨酰胺分解有同样保护作用，补下游三羧酸中间产物可逆转；延胡索酸水合酶功能缺失使细胞抗胱氨酸剥夺性铁死亡。
+为什么要写。 铁死亡至少两个入口，对线粒体的依赖不同。§8 判读人体组织标志物时用这一条说明“GPX4 低”与“线粒体受损”可以彼此独立。线粒体代谢本身归卷三十一。
+6.5 芬顿反应在现有摘要里没有位置与速率的定量
+检索到的东西。 两篇原始论文都把铁写成必要条件：2012 年的定义写死亡依赖细胞内铁而不依赖其他金属[S0480]；2017 年的脂质组学把氧化产物定到磷脂酰乙醇胺上[S1875]。细胞内的不稳定铁池由铁蛋白经铁蛋白自噬释放，2026 年一篇多系统萎缩研究给出这条链的一个实例：α-突触核蛋白稳定 NCOA4，促使 FTH1 在溶酶体降解，随后亚铁蓄积[S1895]。
+没检索到的东西。 本卷 61 条来源里没有一条给出芬顿反应的速率常数、胞内亚铁浓度或羟基自由基的定量。亚铁与过氧化氢反应生成羟基自由基这条化学没有争议，它在哪个区室发生、速率是否足以解释膜脂氧化的量，取不到原始测量。本卷凡写“铁依赖的脂质过氧化”都不写“芬顿反应驱动”。
+
+〔引用〕S1872、S1875、S1881、S1874、S1873、S1876、S0480、S1895
+
+##### 7 人脑里的铁升高有影像与尸检两套证据，两套都不等于铁死亡
+
+421 人多回波 QSM 明写皮质铁量不足以被这一版 QSM 可靠检出；淀粉样阳性 45 人里海马 QSM 越高情景记忆下降越快（β=−0.169，P=9.2×10⁻⁷）
+
+三个要件的证据主要来自细胞与动物，这一章回到人脑，看影像与尸检两套证据各能说到哪一步。
+7.1 皮质铁在 QSM 上测不出来，能测的是深部灰质核团
+材料与方法。 2021 年 NeuroImage 的一项研究来自 Mayo 临床老化研究，421 人，234 名男性，中位年龄 70 岁、范围 34 至 97 岁，其中认知正常 296 人、轻度认知障碍 69 人、遗忘型痴呆 56 人；每人做多回波梯度回波成像、PiB 淀粉样 PET 与 Tauvid tau PET[S1885]。
+结果。 深部与低位灰质核团（苍白球、壳核、黑质、底丘脑核）的磁敏感度随年龄与认知损害升高：年龄每增 10 岁，β 为 0.0017 至 0.0053 ppm；短精神状态测验每降 5 分，β 为 0.0021 至 0.0058 ppm。皮质效应更小，年龄关联多为负。苍白球与壳核的磁敏感度与淀粉样 PET 的 SUVR 正相关。作者明确写：铁虽在斑块与神经退行中出现，量不足以被这一版 QSM 在皮质可靠检出。
+两个结论都成立。 同一作者组一边报告 AD 皮质铁升高、一边报告 QSM 在皮质测不到，因为前者用尸检铁含量、后者用磁敏感度；QSM 阴性不能读成“AD 脑铁不升高”。
+7.2 海马磁敏感度预测淀粉样阳性者的认知下降速度
+材料与方法。 AIBL 队列 117 人基线做 QSM 与淀粉样 PET，其中 100 人每 18 个月随访认知、最长 6 年[S1882]。
+结果。 淀粉样病理阳性的 45 人里，海马 QSM 越高，情景记忆下降越快（β=-0.169，标准误 0.034，P=9.2×10⁻⁷），执行功能（β=-0.139）与注意力（β=-0.074）同向；语言复合分的下降由颞叶（β=-0.104）与额叶（β=-0.154）磁敏感度预测。淀粉样阴性者里没有这组关系。另一项 150 名认知正常者的研究给出同一方向：海马铁与全局认知复合分负相关（β=-0.24），且独立于淀粉样[S1886]。
+边界。 这一条证明铁与淀粉样叠加时对认知有超额影响，且这个影响可以在体测。铁是原因没有证明：QSM 升高可能来自铁，也可能来自髓鞘丢失或组织萎缩。
+7.3 铁与斑块的共定位是局部的，全皮质负荷与认知无关
+两项影像研究。 一项用 7T QSM 加 11C-PiB PET，在 APOE-ε4 携带者与轻度认知障碍者里找铁与淀粉样的空间关系[S1883]；另一项用 116 名健康老年人的 QSM 与 18F-Flutemetamol PET，在同一次扫描里做体素级相关[S1884]。
+结果。 第一项里，ε4 携带的认知正常者皮质淀粉样负荷更高；轻度认知障碍组里铁与淀粉样负荷相关（校正 R²=0.80，P<0.001），铁还与功能耦合改变相关[S1883]。第二项里，额叶与颞叶两个双侧簇出现磁敏感度与淀粉样 SUVR 的显著相关，这两个簇里局部淀粉样与认知复合分相关，而全皮质淀粉样负荷与认知无关[S1884]。
+读法。 两项都把局部共定位与全局负荷分开，这是本卷要求 QSM 读数必须带脑区的原因。两项都没测脂质过氧化，共定位只能说明铁与斑块在同一个体素里。
+7.4 正常范围内的脑铁与认知下降速率相关，与蛋白病变只弱相关
+材料与方法。 记忆与老化项目 209 例尸检，测下颞叶皮质铁含量，配生前 12 年的认知轨迹[S1880]；另一项大型尸检队列把正常范围内的脑铁与生前病程进展速率放在一起[S1881]。
+结果。 下颞叶皮质铁只在“生前临床诊断 AD、死后病理确认”的亚组升高（β=9.7，标准误 2.6，P=3.0×10⁻⁴）；铁与蛋白病变程度只弱相关，与认知下降速率强相关（全局认知 β=-0.040，标准误 0.005，P=1.6×10⁻¹⁴）[S1880]。大型队列方向一致：正常范围内的脑铁与有蛋白病变基础者的病程加速相关，作者据此提出铁是独立于 tau 与淀粉样的下游效应物[S1881]。
+作者自己写的边界。 2021 年那篇列出三个缺口：铁死亡的临床生物标志物仍在发现阶段；家族性 AD 基因未见影响铁死亡；这条假说最终要靠抗铁死亡或降铁药物的临床试验检验[S1881]。2025 年这篇试验做完了，结果是反向的（见 §8.4）。
+7.5 铁蓄积集中在小胶质的一个亚群，不在全部脑细胞
+材料与方法。 2021 年 Acta Neuropathol Commun 的一项研究用人 AD 脑组织做组织学、多重免疫荧光，并自建小胶质分割与定量流程[S1888]。
+结果。 人 AD 脑里存在一个铁蛋白轻链高表达、Iba1 高、TMEM119 与 P2RY12 低的小胶质亚群，形态呈营养不良；这类 FTL 与 Iba1 双阳性细胞是斑块浸润的主要小胶质；高淀粉样与高 tau 负荷患者里该亚群增多。同一张 5 微米海马 CA1 切片上，激光烧蚀 ICP-MS 测得 AD 供体铁高于对照而膜铁转运蛋白两组相近[S1887]。
+边界。 这一条证明铁蓄积是细胞类型特异的，解释了为什么全脑铁含量与病理严重度只弱相关。这批细胞有没有发生铁死亡没有证明：全文没测脂质过氧化产物，也没测死亡标志。
+
+〔引用〕S1885、S1882、S1886、S1883、S1884、S1880、S1881、S1888、S1887
+
+##### 8 铁死亡在人脑组织里的证据链断在脂质过氧化这一环
+
+AD 脑只有 4-HNE 与硫代巴比妥酸反应物两个指标升高，两个都不专属铁死亡；有化学身份的氧化磷脂定量为零
+
+第七章给出的只是铁升高。这一章接着问：人脑组织里有没有铁死亡的证据，如果有，链断在哪一环。
+8.1 4-HNE 与硫代巴比妥酸反应物在 AD 脑升高，两个指标都不专属铁死亡
+材料与方法。 Ansari 与 Scheff 2010 年在 J Neuropathol Exp Neurol 报告[S1889]。尸检额叶皮质分四组：认知正常 10 例、轻度认知障碍 8 例、轻中度 AD 4 例、晚期 AD 9 例；每个样本取线粒体后上清、非突触线粒体与突触体三个组分。
+结果。 三个组分的氧化标志都随病情升高，突触体组分变化最大；线粒体与突触体的谷胱甘肽、谷胱甘肽过氧化物酶、谷胱甘肽-S-转移酶与超氧化物歧化酶显著下降；氧化标志与简易精神状态检查分数显著相关。测的氧化标志是硫代巴比妥酸反应物、蛋白羰基、3-硝基酪氨酸、4-羟基壬烯醛与丙烯醛。
+能支持到哪一步。 支持“AD 脑的脂质过氧化负荷随病程升高，且与认知评分同向”，不能支持“这是铁死亡”：4-羟基壬烯醛是多种脂质氧化的共同产物，硫代巴比妥酸反应物更宽，测的是所有能与硫代巴比妥酸反应的醛类。两个指标在铁死亡文献里只当伴随现象。
+8.2 GPX4 降低与 TFR1 升高在 PD 黑质同时出现，AD 里没有同等级证据
+材料与方法。 2026 年 Ann Neurol 的一项研究报告 47 例 PD 与健康对照的黑质尸检[S1892]，测凋亡、坏死性凋亡与铁死亡三条通路的标志物，并与 Lewy 病理、多巴胺能神经元丢失和 Braak 分期做关联。
+结果。 多巴胺能神经元平均丢失 54%，与 Braak 分期强相关；凋亡标志 cleaved caspase 3 与 8 缺失；坏死性凋亡的 pRIPK3 在晚期显著升高，pMLKL 无差异；铁死亡方向更明显，转铁蛋白受体 1 蛋白显著升高、GPX4 的 RNA 与蛋白显著降低，晚期最突出。作者提出二次打击模型：早期突触核蛋白病变，晚期由神经黑色素与铁构成的正反馈放大。
+为什么用 PD 而不是 AD 来说明这条链。 本卷检索到的 AD 尸检研究里没有一项同时给出这两个方向的蛋白读数，PD 这一篇给出了，47 例，是本卷唯一在人体尸检上把铁死亡两个要件放在同一张表上的研究。疾病不同，结论不能搬，能搬的只有方法学。
+8.3 白质退化小胶质有脂质过氧化损伤与铁死亡基因签名
+材料与方法与结果。 2023 年 Ann Neurol 的一项研究用免疫荧光与基因表达分析衰老人脑白质损伤区的退化小胶质，并与灰质神经退行背景比较[S1890]。退化小胶质蓄积髓鞘碎片、选择性富集铁蛋白轻链、蓄积 PLIN2 标记的脂滴；这批细胞显示脂质过氧化损伤，TOM20 与磷酸化 H2A.X 升高；一组铁介导脂质代谢异常与氧化应激的铁死亡相关基因在白质损伤区相对灰质优先表达。人 iPSC 来源小胶质在三培养体系里也显示铁超载后发生铁死亡，转录状态与 PD 尸检小胶质签名重叠[S1891]。
+比 §8.1 强在哪。 它把细胞类型、脂滴、脂质过氧化损伤与基因签名四层放在同一批组织上，指向性更明确。仍缺两样：脂质过氧化产物的化学定量，以及抑制铁死亡能否挽救。作者写铁死亡是 AD 与血管性痴呆白质损伤的主要机制，这个“主要”没有剂量-反应数据支撑。
+8.4 去铁酮把脑铁降下来，认知下降反而更快
+材料与方法。 2025 年 JAMA Neurol 的 2 期随机双盲安慰剂对照试验[S1893]。9 个澳洲中心，2018 年 8 月 2 日至 2023 年 4 月 1 日，筛查 167 例、入组 81 例（去铁酮 53、安慰剂 28），条件是 54 岁以上、淀粉样确认的轻度认知障碍或早期 AD、简易精神状态检查 20 分以上；干预是去铁酮 15 mg/kg 每日 2 次口服 12 个月。
+结果。 意向性分析里去铁酮组在主要终点认知 composite 上下降更快：交互 β=-0.50（95%CI -0.80 至 -0.20），去铁酮组 z 分变化 -0.80，安慰剂组 -0.30。靶点结合成立：海马 QSM 去铁酮组下降 0.36 ppb（95%CI -0.76 至 0.04），安慰剂组上升 0.32 ppb，交互 β=-0.68（95%CI -1.27 至 -0.09）。海马体积丢失两组无差异，探索性分析里额叶体积丢失在去铁酮组增加。中性粒细胞减少 4 例（7.5%），高于同类研究的 1.6% 至 4.4%。
+推翻了什么、没推翻什么。 推翻了“降脑铁对早期 AD 有益”这个方向性假设，作者自己的结论是用去铁酮降铁对 AD 患者有害。没有推翻“铁与认知下降相关”，相关性研究与干预研究回答的是两个问题。§10.2 把“降铁能延缓 AD”列为禁语，依据就是这一条。
+8.5 铁升高到铁死亡发生之间缺三个环节
+第一个环节：脂质过氧化产物的直接定量。 要的是一组有化学身份的氧化磷脂，参照 §6.2 的 15-氢过氧-双酰磷脂酰乙醇胺。人 AD 脑里没有取到这类定量，只有 4-羟基壬烯醛与硫代巴比妥酸反应物[S1889]。
+第二个环节：产物与细胞死亡的时序。 要证明氧化产物出现在死亡之前。本次检索到的人体研究全部是单一时间点尸检，死亡之后的变化与死前混在一起。
+第三个环节：抑制铁死亡能否挽救。 要在人体或至少在人源组织上证明抑制铁死亡改变结局。现有的挽救证据全部来自细胞与小鼠[S1869][S1875]，人体一侧只有一个降铁试验，且方向相反[S1893]。
+三个环节缺两个半。 第一个在人脑上完全缺，第二个缺时序，第三个只有反方向的间接证据。本卷因此把“AD 脑发生铁死亡”定为假说[S1894]。
+
+〔引用〕S1889、S1892、S1890、S1891、S1893、S1869、S1875、S1894
+
+##### 9 双硫死亡与铜死亡：两个 2022 年后概念各自的原始体系与重复次数
+
+双硫死亡 2023 年提出、4 个团队在 4 个细胞谱系复制、人体组织证据为零；铜死亡 2022 年提出、3 个团队复制、人体证据只有 208 例肿瘤标本的相关性染色
+
+这一章的两个概念都是 2020 年以后提出的，摘要往往只给结论不给方法，所以本节的条件、读数与救援谱一律取自 PMC 全文，取不到全文的一律标明。
+9.1 双硫死亡的原始体系是 SLC7A11 高表达细胞加葡萄糖饥饿
+提出年份与出处。 2023 年 Nat Cell Biol 25(3):404-414，Liu 等[S1896]，全文核到 Results 与 Methods 两节。
+原始体系。 细胞是 UMRC6 肾细胞癌与过表达 SLC7A11 的 786-O，另用 A549 与 H460；处理是换成无糖培养基，时长分别 3 小时、4 小时与 9 小时。读出分四层：死亡比例、胞内二硫化物与 NADP+/NADPH 比值、非还原胶上肌动蛋白骨架蛋白的迁移漂移、鬼笔环肽染色的 F-肌动蛋白形态。
+关键实验。 化学蛋白质组学找到 17 个以上形成异常二硫键的肌动蛋白骨架蛋白（FLNA/B、MYH9、TLN1、ACTB），90 条含半胱氨酸肽段的二硫键在葡萄糖饥饿后增加 1.5 倍以上。全基因组 CRISPR 筛用 TKOv3 文库（18,049 个基因、71,090 条 gRNA），NCKAP1 缺失减轻死亡、Rac 激活加重死亡。GLUT1 抑制剂 BAY-876 可复制出同一死亡。
+救援谱是定义的硬核。 ferrostatin-1、去铁胺、Z-VAD、necrostatin-1 与 2、氯喹全都不救；ACSL4 缺失不救；BAX 与 BAK 双缺失不救。只有阻断二硫蓄积或去掉胱氨酸的处理能救。这一组阴性对照把双硫死亡与铁死亡、凋亡、坏死性凋亡、自噬四类分开。
+9.2 双硫死亡已被 4 个团队在 4 个细胞谱系里复制，仍无人体组织证据
+四个独立团队。 骨代谢一侧是 2023 年 Redox Biol 的破骨前体研究[S1897]，中枢神经肿瘤一侧是 2025 年 Cell Death Differ 的胶质母细胞瘤研究[S1898]，免疫细胞一侧是 2025 年 Nat Cell Biol 的 CD8+ T 细胞研究[S1899]，材料一侧是 2024 年 Nat Commun 的金属间化合物研究[S1900]。
+复制到什么程度。 三篇复现了救援谱：二硫化物还原剂能救，铁死亡抑制剂、活性氧清除剂、凋亡与坏死性凋亡抑制剂都不能救[S1897][S1898]；两篇复现了 NCKAP1 与 Rac 的方向[S1897][S1898]。一篇把上游换成 TXNRD1 抑制，说明 NADPH 供应可以被别的机制掐断[S1897]；另一篇换成 LDHB 抑制 G6PD，同样造成 NADPH 耗竭[S1899]。在体证据有两处：卵巢切除小鼠的骨丢失[S1897]与小鼠原位胶质母细胞瘤[S1898]。
+一处例外。 2023 年 Nat Commun 那篇 SLC7A11 表达水平的研究[S1871]与原始论文作者高度重叠，本卷不算它作独立重复。
+人体证据：没有。 本卷 61 条来源里没有一条在人脑、人血或人组织上直接测到双硫死亡的标志物；CD8+ T 细胞那一篇的样本是肿瘤浸润 T 细胞，仍是离体细胞[S1899]。
+9.3 铜死亡的原始体系是铜离子载体加依赖线粒体呼吸的细胞
+提出年份与出处。 机制论文是 2022 年 Science 375(6586):1254-1261，Tsvetkov 等[S1902]；术语本身来自同年 Cell Research 的一篇 Research Highlight[S1908]。全文核对时发现一个细节：Science 正文里“cuproptosis”这个词只出现在文末参考文献的题名中，正文没有使用它。
+原始体系。 铜离子载体是 elesclomol，与铜按 1:1 配比；40 nM 脉冲 2 小时使胞内铜升高 15 至 60 倍，细胞在 24 小时后死亡。敏感性由代谢方式决定：靠线粒体呼吸的细胞比走糖酵解的细胞敏感近 1000 倍，用半乳糖替代葡萄糖即可复现这一差距。
+关键实验。 全基因组 CRISPR/Cas9 在 OVISE 细胞里用两种结构不同的铜载体（elesclomol-Cu 与二乙基二硫代氨基甲酸铜）取交集，命中 FDX1 与硫辛酸通路；FDX1 或 LIAS 缺失赋予抗性。铜直接结合脂酰化的 DLAT 并促其寡聚，随后铁硫簇蛋白丢失、Hsp70 升高。被脂酰化的蛋白只有四个：DLAT、DLST、DBT 与 GCSH。
+最容易被误引的一条。 论文做了 208 例人肿瘤标本的免疫组化，FDX1 与脂酰化蛋白高度相关（P<0.0001）。这是两个蛋白的表达相关，不是这些肿瘤里发生了铜死亡，全文没有一例人体组织证据。
+9.4 铜死亡已被复制到肝癌、胃癌与心肌，人体证据只有相关性染色
+三个独立团队。 肝癌是 2023 年 J Exp Clin Cancer Res 的原发肝癌研究[S1903]，胃癌是 2023 年 Nat Commun 的 METTL16 乳酸化研究[S1904]，心肌是 2023 年 Int J Mol Sci 的糖尿病心肌病研究[S1905]。
+复制与扩展。 三篇都以 elesclomol-Cu 为诱导工具、以 FDX1 为枢纽。肝癌那篇把铜死亡与铁死亡接起来：索拉非尼与 erastin 抑制 FDX1 降解以提高脂酰化、抑制胱氨酸进口以降低谷胱甘肽，两者共同放大铜死亡[S1903]。胃癌那篇把上游扩到表观转录修饰：METTL16 在 K229 位乳酸化后经 m6A 修饰抬高 FDX1 mRNA[S1904]。心肌那篇把死亡扩到心脏，给出只被四硫钼酸盐救回的救援谱[S1905]。
+人体证据的现状。 三篇都有在体小鼠模型，都没有人体组织，铜死亡的人体证据停在 208 例相关性染色这一层。2025 年的两篇综述把铜死亡在 AD、PD 里的角色写成治疗潜力[S1906][S1907]，没有一篇给出人脑组织的铜死亡证据。
+9.5 双硫死亡与铜死亡都还不能写成教科书定论
+| 概念 | 提出年份 | 原始体系 | 独立重复团队 | 人体组织证据 |
+| 铁死亡 | 2012 | RAS 转化成纤维细胞加 erastin[S0480] | 十余个，2014 年 GPX4 与 2019 年 FSP1 两篇同期 Nature 是最强的独立重复[S1868][S1877][S1878] | 只有间接标志物，无直接脂质过氧化定量 |
+| 铜死亡 | 2022 | elesclomol-Cu 加依赖线粒体呼吸的人细胞系[S1902] | 3 个[S1903][S1904][S1905] | 208 例肿瘤标本的相关性染色[S1902] |
+| 双硫死亡 | 2023 | SLC7A11 高表达细胞加葡萄糖饥饿[S1896] | 4 个[S1897][S1898][S1899][S1900] | 无 |
+三个概念不能并列的三个理由。 第一，重复次数差一个量级：铁死亡十余个团队、跨 12 年，铜死亡 3 个、跨 1 年，双硫死亡 4 个、跨 2 年。第二，铁死亡的原始体系后来被完全不同的诱导方式反复触达，铜死亡与双硫死亡仍高度依赖同一个工具化合物。第三，铁死亡有间接人体标志物，铜死亡只有相关性染色，双硫死亡为零。
+
+〔引用〕S1896、S1897、S1898、S1899、S1900、S1871、S1902、S1908、S1903、S1904、S1905、S1906、S1907、S0480、S1868、S1877、S1878
+
+##### 10 收尾：能对外说的、不许说的话、还空着的地方
+
+6 条可以说、5 条禁语、6 个还空着的问题；芬顿反应一节只有「没检索到」，没有速率也没有区室定位
+
+10.1 可以说的话（每条带数字）
+第一条。 正常人脑的铁在苍白球最高、白质最低；尸检铁含量与 1.5T 定量磁化率成像给出同一套脑区排序[S1863][S1864]。
+第 2 条。 人血脑屏障转铁蛋白受体的解离常数是 5.6±1.4 nmol/L，最大结合量 8.0±1.5 ng/mg 蛋白，材料是分离的人脑毛细血管[S1852]。
+第 3 条。 脑脊液铁蛋白基线值预测轻度认知障碍向 AD 转化，ADNI 队列 302 人、随访 7 年，认知正常 91 人、轻度认知障碍 144 人、AD 67 人[S1879]。
+第 4 条。 去铁酮 15 mg/kg 每日 2 次用 12 个月，海马 QSM 下降 0.36 ppb、安慰剂上升 0.32 ppb，认知下降更快（交互 β=-0.50，95%CI -0.80 至 -0.20），81 例随机分组[S1893]。
+第 5 条。 双硫死亡提出于 2023 年，原始体系是 SLC7A11 高表达细胞加葡萄糖饥饿，救援谱排除铁死亡、凋亡、坏死性凋亡与自噬；4 个独立团队在 4 个细胞谱系里复制，人体组织证据为零[S1896][S1897][S1898][S1899][S1900]。
+第 6 条。 铜死亡提出于 2022 年，原始体系是 elesclomol 与铜 1:1、40 nM 脉冲 2 小时，依赖线粒体呼吸的细胞比糖酵解细胞敏感近 1000 倍；3 个独立团队复制，人体证据只有 208 例肿瘤标本的相关性染色[S1902][S1903][S1904][S1905]。
+10.2 禁语（每条给一句不能说它的理由）
+禁语 1：“AD 脑发生了铁死亡”。 人 AD 脑里取到的只有 4-羟基壬烯醛与硫代巴比妥酸反应物，两个指标不专属铁死亡，有化学身份的氧化磷脂定量为零。
+禁语 2：“QSM 升高说明脑铁升高，也说明铁死亡”。 QSM 测的是组织磁敏感度，同一作者组在 421 人里明确写皮质铁量不足以被这一版 QSM 可靠检出[S1885]，磁敏感度还受髓鞘与钙化影响。
+禁语 3：“降铁能延缓 AD”。 唯一的随机对照试验给出反方向结果，去铁酮组认知下降更快、额叶体积丢失更多[S1893]。
+禁语 4：“铜死亡在 AD 脑里被证实”。 铜死亡的人体证据停在 208 例肿瘤标本的蛋白表达相关性[S1902]，2025 年的两篇综述把 AD 里的角色写成治疗潜力，没有一篇给出人脑组织证据[S1906][S1907]。
+禁语 5：“双硫死亡是一条新的通用死亡通路”。 双硫死亡只在 SLC7A11 高表达叠加还原当量不足时被触发，四个复制团队用的都是这一组前提，人体组织证据为零[S1896][S1897]。
+10.3 还空着的问题
+第一个。 已知 AD 脑下颞叶皮质铁含量与认知下降速率强相关（β=-0.040，P=1.6×10⁻¹⁴），不知道这个关联由哪一类细胞的铁贡献[S1880][S1888]。
+第 2 个。 已知铁死亡在体外需要铁依赖的脂质过氧化，不知道人脑里亚铁浓度与羟基自由基生成速率，本卷 60 条来源没有一条给出这两个量。
+第 3 个。 已知 DMT1 在脑血管内皮与室管膜表达，不知道铁穿过内皮那一步是否经过 DMT1，定位证据[S1855]与转运模型[S1854]给出相反判断。
+第 4 个。 已知脑脊液铁蛋白预测转化，不知道铁蛋白从哪类细胞分泌进脑脊液，也不知道它的浓度与脑组织铁含量的换算关系[S1879]。
+第 5 个。 已知双硫死亡在体外由 NADPH 耗竭触发，不知道人脑里有没有细胞同时满足 SLC7A11 高表达与还原当量不足这两个前提。
+第 6 个。 已知铜死亡依赖脂酰化的三羧酸循环蛋白，不知道人脑各细胞类型的脂酰化水平，也不知道正常脑内铜浓度距阈值多远[S1902][S1906]。
+10.4 接缝清单：与相邻各卷相接的位置
+接卷二十五 §9.2。 铜腙模型里 40 Hz 声光刺激减轻脱髓鞘、促进少突胶质生成、减弱铁死亡这一组结果归卷二十五，本卷只在 §0 与本节各提一次，引 [S1072]。
+接卷三十二。 少突胶质作为脑内主要储铁细胞这一条归卷三十二的细胞生物学部分；本卷 §2.1 只写一次细胞归属，髓鞘结构、g-ratio 与髓鞘水分数全部不写。
+接卷三十一。 线粒体呼吸链、三羧酸循环与乳酸穿梭归卷三十一；本卷 §6.4 只写哪一种铁死亡需要线粒体这一条边界。
+接卷二十九与卷十三。 APOE 的脂质代谢归卷二十九、风险基因通路归卷十三；本卷只保留 apoE 抑制铁蛋白自噬这一条机制与其在 608 例尸检里的交互[S0585]。
+接卷九与卷十五。 斑块与缠结的病理分级归卷九，小胶质激活表型归卷十五与卷二续；本卷 §7.5 只写铁蓄积落在哪个亚群，QSM 的场强差异已在 §3.1 说明。
+10.5 这一卷没有做完的事
+第一，14 条读到全文，另外 47 条只有摘要。 全文优先给了两个 2020 年后概念（双硫死亡 3 条、铜死亡 4 条）、GPX4 与 SLC7A11 的原始研究（4 条）、去铁酮试验与脑脊液铁蛋白（2 条）。人体影像那 6 条一条全文都没取到，多数是订阅刊。
+第二，芬顿反应这一节是缺口不是结论。 §6.5 只有没检索到，没有速率、没有区室定位，读者不能从中得到任何定量。
+第三，人体铁死亡标志物只覆盖 AD 与 PD。 多系统萎缩那一条[S1895]是顺带取到的，肌萎缩侧索硬化、亨廷顿与额颞叶痴呆都没有检索。
+第四，检索工具的一次降级。 Europe PMC 的 fullTextXML 接口本轮对全部 PMC 编号返回 500，全文改走 NCBI efetch 取 PMC XML 后自行剥标签。这条退路取到的文本不含表格，凡“表 1 给出”这类数字本卷一律没写。
+第五，任务单与实测有两处不符，本卷按实测写。 任务单记铁 66 次、铁蛋白 8 次，本次复算为 78 次与 13 次；任务单记铁死亡的唯一条标题在卷三十二 §10.2，实际在卷二十五 §9.2。两处差异写进 §0.1 与本节。
+<!-- REFS_AUTO -->
+
+〔引用〕S1863、S1864、S1852、S1879、S1893、S1896、S1897、S1898、S1899、S1900、S1902、S1903、S1904、S1905、S1885、S1906、S1907、S1880、S1888、S1855、S1854、S1072、S0585、S1895
+
+## 本卷参考文献
+
+[S0480] DIXON SJ, LEMBERG KM, LAMPRECHT MR, et al. Ferroptosis: an iron-dependent form of nonapoptotic cell death[J]. Cell, 2012, 149(5): 1060-1072. https://doi.org/10.1016/j.cell.2012.03.042
+[S0585] BELAIDI AA, MASALDAN S, SOUTHON A, et al. Apolipoprotein E potently inhibits ferroptosis by blocking ferritinophagy[J]. Mol Psychiatry, 2024, 29(2): 211-220. https://pubmed.ncbi.nlm.nih.gov/35484240/
+[S1072] RODRIGUES-AMORIM D, BOZZELLI PL, KIM T, et al. Multisensory gamma stimulation mitigates the effects of demyelination induced by cuprizone in male mice[J]. Nature communications, 2024, 15(1): 6744. https://doi.org/10.1038/s41467-024-51003-7
+[S1851] JEFFERIES WA, BRANDON MR, HUNT SV, et al. Transferrin receptor on endothelium of brain capillaries[J]. Nature, 1984, 312(5990): 162-163. https://pubmed.ncbi.nlm.nih.gov/6095085/
+[S1852] PARDRIDGE WM, EISENBERG J, YANG J. Human blood-brain barrier transferrin receptor[J]. Metabolism, 1987, 36(9): 892-895. https://pubmed.ncbi.nlm.nih.gov/3306281/
+[S1853] MOOS T, MORGAN EH. Transferrin and transferrin receptor function in brain barrier systems[J]. Cell Mol Neurobiol, 2000, 20(1): 77-95. https://pubmed.ncbi.nlm.nih.gov/10690503/
+[S1854] MOOS T, ROSENGREN NIELSEN T, SKJØRRINGE T, et al. Iron trafficking inside the brain[J]. J Neurochem, 2007, 103(5): 1730-1740. https://pubmed.ncbi.nlm.nih.gov/17953660/
+[S1855] BURDO JR, MENZIES SL, SIMPSON IA, et al. Distribution of divalent metal transporter 1 and metal transport protein 1 in the normal and Belgrade rat[J]. J Neurosci Res, 2001, 66(6): 1198-1207. https://pubmed.ncbi.nlm.nih.gov/11746453/
+[S1856] JEONG SY, DAVID S. Glycosylphosphatidylinositol-anchored ceruloplasmin is required for iron efflux from cells in the central nervous system[J]. J Biol Chem, 2003, 278(29): 27144-27148. https://pubmed.ncbi.nlm.nih.gov/12743117/
+[S1857] DE DOMENICO I, WARD DM, DI PATTI MC, et al. Ferroxidase activity is required for the stability of cell surface ferroportin in cells expressing GPI-ceruloplasmin[J]. EMBO J, 2007, 26(12): 2823-2831. https://pubmed.ncbi.nlm.nih.gov/17541408/
+[S1858] RAHA AA, VAISHNAV RA, FRIEDLAND RP, et al. The systemic iron-regulatory proteins hepcidin and ferroportin are reduced in the brain in Alzheimer's disease[J]. Acta Neuropathol Commun, 2013, 1: 55. https://pubmed.ncbi.nlm.nih.gov/24252754/
+[S1859] URRUTIA P, AGUIRRE P, ESPARZA A, et al. Inflammation alters the expression of DMT1, FPN1 and hepcidin, and it causes iron accumulation in central nervous system cells[J]. J Neurochem, 2013, 126(4): 541-549. https://pubmed.ncbi.nlm.nih.gov/23506423/
+[S1860] DELABY C, ALCOLEA D, BUSTO G, et al. Plasma Hepcidin as a potential informative biomarker of Alzheimer disease and vascular dementia[J]. Alzheimers Res Ther, 2025, 17(1): 42. https://pubmed.ncbi.nlm.nih.gov/39948603/
+[S1861] ZHANG N, YU X, XIE J, et al. New Insights into the Role of Ferritin in Iron Homeostasis and Neurodegenerative Diseases[J]. Mol Neurobiol, 2021, 58(6): 2812-2823. https://pubmed.ncbi.nlm.nih.gov/33507490/
+[S1862] BENKOVIC SA, CONNOR JR. Ferritin, transferrin, and iron in selected regions of the adult and aged rat brain[J]. J Comp Neurol, 1993, 338(1): 97-113. https://pubmed.ncbi.nlm.nih.gov/8300902/
+[S1863] CONNOR JR, SNYDER BS, BEARD JL, et al. Regional distribution of iron and iron-regulatory proteins in the brain in aging and Alzheimer's disease[J]. J Neurosci Res, 1992, 31(2): 327-335. https://pubmed.ncbi.nlm.nih.gov/1573683/
+[S1864] BILGIC B, PFEFFERBAUM A, ROHLFING T, et al. MRI estimates of brain iron concentration in normal aging using quantitative susceptibility mapping[J]. Neuroimage, 2012, 59(3): 2625-2635. https://pubmed.ncbi.nlm.nih.gov/21925274/
+[S1865] PERSSON N, WU J, ZHANG Q, et al. Age and sex related differences in subcortical brain iron concentrations among healthy adults[J]. Neuroimage, 2015, 122: 385-398. https://pubmed.ncbi.nlm.nih.gov/26216277/
+[S1866] PIRPAMER L, HOFER E, GESIERICH B, et al. Determinants of iron accumulation in the normal aging brain[J]. Neurobiol Aging, 2016, 43: 149-155. https://pubmed.ncbi.nlm.nih.gov/27255824/
+[S1867] DIXON SJ, PATEL DN, WELSCH M, et al. Pharmacological inhibition of cystine-glutamate exchange induces endoplasmic reticulum stress and ferroptosis[J]. Elife, 2014, 3: e02523. https://pubmed.ncbi.nlm.nih.gov/24844246/
+[S1868] YANG WS, SRIRAMARATNAM R, WELSCH ME, et al. Regulation of ferroptotic cancer cell death by GPX4[J]. Cell, 2014, 156(1-2): 317-331. https://pubmed.ncbi.nlm.nih.gov/24439385/
+[S1869] FRIEDMANN ANGELI JP, SCHNEIDER M, PRONETH B, et al. Inactivation of the ferroptosis regulator Gpx4 triggers acute renal failure in mice[J]. Nat Cell Biol, 2014, 16(12): 1180-1191. https://pubmed.ncbi.nlm.nih.gov/25402683/
+[S1870] LORENZ SM, WAHIDA A, BOSTOCK MJ, et al. A fin-loop-like structure in GPX4 underlies neuroprotection from ferroptosis[J]. Cell, 2026, 189(1): 287-306.e35. https://pubmed.ncbi.nlm.nih.gov/41349546/
+[S1871] YAN Y, TENG H, HANG Q, et al. SLC7A11 expression level dictates differential responses to oxidative stress in cancer cells[J]. Nat Commun, 2023, 14(1): 3673. https://pubmed.ncbi.nlm.nih.gov/37339981/
+[S1872] DIXON SJ, WINTER GE, MUSAVI LS, et al. Human Haploid Cell Genetics Reveals Roles for Lipid Metabolism Genes in Nonapoptotic Cell Death[J]. ACS Chem Biol, 2015, 10(7): 1604-1609. https://pubmed.ncbi.nlm.nih.gov/25965523/
+[S1873] YUAN H, LI X, ZHANG X, et al. Identification of ACSL4 as a biomarker and contributor of ferroptosis[J]. Biochem Biophys Res Commun, 2016, 478(3): 1338-1343. https://pubmed.ncbi.nlm.nih.gov/27565726/
+[S1874] DOLL S, PRONETH B, TYURINA YY, et al. ACSL4 dictates ferroptosis sensitivity by shaping cellular lipid composition[J]. Nat Chem Biol, 2017, 13(1): 91-98. https://pubmed.ncbi.nlm.nih.gov/27842070/
+[S1875] KAGAN VE, MAO G, QU F, et al. Oxidized arachidonic and adrenic PEs navigate cells to ferroptosis[J]. Nat Chem Biol, 2017, 13(1): 81-90. https://pubmed.ncbi.nlm.nih.gov/27842066/
+[S1876] GAO M, YI J, ZHU J, et al. Role of Mitochondria in Ferroptosis[J]. Mol Cell, 2019, 73(2): 354-363.e3. https://pubmed.ncbi.nlm.nih.gov/30581146/
+[S1877] DOLL S, FREITAS FP, SHAH R, et al. FSP1 is a glutathione-independent ferroptosis suppressor[J]. Nature, 2019, 575(7784): 693-698. https://pubmed.ncbi.nlm.nih.gov/31634899/
+[S1878] BERSUKER K, HENDRICKS JM, LI Z, et al. The CoQ oxidoreductase FSP1 acts parallel to GPX4 to inhibit ferroptosis[J]. Nature, 2019, 575(7784): 688-692. https://pubmed.ncbi.nlm.nih.gov/31634900/
+[S1879] AYTON S, FAUX NG, BUSH AI, et al. Ferritin levels in the cerebrospinal fluid predict Alzheimer's disease outcomes and are regulated by APOE[J]. Nat Commun, 2015, 6: 6760. https://pubmed.ncbi.nlm.nih.gov/25988319/
+[S1880] AYTON S, WANG Y, DIOUF I, et al. Brain iron is associated with accelerated cognitive decline in people with Alzheimer pathology[J]. Mol Psychiatry, 2020, 25(11): 2932-2941. https://pubmed.ncbi.nlm.nih.gov/30778133/
+[S1881] AYTON S, PORTBURY S, KALINOWSKI P, et al. Regional brain iron associated with deterioration in Alzheimer's disease: A large cohort study and theoretical significance[J]. Alzheimers Dement, 2021, 17(7): 1244-1256. https://pubmed.ncbi.nlm.nih.gov/33491917/
+[S1882] AYTON S, FAZLOLLAHI A, BOURGEAT P, et al. Cerebral quantitative susceptibility mapping predicts amyloid-β-related cognitive decline[J]. Brain, 2017, 140(8): 2112-2119. https://pubmed.ncbi.nlm.nih.gov/28899019/
+[S1883] VAN BERGEN JM, LI X, HUA J, et al. Colocalization of cerebral iron with Amyloid beta in Mild Cognitive Impairment[J]. Sci Rep, 2016, 6: 35514. https://pubmed.ncbi.nlm.nih.gov/27748454/
+[S1884] VAN BERGEN JMG, LI X, QUEVENCO FC, et al. Simultaneous quantitative susceptibility mapping and Flutemetamol-PET suggests local correlation of iron and β-amyloid as an indicator of cognitive performance at high age[J]. Neuroimage, 2018, 174: 308-316. https://pubmed.ncbi.nlm.nih.gov/29548847/
+[S1885] COGSWELL PM, WISTE HJ, SENJEM ML, et al. Associations of quantitative susceptibility mapping with Alzheimer's disease clinical and imaging markers[J]. Neuroimage, 2021, 224: 117433. https://pubmed.ncbi.nlm.nih.gov/33035667/
+[S1886] CHEN L, SOLDAN A, OISHI K, et al. Quantitative Susceptibility Mapping of Brain Iron and β-Amyloid in MRI and PET Relating to Cognitive Performance in Cognitively Normal Older Adults[J]. Radiology, 2021, 298(2): 353-362. https://pubmed.ncbi.nlm.nih.gov/33231528/
+[S1887] CRUZ-ALONSO M, FERNANDEZ B, NAVARRO A, et al. Laser ablation ICP-MS for simultaneous quantitative imaging of iron and ferroportin in hippocampus of human brain tissues with Alzheimer's disease[J]. Talanta, 2019, 197: 413-421. https://pubmed.ncbi.nlm.nih.gov/30771955/
+[S1888] KENKHUIS B, SOMARAKIS A, DE HAAN L, et al. Iron loading is a prominent feature of activated microglia in Alzheimer's disease patients[J]. Acta Neuropathol Commun, 2021, 9(1): 27. https://pubmed.ncbi.nlm.nih.gov/33597025/
+[S1889] ANSARI MA, SCHEFF SW. Oxidative stress in the progression of Alzheimer disease in the frontal cortex[J]. J Neuropathol Exp Neurol, 2010, 69(2): 155-167. https://pubmed.ncbi.nlm.nih.gov/20084018/
+[S1890] ADENIYI PA, GONG X, MACGREGOR E, et al. Ferroptosis of Microglia in Aging Human White Matter Injury[J]. Ann Neurol, 2023, 94(6): 1048-1066. https://pubmed.ncbi.nlm.nih.gov/37605362/
+[S1891] RYAN SK, ZELIC M, HAN Y, et al. Microglia ferroptosis is regulated by SEC24B and contributes to neurodegeneration[J]. Nat Neurosci, 2023, 26(1): 12-26. https://pubmed.ncbi.nlm.nih.gov/36536241/
+[S1892] HENG YJ, JAYARAMAN A, REYNOLDS R, et al. Predominance of Ferroptotic Cell Death Mechanisms in Substantia Nigra Neurodegeneration in Parkinson's Disease[J]. Ann Neurol, 2026, 99(6): 1415-1427. https://pubmed.ncbi.nlm.nih.gov/41805062/
+[S1893] AYTON S, BARTON D, BREW B, et al. Deferiprone in Alzheimer Disease: A Randomized Clinical Trial[J]. JAMA Neurol, 2025, 82(1): 11-18. https://pubmed.ncbi.nlm.nih.gov/39495531/
+[S1894] STREIT WJ, PHAN L, BECHMANN I. Ferroptosis and pathogenesis of neuritic plaques in Alzheimer disease[J]. Pharmacol Rev, 2025, 77(1): 100005. https://pubmed.ncbi.nlm.nih.gov/39952690/
+[S1895] YU Z, ARKIN E, LI Y, et al. α-synuclein triggers NCOA4-FTH1-mediated ferroptosis of oligodendrocyte in multiple system atrophy[J]. Acta Neuropathol, 2026, 151(1): 9. https://pubmed.ncbi.nlm.nih.gov/41582221/
+[S1896] LIU X, NIE L, ZHANG Y, et al. Actin cytoskeleton vulnerability to disulfide stress mediates disulfidptosis[J]. Nat Cell Biol, 2023, 25(3): 404-414. https://pubmed.ncbi.nlm.nih.gov/36747082/
+[S1897] ZHONG Z, ZHANG C, NI S, et al. NFATc1-mediated expression of SLC7A11 drives sensitivity to TXNRD1 inhibitors in osteoclast precursors[J]. Redox Biol, 2023, 63: 102711. https://pubmed.ncbi.nlm.nih.gov/37148740/
+[S1898] TANG M, DIRKS K, KIM SY, et al. Inhibition of thioredoxin reductase 1 sensitizes glucose-starved glioblastoma cells to disulfidptosis[J]. Cell Death Differ, 2025, 32(4): 598-612. https://pubmed.ncbi.nlm.nih.gov/39715824/
+[S1899] WAN J, SHI JH, SHI M, et al. Lactate dehydrogenase B facilitates disulfidptosis and exhaustion of tumour-infiltrating CD8+ T cells[J]. Nat Cell Biol, 2025, 27(6): 972-982. https://pubmed.ncbi.nlm.nih.gov/40461882/
+[S1900] ZHU Y, WANG X, FENG L, et al. Intermetallics triggering pyroptosis and disulfidptosis in cancer cells promote anti-tumor immunity[J]. Nat Commun, 2024, 15(1): 8696. https://pubmed.ncbi.nlm.nih.gov/39379392/
+[S1901] LIU X, ZHUANG L, GAN B. Disulfidptosis: disulfide stress-induced cell death[J]. Trends Cell Biol, 2024, 34(4): 327-337. https://pubmed.ncbi.nlm.nih.gov/37574347/
+[S1902] TSVETKOV P, COY S, PETROVA B, et al. Copper induces cell death by targeting lipoylated TCA cycle proteins[J]. Science, 2022, 375(6586): 1254-1261. https://pubmed.ncbi.nlm.nih.gov/35298263/
+[S1903] WANG W, LU K, JIANG X, et al. Ferroptosis inducers enhanced cuproptosis induced by copper ionophores in primary liver cancer[J]. J Exp Clin Cancer Res, 2023, 42(1): 142. https://pubmed.ncbi.nlm.nih.gov/37277863/
+[S1904] SUN L, ZHANG Y, YANG B, et al. Lactylation of METTL16 promotes cuproptosis via m6A-modification on FDX1 mRNA in gastric cancer[J]. Nat Commun, 2023, 14(1): 6523. https://pubmed.ncbi.nlm.nih.gov/37863889/
+[S1905] HUO S, WANG Q, SHI W, et al. ATF3/SPI1/SLC31A1 Signaling Promotes Cuproptosis Induced by Advanced Glycosylation End Products in Diabetic Myocardial Injury[J]. Int J Mol Sci, 2023, 24(2): 1667. https://pubmed.ncbi.nlm.nih.gov/36675183/
+[S1906] LUTSENKO S, ROY S, TSVETKOV P. Mammalian copper homeostasis: physiological roles and molecular mechanisms[J]. Physiol Rev, 2025, 105(1): 441-491. https://pubmed.ncbi.nlm.nih.gov/39172219/
+[S1907] GENCHI G, CATALANO A, CAROCCI A, et al. Copper, Cuproptosis, and Neurodegenerative Diseases[J]. Int J Mol Sci, 2025, 26(18): 9173. https://pubmed.ncbi.nlm.nih.gov/41009734/
+[S1908] TANG D, CHEN X, KROEMER G. Cuproptosis: a copper-triggered modality of mitochondrial cell death[J]. Cell Res, 2022, 32(5): 417-418. https://pubmed.ncbi.nlm.nih.gov/35354936/

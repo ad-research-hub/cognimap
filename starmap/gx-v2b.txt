@@ -1,0 +1,309 @@
+# 卷二续 小胶质免疫与靶点（脑智图谱 CogniMap · 星图分卷）
+
+> TREM2 / CD33 / 药物端
+> 
+> 本卷 9 篇星。全量文本 https://cognimap.top/llms-starmap.txt ｜
+> 分卷清单见 https://cognimap.top/llms.txt ｜ 原页面 https://cognimap.top/starmap.html
+> 引用请注明：脑智图谱 CogniMap（https://cognimap.top/starmap.html）
+
+#### 星座 · 小胶质：数量≠状态（稳态→DAM→吞噬→清 99% 也不痴呆）
+
+##### 4 分期：Aβ 期与 tau 期，TREM2 的方向是相反的
+
+同一基因在不同分期方向相反
+
+这一节是全篇最容易被讲错的地方。同一批作者、同一个实验室，在 Aβ 模型和 tau 模型里得到的结论方向相反，而且2 组结论都是真的。
+4.1 Aβ 期：缺失 TREM2 让病理更重
+见 2.4 节：seeding 增加、斑块周围 ApoE 减少、聚集减少、代谢撑不住 [S0148][S0149][S0152]。
+4.2 tau 期：缺了反而好（在特定模型里）
+| 结论 | 出处 |
+| tau 模型中 TREM2 缺失减轻神经炎症、保护神经退行 | [S0153] |
+| 但 TREM2 功能限制神经炎性斑块内的 tau seeding | [S0154] |
+| 部分缺失与完全缺失的效应不同（剂量依赖） | [S0156] |
+| R47H 敲入对 tau 诱导的胶质增生与神经退行的影响有独立评估 | [S0155] |
+| 过表达野生型 TREM2 轻度降低可溶性 p-tau、轻度保护神经元；过表达 R47H 无效应 | [S0158] |
+怎么把 [S0153] 和 [S0154] 放在一起而不自相矛盾？差别在于「缺失发生在什么时候、在哪一种病理背景下」：在 tau 已经成型的模型里，小胶质被 TREM2 维持在一个持续反应的状态，这种反应本身造成损伤；而在 tau 刚开始在神经炎性斑块里「播种」的阶段，TREM2 介导的吞噬又确实在拦 seeding。
+4.3 人身上的证据：效应被性别与 APOE 修饰
+多队列（ADNI、A4、HABS-HD）1,354 人，多模态影像 + 遗传：女性与 APOE ε4 纯合者对「Aβ 驱动 tau 初始蓄积」更敏感（同样的 Aβ 水平下 EC tau 更高）；携带 TREM2 罕见风险变异者或 APOE ε4 纯合者，tau 从内嗅皮层向新皮层扩散更多 [S0157]。
+〔L0〕所以「TREM2 是好是坏」这个问法本身是错的，正确问法是：在哪 1 期、对哪一种病理、在什么基因型背景下的哪一种小胶质功能。这句话在写适应症、写入排标准、写分层策略时，比任何单篇结论都有用。
+
+〔引用〕S0148、S0149、S0152、S0153、S0154、S0156、S0155、S0158、S0157
+
+##### 8 药物：这条线上真正发生过什么
+
+AL002 二期阴性但靶点结合成立
+
+用户笔记第 8 条提到了药物方向，但没有落到具体项目。这一节按「靶点—分子—阶段—结果」四列做实，状态一律以 2026-10-26 当日 ClinicalTrials.gov 记录为准，不用新闻稿的时间点。
+8.1 TREM2 激动剂：4 次尝试，1 次读出
+| 分子（企业） | 模态与设计 | 阶段与状态 | 关键结果 | 出处 |
+| AL002（Alector / AbbVie） | 人源化抗 TREM2 激动型 IgG1，结合 stalk 区，机制上减少脱落、提高膜表面全长受体 | 2 期 INVOKE-2，COMPLETED（n=381，1:1:1:1，15/40/60 mg/kg 每 4 周，48–96 周）；延展研究 TERMINATED | 未达主要终点：96 周 CDR-SB 相对安慰剂的 LS 均值差 15 mg/kg −0.31（−1.61~0.98）、40 mg/kg 0.13（−1.18~1.43）、60 mg/kg −0.17（−1.49~1.15），均 P>0.05。靶点结合成立（CSF sTREM2↓、骨桥蛋白↑）。最常见 TEAE 为 ARIA 样 MRI 改变。公司于 2024-11-25 公布顶线结果并停止延展研究 | [S0187][S0195][S0196][S0188][S0207] |
+| VHB937（Novartis） | 抗 TREM2 激动型抗体，结合 IgSF（配体结合）域；按会议报告，该表位延迟脱落但不促进受体内化 | 2 项 2 期，均 ACTIVE_NOT_RECRUITING（NCT06643481 起 2024-10；NCT07094516 起 2025-08） | 尚无结果公开 | [S0201][S0202][S0210] |
+| VG-3927 / SAR448851（Vigil 研发；现以 SAR448851 之名由 Sanofi 推进） | 口服小分子，结合 TREM2 跨膜域与 DAP12、促高阶受体复合物形成；亚纳摩尔级，与内源配体（含 Aβ）协同 | 1 期 COMPLETED（n=115，单次/多次递增至 140 mg）；2 期 RECRUITING（NCT07688213，早期 AD，每日口服） | 1 期：耐受良好；CSF/游离血浆比 0.91；剂量依赖降低 CSF sTREM2（健康、老年、AD 患者一致） | [S0191][S0199][S0200] |
+| DNL919（Denali） | 抗 TREM2 激动抗体 + TfR 转运载体（ATV），提高跨血脑屏障递送 | 1 期 COMPLETED（起 2022-07） | 未见后续期次注册、未见结果发表 | [S0190][S0198] |
+AL002 的 ARIA 分率：会议报告给出 ARIA-E 29%、ARIA-H 27%，且 APOE ε4 携带者更常见、更重， 3 例 APOE ε4 纯合子出现严重神经症状后被移出试验 [S0210]。这 1 组数字来自会议报道（L4），不是 Nat Med 论文摘要，写进对外材料时必须标明来源层级，因为它是目前唯一公开的分率，也是最容易被误引成「论文数据」的一条。
+8.2 抗 CD33 抗体只走到 1 期，原因是靶点方向不清
+| 分子 | 阶段与状态 | 出处 |
+| AL003（Alector） | 1 期 COMPLETED（NCT03822208，2019-03 启动，2021-05 完成）；未见 2 期注册 | [S0197] |
+| CD33 pre-mRNA 剪接小分子调节剂 | 临床前（药物化学阶段） | [S0176] |
+AL003 的 1 期没有发表结果，注册库里也没有后续期次。这只能说明「公开记录里没有 2 期」，不能说明「项目已终止」，企业可能未注册、可能换了编号、可能已经放弃。写作时要保留这个余地。
+8.3 NLRP3 与补体：药在别的适应证上，AD 还是空白
+| 靶点 | 分子 | 当前状态（非 AD 适应证） | 出处 |
+| NLRP3 | VTX3232 | 帕金森病 2a 期 COMPLETED | [S0203] |
+| NLRP3 | dapansutrile | 帕金森病 2 期 RECRUITING | [S0204] |
+| C1q | ANX005 / tanruprubart（Annexon） | 吉兰-巴雷综合征 3 期 COMPLETED；另有开放延展 RECRUITING | [S0205][S0206] |
+检索口径必须写出来，否则「没有」等于瞎说： 2026-10-26 在 ClinicalTrials.gov 以 C1q AND Alzheimer、complement inhibitor AND Alzheimer、 NLRP3 AND Alzheimer、CD33 AND Alzheimer 检索，未命中任何 NLRP3 抑制剂或 C1q/C3/C5 抑制剂在 AD 适应证的注册记录（NLRP3 AND Alzheimer 仅命中 2 项与 NLRP3 抑制剂无关的研究：一项益生菌、一项 P2X7）。这是「按此检索式、此日期未查到」，不是「不存在」。
+8.4 4 个机制层面的教训
+① 靶点结合成立，不等于临床获益。 AL002 的 CSF sTREM2 显著下降、骨桥蛋白上升，证明药到了脑、动了靶点 [S0187]；但 CDR-SB 3 个剂量全部无差异，Aβ PET 无下降，会议报告称 AD 液体标志物（Aβ42/40、p-tau217、p-tau181、 MTBR-tau243、t-tau、neurogranin、GFAP、NfL）无一出现期望方向的变化 [S0210]。这是这套体系里最贵的一课：药理学上的成功可以是临床上的失败。
+② 结合表位决定药理，甚至决定能不能碰到靶细胞。 AL002 结合 stalk 区 → 促进内化 → CSF sTREM2 骤降 [S0189][S0210]； VHB937 结合 IgSF 区 → 不促内化 [S0210]；VG-3927 走的是跨膜域 + DAP12 的另一条路 [S0191]。更要紧的是 [S0191] 里那句对照实验结论：TREM2 激动型抗体可能被可溶性 sTREM2「吸掉」，因而无法作用于斑块小胶质；小分子不受这个限制。 这解释了为什么同靶点、不同模态的结果可能不同，也是目前小分子路线最硬的立论依据。
+③ 免疫调节的安全边界，不跟着「有没有清除淀粉样」走。 AL002 没有降低脑内淀粉样负荷，却仍然出现 ARIA，且在 APOE ε4 携带者更重 [S0187][S0210]。这直接挑战了「ARIA = 淀粉样被清出来导致的血管反应」这个单一解释。做联合用药（抗 Aβ + 抗 TREM2）时，这条意味着安全性风险不是简单相加，可能相乘。
+④ 遗传学的方向，不能直接当作药物的方向。 R47H 是功能缺失、增风险 [S0140]；T96K 是功能获得、也增风险 [S0159]。如果只按「R47H 缺失 → 那就激动 TREM2」来设计，T96K 这条会告诉你：激动过头同样致病。〔L0〕这解释了一个现象，为什么这个靶点在遗传学上证据极强，临床上却极难做：遗传学只告诉你「这个基因重要」，不告诉你「该往哪个方向推、推多少」。
+8.5 我的判断〔L0，可被推翻〕
+· TREM2 是放大器，不是开关。 放大器坏了要修，放大器太灵也会出事。因此「激动剂单药、大剂量、全病程」是这条线上最不该走的路线，更合理的是特定基因型分层（如 R47H 携带者）+ 特定病理阶段（Aβ 阳性、tau 尚未扩散）+ 中等强度、可滴定的模态。
+· CD33 更像「剪接病」而不是「表达病」。 决定方向的是 M/m 比例 [S0169][S0172][S0177]，而抗体很难区分同一基因的 2 个异构体，剪接调节 [S0176] 在机制上更贴靶。若我是立项方，会把 CD33 的资源放在剪接调节而不是抗体上。
+· 补体/炎症小体的机会在「局部阻断」。 全身 C5 抑制的感染风险是已知代价；而 MAC 在突触局部的损伤 [S0193] 提示，理论上可以只拦终末通路。但这需要「只在中枢起效」的分子设计，目前 AD 里没有任何注册试验 （检索式与日期见 8.3）。
+· 对 IVD 的落点是分层，不是诊断。 见 7.5。
+
+〔引用〕S0187、S0195、S0196、S0188、S0207、S0201、S0202、S0210、S0191、S0199、S0200、S0190、S0198、S0197、S0176、S0203、S0204、S0205、S0206、S0189、S0140、S0159、S0169、S0172、S0177、S0193
+
+##### 1 先看重量：小胶质是怎么从配角变成主线的
+
+2022 年 111,326 例病例的 GWAS 给出 75 个位点并「突出小胶质」；1,647 例尸检网络把 TYROBP 排成枢纽节点
+
+2009–2013 年，AD 的遗传学还主要由 4 个基因撑着（APP、PSEN1、PSEN2、APOE）。真正的转折是 2011 年的 2 篇 GWAS： CD33、MS4A 簇、CD2AP、EPHA1 一起进入风险清单 [S0208][S0209]。到 2022 年，最大的 AD GWAS（111,326 例病例 / 677,663 例对照）给出 75 个风险位点，通路富集分析「确认了淀粉样/tau 通路，并突出小胶质」[S0143]。
+比位点数量更有说服力的是网络分析：在 1,647 例尸检脑组织构建的基因调控网络里， TYROBP（即 DAP12）被排为晚发 AD 的枢纽节点 [S0184]。 TYROBP 是 TREM2 的配对信号链，这一个节点把小胶质从「伴随现象」推到了「网络中心」。
+还有一个反直觉的遗传学发现值得单独记：SPI1/PU.1 的常见单倍型降低髓系细胞里 PU.1 的表达，而表达越低、发病越晚 [S0182]。PU.1 是髓系发育的主转录因子，这条证据说的是「小胶质活性偏低反而有利」，为后面所有「抑制 vs 激活」的争论埋了伏笔。
+〔L0〕我的读法：AD 遗传学给出的结论比「炎症致病」细得多，它指向「小胶质的某个特定功能档位」与风险相关，不是越高越好，也不是越低越好。这个读法在后面 TREM2 的 T96K 突变和 CD33 的剪接异构体上，各被验证了 1 次。
+
+〔引用〕S0208、S0209、S0143、S0184、S0182
+
+##### 2 TREM2 是什么：一个把「损伤信号」翻译成「细胞状态」的受体
+
+胞内段没有信号基序，靠 DAP12 的 ITAM 招 Syk；MS4A6A 就是卡在这一步阻断它
+
+2.1 结构与信号：TREM2 的配体与下游分子
+TREM2 是 I 型跨膜受体，胞外是 Ig 样结构域，胞内段很短、本身没有信号基序，靠与 DAP12（TYROBP） 配对、经 DAP12 的 ITAM 招募 Syk 来传递信号。 DAP12 作为共受体的地位，在 2026 年的 MS4A 研究里被反向确认：MS4A6A 正是通过与 DAP12 形成复合物来阻断 TREM2 信号 [S0186]。（ITAM→Syk 这一段的生化细节属通识，本文不单独挂原始文献 ○。）
+2.2 它到底识别什么：3 个已被独立验证的配体
+这是 TREM2 最容易被讲糊的地方，因为「配体」在文献里有 3 种含义。分开看：
+| 配体 | 证据 | 出处 |
+| Aβ | TREM2 直接结合 Aβ，并介导小胶质功能 | [S0146] |
+| ApoE | 2 组独立工作同年报道 ApoE 是 TREM2 配体 | [S0144][S0145] |
+| 阴离子脂质 | TREM2 感知脂质，维持小胶质对斑块的反应 | [S0147] |
+配体清单看着杂，其实统一在一个功能描述上：TREM2 是「损伤相关配体」的广谱感受器。 TREM2 不专一识别某一种病理蛋白，而是识别「这里出事了」这一类信号，然后把小胶质从静息态推向反应态。
+2.3 必须讲清的副产物：sTREM2 由 ADAM10/ADAM17 切下来
+TREM2 的胞外域会被 α-分泌酶 ADAM10/ADAM17 切下来，释放成可溶性 sTREM2 [S0189]。这个「脱落」不只是清场，它决定了两件事：
+· sTREM2 可以测，CSF 里的 sTREM2 就是小胶质活性的代理指标 [S0161]；2026 年已有全自动化学发光平台（Lumipulse）把 CSF、血清与血浆三种基质的 sTREM2 一并做定量评估 [S0166]。
+· 脱落与信号是竞争关系，减少脱落能提高细胞表面全长 TREM2 的水平，这是一类靶向 stalk 区的 TREM2 抗体（如 4D9）的设计原理 [S0189]； AL002 走的就是这条路线，按会议报告，它结合 stalk 区 [S0210]，而这正是它后来出问题的伏笔（第 8 节）。
+2.4 TREM2 缺失在小鼠里到底坏在哪
+4 个层面的损伤，各有独立证据：
+| 层面 | 表型 | 出处 |
+| 代谢 | 小胶质能量代谢适能（mTOR）维持不住 | [S0148] |
+| 空间 | 斑块周围的小胶质聚集减少，斑块扩散与毒性加重 | [S0149] |
+| 起点 | 斑块 seeding 增加，斑块周围 ApoE 减少 | [S0152] |
+| 状态 | 向 DAM（疾病相关小胶质）转换受阻 | [S0150][S0158] |
+[S0152] 这条要单独说，因为它的方向与直觉相反：TREM2 缺失不是让斑块变大，而是让新斑块更容易被「种」出来、同时斑块周围的 ApoE 变少。纵向小动物 PET 显示早期 amyloidogenesis 加速、随年龄增长速率反而下降 [S0152]。这意味着 TREM2 的作用有时相，早期管「种」，后期管「围」。
+2.5 TREM2–APOE 轴：为什么这 2 个基因总是一起出现
+Krasemann 等在多发性硬化、ALS、AD 3 种模型和 AD 患者斑块周围的小胶质里找到同一个 APOE 依赖的分子签名；小胶质吞噬凋亡神经元后，经这条通路从稳态表型切换到神经退行表型，而 TREM2 是这条切换的调控点 [S0151]。
+这解释了两件临床上一直并存的事实：APOE ε4 是最强的常见风险因子，而 TREM2 罕见变异是效应最强的罕见变异。它们属于同一条路上的 2 个闸，各自独立成路这个说法不成立。
+
+〔引用〕S0186、S0146、S0144、S0145、S0147、S0189、S0161、S0166、S0210、S0148、S0149、S0152、S0150、S0158、S0151
+
+##### 6 其他通路：机制层次不同，混着讲会失焦
+
+其他几条通路：一张表看清各自在讲什么
+
+这几条经常被笼统归成「小胶质基因」，但每一条的机制层次完全不同，混着讲会失焦。
+| 基因/通路 | 方向 | 机制要点 | 出处 |
+| PLCG2 P522R | 保护 | 罕见编码变异；功能增强型（hypermorph），PLCγ2 是潜在可成药节点 | [S0180][S0181] |
+| SPI1/PU.1 | 表达越低越晚发 | rs1057233 与发病延迟、单核/巨噬 SPI1 表达下降相关 | [S0182] |
+| MS4A 簇 | 调控 TREM2 的「量」 | 常见变异调控 CSF sTREM2 水平；MS4A4A 与 MS4A6A 协同负调控 TREM2 蛋白，MS4A6A 通过与 DAP12 形成复合物阻断信号 | [S0164][S0186] |
+| CR1 / CLU | 补体与聚集 | 2009 年首次 GWAS 关联；CLU 同时是 CD33M 的配体（见 5.5） | [S0183][S0177] |
+| INPP5D/SHIP1 | 炎症小体上游 | 降低 INPP5D 活性 → 自噬受损 + 炎症小体激活（人 iPSC 小胶质） | [S0185] |
+| TYROBP/DAP12 | 网络枢纽 | 晚发 AD 调控网络的排名第 1 节点 | [S0184] |
+| NLRP3 | 促炎 | 激活后 caspase-1 活化、IL-1β 释放；功能缺失小鼠 tau 过度磷酸化与聚集减少；脑内注射含纤维 Aβ 的匀浆诱导 tau 病理依赖 NLRP3 | [S0192] |
+| 补体经典通路 | 标记 + 打洞 | C1q→C3→CR3 标记突触；MAC（C5b-9）不只是标记，直接损伤突触 | [S0193] |
+| 星形胶质 | 与小胶质分工 | C1q 依赖的突触消除中，星形胶质溶酶体富集兴奋性突触标记、小胶质溶酶体富集抑制性标记；C1q 缺失同时减少两者与突触的接触 | [S0194] |
+3 条值得单独拎出来的判断：
+· NLRP3 的作用点在下游（tau/突触），不在 Aβ 沉积本身。 [S0192] 明确「功能缺失 → tau 病理减少」，而这条线上关于 Aβ 沉积是否改变一直有争议；做靶点选择时，这意味着 NLRP3 抑制剂更可能影响的是认知斜率，不是斑块负荷，而认知斜率需要的样本量和随访时间，远大于斑块负荷。
+· MAC 的发现改变了对补体的理解：[S0193] 显示 anti-C7 抗体处理 AppNL-G-F 小鼠可调节斑块附近树突棘密度， C6 敲除显著减少 3xTg-AD 的突触丢失，作者直接把 MAC 的损伤类比为重症肌无力里神经肌肉接头的破坏。补体在这条链上干了第二件事：先把突触标记，再把它打穿。
+· 星形胶质不是配角：[S0194] 的分工（星形胶质偏兴奋性、小胶质偏抑制性）解释了为什么单纯「抑制小胶质」的策略往往只能保住一半突触。
+
+〔引用〕S0180、S0181、S0182、S0164、S0186、S0183、S0177、S0185、S0184、S0192、S0193、S0194
+
+##### 9 与卷二笔记的接口：需要回填的地方
+
+写完只给 1 张回填清单、明确不动卷二原文；例如问题 46 的「R47H 风险升 2–4 倍」在清单里被要求改口径
+
+本卷写完后，卷二里对应的几处建议同步修订（本卷不改卷二原文，避免污染笔记原貌，只列清单）：
+| 卷 2 位置 | 现状 | 建议 |
+| 问题 46（TREM2 药物监测）「R47H 等功能缺失突变 AD 风险升 2–4 倍」 | 该处未挂 S 号 | 可挂 [S0140]：冰岛 OR 2.92（2.09–4.09）、合并 2.90（2.16–3.91），比「2–4 倍」这个区间更准确，也更可核 |
+| 问题 46「靶标结合：CSF sTREM2」 | 当时是按机制推测 | 现有实证：AL002 使 CSF sTREM2 下降 [S0187]，VG-3927 剂量依赖降低 CSF sTREM2 [S0191]。方向确定，且注意下降 ≠ 变好 |
+| 问题 46「ATV:TREM2（Denali）走脑穿梭」 | 当时尚无人体数据 | 该分子即 DNL919，1 期已完成、未见后续期次注册 [S0190][S0198] |
+| 问题 46「慢性激动加重斑块周围 NP-tau」 | 与本卷结论方向一致 | 可与 T96K 反例并列引 [S0159][S0160]：信号增强在小鼠体内反而损害小胶质功能 |
+| 问题 48（小胶质屏障）「围墙包裹斑块」 | 已挂 S0127 | 与本卷 §2.4「TREM2 缺失使斑块周围聚集减少」正好互补 [S0149]：围墙的「搭墙」环节依赖 TREM2 |
+| 问题 38（ARIA 机制与 CAA）「ARIA 与斑块清除相关」 | 该处按抗 Aβ 药物立论 | 补 1 个反例：AL002 未降低脑内淀粉样负荷，仍出现 ARIA，且 APOE ε4 携带者更重 [S0187][S0210]，ARIA 机制不能只归给「清除」 |
+| 用户本轮贴出的 CD33 / NLRP3 / 补体笔记 | 尚未收入卷二正文 | 本卷第 5、6 节已按它续写。是否要按卷二的体例（原文逐段 + 〔溯源〕行）把它收进卷二，等用户决定，不经同意不动原文 |
+
+〔引用〕S0140、S0187、S0191、S0190、S0198、S0159、S0160、S0127、S0149、S0210
+
+##### 10 本卷没有做的事（诚实清单）
+
+最要紧的两条未做：AL002 的 ARIA 率来自会议报道，sTREM2 的 AUC 一个都没有，现有文献报的是关联与斜率
+
+· AL002 的 ARIA 分率没有回原始论文核对，用的是会议报道（L4）[S0210]，已在 8.1 标明。
+· VHB937 与 DNL919 的公开结果没有拿到，只有注册状态，没有读出数据；文中没有写任何疗效描述。
+· 「AD 无 NLRP3/补体注册试验」是按特定检索式、特定日期得出的，已在 8.3 写明检索式；不做「不存在」的断言。
+· 没有系统检索中国人群 TREM2/CD33 变异频率，只登记了 Jiang 2016 一篇 [S0142]，不能据此谈中国人群的携带率。
+· 没有评估药物的安全性细节（除 ARIA），也没有做任何获益/风险定量。
+· 没有做 Meta 分析，本卷所有「较为一致」都只是定性归纳，未合并任何数值。
+· sTREM2 的 AUC/Se/Sp一个都没有，现有文献报的是关联与斜率，不是诊断效能 [S0162][S0163][S0165]；若要做产品，这是必须自己补的第一个实验。三篇能查到摘要的都是关联设计：ADNI 1,027 例里 CSF sTREM2 只跟 tau 相关神经变性走、不随 Aβ 病理变；385 例随访里基线 CSF sTREM2 高对应记忆下降更慢；318 例中国老年人里血浆 sTREM2 高对应颞叶 tau PET 负担更低。方向甚至不完全一致（CSF 高＝活性强，血浆高＝tau 少），所以连「越高越好」这句话都不能直接说。
+
+〔引用〕S0210、S0142、S0162、S0163、S0165
+
+#### 星座 · 从位点到风险评分（致病基因→APOE→风险位点→PRS 解释力有限）
+
+##### 3 遗传学：TREM2 的风险量级与方向相反的反例
+
+R47H OR 2.92；T96K 功能获得反而增加风险
+
+3.1 数字：表达量与可溶性片段的比例
+| 变异 | 效应 | 出处 |
+| R47H（rs75932628-T） | 冰岛人群 OR 2.92（95%CI 2.09–4.09）；合并发现与复制样本 OR 2.90（2.16–3.91）；对照中 ≥85 岁者频率 0.46%；80–100 岁未患病携带者认知评分低于非携带者（P=0.003） | [S0140] |
+| R47H | 1,092 例 AD / 1,107 例对照的测序 + 3 个 GWAS 的荟萃分析独立复制 | [S0139] |
+| 罕见编码变异 | 中国汉族人群亦见增加 AD 风险的罕见编码变异 | [S0142] |
+| R47H | 也见于散发性 ALS，不是 AD 特异 | [S0141] |
+读者需要读者需要读者需要读者需要读者需要读者需要注意 [S0141] 这一条的分量：它说明 TREM2 变异影响的是「运动神经元与小胶质的共同通路」，不是一个 AD 专属开关。做靶点评估时，这条决定了「适应证能不能只押 AD」。
+3.2 反例：T96K，信号变强，病反而更重
+这是 2026 年最重要的一条，也是我认为整个 TREM2 药物开发必须读的一条。
+T96K 最初被判定为功能获得性突变（配体依赖的激活增强）。但 2026 年的工作显示：在全基因组测序数据集中，T96K 增加 AD 风险；在雌性 5xFAD 小鼠里，它减少小胶质在斑块周围的聚集、降低可溶性 Trem2 水平、损害 Aβ 摄取、并阻断小胶质从稳态向 DAM 的转换 [S0159]。同期的评论把这件事概括成一个悖论：体外信号更强，体内小胶质更弱 [S0160]。
+〔L0〕这条的推论是硬的：TREM2 的「活性」不是一个可以单调上调的旋钮。信号强度、信号持续时间、受体内化与脱落、细胞最终的状态转换，是 4 个不同的量。只优化第一个量（激动剂活性）的药物，很可能在第二、第 3 个量上翻车。 AL002 的临床结果（第 8 节）恰好落在这个推论上。但这是事后解释，不是事前预测，不能倒过来说「早就知道」。
+
+〔引用〕S0140、S0139、S0142、S0141、S0159、S0160
+
+##### 5 CD33 这条线：从「敲掉就好」到「剪接决定方向」
+
+CD33M–clusterin–ITIM–SHP-1
+
+卷二里这条线写得已经不错，但有三处需要修正或补强。我先补机制，再列修正。
+5.1 起点：2011 年 2 篇 GWAS 把 TREM2 带进视野
+CD33 与 MS4A 簇、CD2AP、EPHA1 一起，在 2011 年被 2 篇同期 GWAS 同时报道 [S0208][S0209]。（用户笔记写的「2011 年首次 GWAS」，年份对了。）
+5.2 第一层机制：CD33 是刹车，且 AD 脑里刹车踩得更重
+Griciuc 等 2013 年的工作把因果链搭起来了，4 步都有人体或细胞证据 [S0168]：
+· AD 脑内小胶质 CD33 表达升高；
+· 保护性等位基因 rs3865444 的次等位基因，与 CD33 表达下降 和 不溶 Aβ42 下降 同时相关；
+· 尸检脑里 CD33 阳性小胶质数量与不溶 Aβ42、斑块负荷正相关；
+· 细胞层面 CD33 抑制 Aβ42 的摄取与清除；APP(Swe)/PS1(ΔE9)/CD33−/− 小鼠的不溶 Aβ42 与斑块负荷显著降低。
+同期 Bradshaw 等从单核细胞功能切入，独立支持 CD33 位点改变髓系细胞功能 [S0170]。
+5.3 第 2 层机制：决定方向的是剪接，不是表达量
+Malik 等 2013 年找到了分子层面的关键：CD33 有一个常见亚型缺 exon 2（Δ2-CD33），而 Δ2-CD33 占总 CD33 的比例与 rs3865444 强烈相关 [S0169]。缺 exon 2 意味着丢掉胞外的唾液酸结合域，受体还在细胞表面，但「抓手」没了。
+这里要修正用户笔记的一处措辞：rs3865444 位于启动子区，它与剪接比例「相关」；真正直接影响 exon 2 剪接的是 rs12459419 [S0169][S0175]。在写机制时把这 2 个 SNP 的分工写混，会被审稿人抓。
+5.4 第 3 层：2 种异构体在体内作用相反
+这是 2024 年那篇的关键，也是用户笔记里最该保留的一段。Eskandari-Sedighi 等做了一件前人做不到的事：把人 CD33M（全长）和 CD33m（缺 exon 2）分别转到 5XFAD 小鼠里。因为小鼠与人的 CD33 功能已经分化，不能直接拿小鼠敲除结果推人 [S0172]。
+| 组 | 表型 |
+| CD33M（全长） | Aβ 水平更高、弥散斑块更多、DAM 更少、营养不良神经突更多 |
+| CD33m（缺 exon 2） | 促进斑块致密化、小胶质–斑块接触增多、神经炎性斑块病理减轻 |
+| 时相 | CD33m 的保护表型出现在更早时间点；CD33M 的恶化表型出现得更晚 |
+| 其他 | CD33m⁺ 小胶质在斑块接触处上调 nestin（参与细胞迁移的中间丝） |
+作者姓名要改：用户笔记写的「Eskandarisedighi」是拼写合并，正确著者为 Eskandari-Sedighi G，出处 Mol Neurodegener 2024;19(1):42 [S0172]。
+5.5 第 4 层（2026 年新补）：CD33M 到底抓住了什么
+Dodd 等 2026 年的工作把「为什么全长型更坏」补到了分子层面 [S0177]：
+· CD33M 的胞外域会二聚化，从而能结合多唾液酸化的分子；
+· 另一个 AD 风险蛋白 clusterin（CLU）（±Aβ 寡聚体）以纳摩尔级亲和力结合 CD33M，但不结合 CD33m；（注意：不是 ApoE）
+· CD33M:CLU 结合 → CD33M 的 ITIM 磷酸化 → 招募 SHP-1 → 抑制 Aβ 吞噬 → 损害斑块清除；
+· 还鉴定出一个可溶性 CD33M 胞外域片段（sCD33M），只在表达 CD33M 的细胞里出现；
+· 遗传分析确认 CD33:CLU 的交互调节淀粉样负荷。
+〔L0〕这条把 CD33 从「一个抑制性受体」变成了「一条可拆解的抑制性通路」：配体是 CLU、受体是 CD33M、磷酸化位点是 ITIM、效应器是 SHP-1。 4 个位置都可以想药，而「敲掉 CD33」是最粗的一种。
+5.6 CD33 与 TREM2 的上下游关系
+Griciuc 等 2019 年的双敲实验是这条线上设计最干净的 1 组 [S0171]：
+| 操作 | 结果 |
+| 单敲 CD33（5xFAD） | Aβ 病理减轻、认知改善 |
+| CD33 + TREM2 双敲 | 保护作用消失 |
+| 单敲 TREM2 | Aβ 病理与神经退行加重、Iba1⁺ 细胞减少 |
+| TREM2 + CD33 双敲 | 救不回来 |
+RNA-seq：吞噬与信号相关基因（IL-6、IL-8、急性期反应）在 CD33−/− 中上调、在 TREM2−/− 中下调，且 CD33−/− 的差异表达依赖 TREM2 存在。结论：TREM2 在 CD33 下游。
+用户笔记据此推出的「靶向 CD33 的药必须在 TREM2 功能完整的患者身上才有效」，方向是对的，但这是推断（[S0171] 支持上下游关系，不支持临床用药分层），写作时应标〔L0〕。
+5.7 剪接层已有小分子：CD33 pre-mRNA 剪接调节剂
+这一点用户笔记没有，值得补：CD33 exon 2 的剪接可以被化学手段调节。 2022 年有工作报道了小分子 CD33 pre-mRNA 剪接调节剂的发现 [S0176]；剪接调控蛋白一侧，HNRNPA1 促进 exon 2 跳跃，且需与 HNRNPA2B1、HNRNPA3 同时敲低才明显减少跳跃 [S0175]。
+〔L0〕如果 CD33 的致病方向由「M/m 比例」决定，那么「剪接调节」在机制上比「抗体阻断」更贴靶，因为抗体很难区分同一基因的 2 个异构体，而剪接调节直接改比例。这条我会在后面药物一节再提。
+5.8 对外周血的接口：CD33 能不能当标志物
+双向两样本孟德尔随机化提示外周 CD33 水平与 AD 之间存在因果方向上的关联 [S0174]。这是目前唯一把「外周可测的 CD33」与 AD 连起来的设计，但 MR 只是遗传工具，不能替代队列里的实际预测效能，卷一那种 AUC/Se/Sp 口径的数据，这条线上还没有。
+5.9 对用户笔记的四处修正
+| 笔记原文 | 实际 | 依据 |
+| 「Eskandarisedighi 2024」 | 著者为 Eskandari-Sedighi G，Mol Neurodegener 2024;19(1):42 | [S0172] |
+| 「Estus 2020（PMC7035471）」 | 该文为 Acta Neuropathol 2019;138(2):187-199，题名 Evaluation of CD33 as a genetic risk factor for Alzheimer's disease，属综述/评价（L4） | [S0173] |
+| 「CD33 单抗（已经有 AML 药物 gemtuzumab ozogamicin，重新做 AD 适应症）」 | 未查到 gemtuzumab 的 AD 适应证注册；AD 方向实际做的是非清除型抗 CD33 抗体 AL003（1 期已完成，未见 2 期）[S0197]，以及剪接调节剂（临床前）[S0176]。血液肿瘤侧的 CD33 靶向药属细胞毒类，与 AD 所需的「调节而非清除」不是一回事（○ 此判断基于机制常识，未逐条核该药标签） | [S0197][S0176] |
+| 「短型 CD33m 是功能获得性变异（gain of function）」 | 术语待商榷。机制证据显示 CD33M 有抑制功能、CD33m 丢失该功能（不能结合 CLU、不磷酸化 ITIM、不招募 SHP-1）[S0177]；表型上 CD33m 更「活跃」，但这是去抑制，不是获得新功能。写作时建议改为「CD33m 为功能缺失型、表型上促吞噬」 | [S0177][S0169] |
+
+〔引用〕S0208、S0209、S0168、S0170、S0169、S0175、S0172、S0177、S0171、S0176、S0174、S0173、S0197
+
+## 本卷参考文献
+
+[S0127] CONDELLO C, YUAN P, SCHAIN A, et al. Microglia constitute a barrier that prevents neurotoxic protofibrillar Aβ42 hotspots around plaques[J]. Nat Commun, 2015, 6: 6176. https://doi.org/10.1038/ncomms7176
+[S0139] GUERREIRO R, WOJTAS A, BRAS J, et al. TREM2 variants in Alzheimer's disease[J]. The New England journal of medicine, 2013, 368(2): 117-127. https://doi.org/10.1056/nejmoa1211851
+[S0140] JONSSON T, STEFANSSON H, STEINBERG S, et al. Variant of TREM2 associated with the risk of Alzheimer's disease[J]. The New England journal of medicine, 2013, 368(2): 107-116. https://doi.org/10.1056/nejmoa1211103
+[S0141] CADY J, KOVAL ED, BENITEZ BA, et al. TREM2 variant p.R47H as a risk factor for sporadic amyotrophic lateral sclerosis[J]. JAMA neurology, 2014, 71(4): 449-453. https://doi.org/10.1001/jamaneurol.2013.6237
+[S0142] JIANG T, TAN L, CHEN Q, et al. A rare coding variant in TREM2 increases risk for Alzheimer's disease in Han Chinese[J]. Neurobiology of aging, 2016, 42: 217.e1-3. https://doi.org/10.1016/j.neurobiolaging.2016.02.023
+[S0143] BELLENGUEZ C, KÜÇÜKALI F, JANSEN IE, et al. New insights into the genetic etiology of Alzheimer's disease and related dementias[J]. Nature genetics, 2022, 54(4): 412-436. https://doi.org/10.1038/s41588-022-01024-z
+[S0144] ATAGI Y, LIU CC, PAINTER MM, et al. Apolipoprotein E Is a Ligand for Triggering Receptor Expressed on Myeloid Cells 2 (TREM2)[J]. The Journal of biological chemistry, 2015, 290(43): 26043-26050. https://doi.org/10.1074/jbc.m115.679043
+[S0145] BAILEY CC, DEVAUX LB, FARZAN M. The Triggering Receptor Expressed on Myeloid Cells 2 Binds Apolipoprotein E[J]. The Journal of biological chemistry, 2015, 290(43): 26033-26042. https://doi.org/10.1074/jbc.m115.677286
+[S0146] ZHAO Y, WU X, LI X, et al. TREM2 Is a Receptor for β-Amyloid that Mediates Microglial Function[J]. Neuron, 2018, 97(5): 1023-1031.e7. https://doi.org/10.1016/j.neuron.2018.01.031
+[S0147] WANG Y, CELLA M, MALLINSON K, et al. TREM2 lipid sensing sustains the microglial response in an Alzheimer's disease model[J]. Cell, 2015, 160(6): 1061-1071. https://doi.org/10.1016/j.cell.2015.01.049
+[S0148] ULLAND TK, SONG WM, HUANG SC, et al. TREM2 Maintains Microglial Metabolic Fitness in Alzheimer's Disease[J]. Cell, 2017, 170(4): 649-663.e13. https://doi.org/10.1016/j.cell.2017.07.023
+[S0149] WANG Y, ULLAND TK, ULRICH JD, et al. TREM2-mediated early microglial response limits diffusion and toxicity of amyloid plaques[J]. The Journal of experimental medicine, 2016, 213(5): 667-675. https://doi.org/10.1084/jem.20151948
+[S0150] KEREN-SHAUL H, SPINRAD A, WEINER A, et al. A Unique Microglia Type Associated with Restricting Development of Alzheimer's Disease[J]. Cell, 2017, 169(7): 1276-1290.e17. https://doi.org/10.1016/j.cell.2017.05.018
+[S0151] KRASEMANN S, MADORE C, CIALIC R, et al. The TREM2-APOE Pathway Drives the Transcriptional Phenotype of Dysfunctional Microglia in Neurodegenerative Diseases[J]. Immunity, 2017, 47(3): 566-581.e9. https://doi.org/10.1016/j.immuni.2017.08.008
+[S0152] PARHIZKAR S, ARZBERGER T, BRENDEL M, et al. Loss of TREM2 function increases amyloid seeding but reduces plaque-associated ApoE[J]. Nature neuroscience, 2019, 22(2): 191-204. https://doi.org/10.1038/s41593-018-0296-9
+[S0153] LEYNS CEG, ULRICH JD, FINN MB, et al. TREM2 deficiency attenuates neuroinflammation and protects against neurodegeneration in a mouse model of tauopathy[J]. Proceedings of the National Academy of Sciences of the United States of America, 2017, 114(43): 11524-11529. https://doi.org/10.1073/pnas.1710311114
+[S0154] LEYNS CEG, GRATUZE M, NARASIMHAN S, et al. TREM2 function impedes tau seeding in neuritic plaques[J]. Nature neuroscience, 2019, 22(8): 1217-1222. https://doi.org/10.1038/s41593-019-0433-0
+[S0155] GRATUZE M, LEYNS CE, SAUERBECK AD, et al. Impact of TREM2R47H variant on tau pathology-induced gliosis and neurodegeneration[J]. The Journal of clinical investigation, 2020, 130(9): 4954-4968. https://doi.org/10.1172/jci138179
+[S0156] SAYED FA, TELPOUKHOVSKAIA M, KODAMA L, et al. Differential effects of partial and complete loss of TREM2 on microglial injury response and tauopathy[J]. Proceedings of the National Academy of Sciences of the United States of America, 2018, 115(40): 10172-10177. https://doi.org/10.1073/pnas.1811411115
+[S0157] GIORGIO J, JONSON C, WANG Y, et al. Variable and interactive effects of Sex, APOE ε4 and TREM2 on the deposition of tau in entorhinal and neocortical regions[J]. Nature communications, 2025, 16(1): 5812. https://doi.org/10.1038/s41467-025-60370-8
+[S0158] CHEN K, LI F, ZHANG S, et al. Enhancing TREM2 expression activates microglia and modestly mitigates tau pathology and neurodegeneration[J]. Journal of neuroinflammation, 2025, 22(1): 93. https://doi.org/10.1186/s12974-025-03420-8
+[S0159] PILAT DJ, LE H, PROKOPENKO D, et al. The gain-of-function TREM2-T96K mutation increases risk for Alzheimer's disease by impairing microglial function[J]. Neuron, 2026, 114(1): 46-66.e13. https://doi.org/10.1016/j.neuron.2025.09.032
+[S0160] PENATI S, COLONNA M. The TREM2 T96K paradox: Stronger signaling in vitro, weaker microglia in vivo[J]. Neuron, 2026, 114(2): 193-195. https://doi.org/10.1016/j.neuron.2025.12.041
+[S0161] SUÁREZ-CALVET M, KLEINBERGER G, ARAQUE CABALLERO MÁ, et al. sTREM2 cerebrospinal fluid levels are a potential biomarker for microglia activity in early-stage Alzheimer's disease and associate with neuronal injury markers[J]. EMBO molecular medicine, 2016, 8(5): 466-476. https://doi.org/10.15252/emmm.201506123
+[S0162] SUÁREZ-CALVET M, MORENAS-RODRÍGUEZ E, KLEINBERGER G, et al. Early increase of CSF sTREM2 in Alzheimer's disease is associated with tau related-neurodegeneration but not with amyloid-β pathology[J]. Molecular neurodegeneration, 2019, 14(1): 1. https://doi.org/10.1186/s13024-018-0301-5
+[S0163] EWERS M, FRANZMEIER N, SUÁREZ-CALVET M, et al. Increased soluble TREM2 in cerebrospinal fluid is associated with reduced cognitive and clinical decline in Alzheimer's disease[J]. Science translational medicine, 2019, 11(507): eaav6221. https://doi.org/10.1126/scitranslmed.aav6221
+[S0164] DEMING Y, FILIPELLO F, CIGNARELLA F, et al. The MS4A gene cluster is a key modulator of soluble TREM2 and Alzheimer's disease risk[J]. Science translational medicine, 2019, 11(505): eaau2291. https://doi.org/10.1126/scitranslmed.aau2291
+[S0165] LAN G, LI A, GONZALEZ-ORTIZ F, et al. Higher plasma soluble TREM2 correlates with reduced cerebral tau accumulation in Alzheimer's disease[J]. Molecular psychiatry, 2025, 30(9): 3988-3997. https://doi.org/10.1038/s41380-025-02976-4
+[S0166] AGNELLO L, CIACCIO AM, DEL BEN F, et al. Evaluation of Soluble Triggering Receptor Expressed on Myeloid Cells 2 (sTREM2) in Cerebrospinal Fluid, Serum, and Plasma Using the Fully Automated Lumipulse Platform[J]. Journal of clinical laboratory analysis, 2026, 40(12): e70217. https://doi.org/10.1002/jcla.70217
+[S0168] GRICIUC A, SERRANO-POZO A, PARRADO AR, et al. Alzheimer's disease risk gene CD33 inhibits microglial uptake of amyloid beta[J]. Neuron, 2013, 78(4): 631-643. https://doi.org/10.1016/j.neuron.2013.04.014
+[S0169] MALIK M, SIMPSON JF, PARIKH I, et al. CD33 Alzheimer's risk-altering polymorphism, CD33 expression, and exon 2 splicing[J]. The Journal of neuroscience, 2013, 33(33): 13320-13325. https://doi.org/10.1523/jneurosci.1224-13.2013
+[S0170] BRADSHAW EM, CHIBNIK LB, KEENAN BT, et al. CD33 Alzheimer's disease locus: altered monocyte function and amyloid biology[J]. Nature neuroscience, 2013, 16(7): 848-850. https://doi.org/10.1038/nn.3435
+[S0171] GRICIUC A, PATEL S, FEDERICO AN, et al. TREM2 Acts Downstream of CD33 in Modulating Microglial Pathology in Alzheimer's Disease[J]. Neuron, 2019, 103(5): 820-835.e7. https://doi.org/10.1016/j.neuron.2019.06.010
+[S0172] ESKANDARI-SEDIGHI G, CRICHTON M, ZIA S, et al. Alzheimer's disease associated isoforms of human CD33 distinctively modulate microglial cell responses in 5XFAD mice[J]. Molecular neurodegeneration, 2024, 19(1): 42. https://doi.org/10.1186/s13024-024-00734-8
+[S0173] ESTUS S, SHAW BC, DEVANNEY N, et al. Evaluation of CD33 as a genetic risk factor for Alzheimer's disease[J]. Acta neuropathologica, 2019, 138(2): 187-199. https://doi.org/10.1007/s00401-019-02000-4
+[S0174] GU X, DOU M, CAO B, et al. Peripheral level of CD33 and Alzheimer's disease: a bidirectional two-sample Mendelian randomization study[J]. Translational psychiatry, 2022, 12(1): 427. https://doi.org/10.1038/s41398-022-02205-4
+[S0175] KOMURO R, HONDA Y, YANAIZU M, et al. Alzheimer's Disease-Associated Alternative Splicing of CD33 Is Regulated by the HNRNPA Family Proteins[J]. Cells, 2023, 12(4): 602. https://doi.org/10.3390/cells12040602
+[S0176] CHAPPIE TA, ABDELMESSIH M, AMBROISE CW, et al. Discovery of Small-Molecule CD33 Pre-mRNA Splicing Modulators[J]. ACS medicinal chemistry letters, 2022, 13(1): 55-62. https://doi.org/10.1021/acsmedchemlett.1c00396
+[S0177] DODD RB, ENOMOTO M, ZHOU Y, et al. CD33 and clusterin interact biophysically and genetically to modulate Alzheimer risk[J]. Nature communications, 2026, 17(1): 8983. https://doi.org/10.1038/s41467-026-75140-3
+[S0180] SIMS R, VAN DER LEE SJ, NAJ AC, et al. Rare coding variants in PLCG2, ABI3, and TREM2 implicate microglial-mediated innate immunity in Alzheimer's disease[J]. Nature genetics, 2017, 49(9): 1373-1384. https://doi.org/10.1038/ng.3916
+[S0181] MAGNO L, LESSARD CB, MARTINS M, et al. Alzheimer's disease phospholipase C-gamma-2 (PLCG2) protective variant is a functional hypermorph[J]. Alzheimer's research & therapy, 2019, 11(1): 16. https://doi.org/10.1186/s13195-019-0469-0
+[S0182] HUANG KL, MARCORA E, PIMENOVA AA, et al. A common haplotype lowers PU.1 expression in myeloid cells and delays onset of Alzheimer's disease[J]. Nature neuroscience, 2017, 20(8): 1052-1061. https://doi.org/10.1038/nn.4587
+[S0183] LAMBERT JC, HEATH S, EVEN G, et al. Genome-wide association study identifies variants at CLU and CR1 associated with Alzheimer's disease[J]. Nature genetics, 2009, 41(10): 1094-1099. https://doi.org/10.1038/ng.439
+[S0184] ZHANG B, GAITERI C, BODEA LG, et al. Integrated systems approach identifies genetic nodes and networks in late-onset Alzheimer's disease[J]. Cell, 2013, 153(3): 707-720. https://doi.org/10.1016/j.cell.2013.03.030
+[S0185] CHOU V, PEARSE RV, AYLWARD AJ, et al. INPP5D regulates inflammasome activation in human microglia[J]. Nature communications, 2023, 14(1): 7552. https://doi.org/10.1038/s41467-023-42819-w
+[S0186] ROSNER D, SUN J, CACACE R, et al. The Alzheimer's disease risk genes MS4A4A and MS4A6A cooperate to negatively regulate TREM2 and microglia states[J]. Neuron, 2026, 114(5): 836-849.e11. https://doi.org/10.1016/j.neuron.2025.11.022
+[S0187] MUMMERY CJ, MAYORGA AJ, SIMMONS A, et al. The TREM2 agonistic antibody AL002 in early Alzheimer's disease: a phase 2 randomized trial[J]. Nature medicine, 2026, 32(5): 1708-1716. https://doi.org/10.1038/s41591-026-04273-1
+[S0188] LONG H, SIMMONS A, MAYORGA A, et al. Preclinical and first-in-human evaluation of AL002, a novel TREM2 agonistic antibody for Alzheimer's disease[J]. Alzheimer's research & therapy, 2024, 16(1): 235. https://doi.org/10.1186/s13195-024-01599-1
+[S0189] SCHLEPCKOW K, MONROE KM, KLEINBERGER G, et al. Enhancing protective microglial activities with a dual function TREM2 antibody to the stalk region[J]. EMBO molecular medicine, 2020, 12(4): e11227. https://doi.org/10.15252/emmm.201911227
+[S0190] VAN LENGERICH B, ZHAN L, XIA D, et al. A TREM2-activating antibody with a blood-brain barrier transport vehicle enhances microglial metabolism in Alzheimer's disease models[J]. Nature neuroscience, 2023, 26(3): 416-429. https://doi.org/10.1038/s41593-022-01240-0
+[S0191] DEJANOVIC B, FIGLEY MD, WEISMAN E, et al. Preclinical and first-in-human evaluation of VG-3927/SAR448851, an oral small-molecule TREM2 agonist for Alzheimer's disease[J]. Science translational medicine, 2026, 18(871): eaec5740. https://doi.org/10.1126/scitranslmed.aec5740
+[S0192] ISING C, VENEGAS C, ZHANG S, et al. NLRP3 inflammasome activation drives tau pathology[J]. Nature, 2019, 575(7784): 669-673. https://doi.org/10.1038/s41586-019-1769-z
+[S0193] CARPANINI SM, TORVELL M, BEVAN RJ, et al. Terminal complement pathway activation drives synaptic loss in Alzheimer's disease models[J]. Acta neuropathologica communications, 2022, 10(1): 99. https://doi.org/10.1186/s40478-022-01404-w
+[S0194] DEJANOVIC B, WU T, TSAI MC, et al. Complement C1q-dependent excitatory and inhibitory synapse elimination by astrocytes and microglia in Alzheimer's disease mouse models[J]. Nature aging, 2022, 2(9): 837-850. https://doi.org/10.1038/s43587-022-00281-1
+[S0195] Alector Inc. A Phase 2 Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of AL002 in Participants With Early Alzheimer's Disease: NCT04592874[EB/OL]. ClinicalTrials.gov, 2021[2026-10-26]. https://clinicaltrials.gov/study/NCT04592874. https://clinicaltrials.gov/study/NCT04592874
+[S0196] Alector Inc. A Multicenter, Long-term Extension Study to Evaluate the Safety, Tolerability, and Efficacy of AL002 in Participants With Alzheimer's Disease: NCT05744401[EB/OL]. ClinicalTrials.gov, 2023[2026-10-26]. https://clinicaltrials.gov/study/NCT05744401. https://clinicaltrials.gov/study/NCT05744401
+[S0197] Alector Inc. A Phase I Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Single and Multiple Doses of AL003 in Healthy Participants and in Participants With Mild to Moderate Alzheimer's Disease: NCT03822208[EB/OL]. ClinicalTrials.gov, 2019[2026-10-26]. https://clinicaltrials.gov/study/NCT03822208. https://clinicaltrials.gov/study/NCT03822208
+[S0198] Denali Therapeutics Inc. A Phase 1, Randomized, Placebo-Controlled, Double-Blind, Single Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of DNL919 in Healthy Participants: NCT05450549[EB/OL]. ClinicalTrials.gov, 2022[2026-10-26]. https://clinicaltrials.gov/study/NCT05450549. https://clinicaltrials.gov/study/NCT05450549
+[S0199] Vigil Neuroscience, Inc. A Phase 1, First-in-human, Randomized, Double-blind, Placebo-controlled, Single and Multiple Ascending Dose Study in Healthy Adults and Open-label Single Dose Study in Patients With Alzheimer's Disease to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of VG-3927: NCT06343636[EB/OL]. ClinicalTrials.gov, 2023[2026-10-26]. https://clinicaltrials.gov/study/NCT06343636. https://clinicaltrials.gov/study/NCT06343636
+[S0200] Sanofi. A Phase 2, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of 48-week SAR448851 Treatment Followed by Open-label Extension in Participants With Early Alzheimer's Disease: NCT07688213[EB/OL]. ClinicalTrials.gov, 2026[2026-10-26]. https://clinicaltrials.gov/study/NCT07688213. https://clinicaltrials.gov/study/NCT07688213
+[S0201] Novartis Pharmaceuticals. A Phase 2, Randomized, Double-blind, Placebo-controlled Parallel Group Study of VHB937 in Amyotrophic Lateral Sclerosis (ALS) Over 40 Weeks Followed by an Open Label Extension (ASTRALS): NCT06643481[EB/OL]. ClinicalTrials.gov, 2024[2026-10-26]. https://clinicaltrials.gov/study/NCT06643481. https://clinicaltrials.gov/study/NCT06643481
+[S0202] Novartis Pharmaceuticals. A Randomized, Placebo-controlled, Parallel Group, 72-week Study to Evaluate the Efficacy and Safety of VHB937 in Participants With Early Alzheimer's Disease Followed by an Extension: NCT07094516[EB/OL]. ClinicalTrials.gov, 2025[2026-10-26]. https://clinicaltrials.gov/study/NCT07094516. https://clinicaltrials.gov/study/NCT07094516
+[S0203] Zomagen Biosciences Ltd. A Phase 2a, Single Site, Open-Label Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of VTX3232 in Participants With Early-Stage Parkinson's Disease: NCT06556173[EB/OL]. ClinicalTrials.gov, 2024[2026-10-26]. https://clinicaltrials.gov/study/NCT06556173. https://clinicaltrials.gov/study/NCT06556173
+[S0204] Cambridge University Hospitals NHS Foundation Trust. Anti-inflammatory Intervention With Dapansutrile (OLT1177®) for Parkinson's Disease Modification (DAPA-PD): A Randomised Double-Blind, Placebo-Controlled Phase II Trial: NCT07157735[EB/OL]. ClinicalTrials.gov, 2026[2026-10-26]. https://clinicaltrials.gov/study/NCT07157735. https://clinicaltrials.gov/study/NCT07157735
+[S0205] Annexon, Inc. A Randomized, Double-blind, Placebo-controlled Phase 3 Study to Evaluate the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of ANX005 in Subjects With Guillain-Barré Syndrome: NCT04701164[EB/OL]. ClinicalTrials.gov, 2020[2026-10-26]. https://clinicaltrials.gov/study/NCT04701164. https://clinicaltrials.gov/study/NCT04701164
+[S0206] Annexon, Inc. An Open-Label Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Efficacy, and Safety of a Single Dose of ANX005 in Participants With Guillain-Barré Syndrome: NCT07020819[EB/OL]. ClinicalTrials.gov, 2025[2026-10-26]. https://clinicaltrials.gov/study/NCT07020819. https://clinicaltrials.gov/study/NCT07020819
+[S0207] Alector, Inc. Alector Announces Results from AL002 INVOKE-2 Phase 2 Trial in Individuals with Early Alzheimer's Disease and Provides Business Update[EB/OL]. GlobeNewswire, 2024[2026-10-26]. https://www.globenewswire.com/news-release/2024/11/25/2987062/0/en/Alector-Announces-Results-from-AL002-INVOKE-2-Phase-2-Trial-in-Individuals-with-Early-Alzheimer-s-Disease-and-Provides-Business-Update.html. https://www.globenewswire.com/news-release/2024/11/25/2987062/0/en/Alector-Announces-Results-from-AL002-INVOKE-2-Phase-2-Trial-in-Individuals-with-Early-Alzheimer-s-Disease-and-Provides-Business-Update.html
+[S0208] NAJ AC, JUN G, BEECHAM GW, et al. Common variants at MS4A4/MS4A6E, CD2AP, CD33 and EPHA1 are associated with late-onset Alzheimer's disease[J]. Nature genetics, 2011, 43(5): 436-441. https://doi.org/10.1038/ng.801
+[S0209] HOLLINGWORTH P, HAROLD D, SIMS R, et al. Common variants at ABCA7, MS4A6A/MS4A4E, EPHA1, CD33 and CD2AP are associated with Alzheimer's disease[J]. Nature genetics, 2011, 43(5): 429-435. https://doi.org/10.1038/ng.803
+[S0210] Alzforum. Trialists Grapple with How to Outsmart TREM2（AD/PD 2025 会议报道）[EB/OL]. Alzforum, 2025[2026-10-26]. https://www.alzforum.org/print-series/3423841. https://www.alzforum.org/print-series/3423841
