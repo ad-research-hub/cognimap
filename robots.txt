@@ -97,3 +97,5 @@ Allow: /
 Disallow: /stats.html
 
 Sitemap: https://cognimap.top/sitemap.xml
+# 分享页单独一份：1372 条条目页放进主 sitemap 会把首页那三条淹掉
+Sitemap: https://cognimap.top/sitemap-share.xml

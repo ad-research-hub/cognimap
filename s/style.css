@@ -1,0 +1,38 @@
+:root{--bg:#f7f9fc;--card:#fff;--text:#16233a;--dim:#5b6b85;--line:#e2e8f2;
+--accent:#1d4ed8;--soft:#eef3ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header.top{padding:14px 20px;background:#0f2557;color:#dbe6ff;font-size:14px}
+header.top a{color:#fff}
+header.top .sep{opacity:.5;margin:0 6px}
+main{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+h2{font-size:17px;margin:26px 0 10px;padding-left:9px;border-left:3px solid var(--accent)}
+.sub{margin:0 0 12px;color:var(--dim);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{background:var(--soft);color:#24417e;font-size:12.5px;padding:3px 10px;border-radius:99px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
+border-radius:12px;overflow:hidden;font-size:14.5px}
+table th{text-align:left;vertical-align:top;width:132px;padding:10px 12px;background:#f4f7fd;
+color:var(--dim);font-weight:600;border-bottom:1px solid var(--line)}
+table td{padding:10px 12px;border-bottom:1px solid var(--line);word-break:break-word}
+table tr:last-child th,table tr:last-child td{border-bottom:0}
+table.trials th{width:auto;font-size:12.5px}
+table.trials td{font-size:13px}
+section p{margin:0 0 12px}
+.cite{margin-top:26px;background:var(--card);border:1px dashed #c9d6ee;border-radius:12px;padding:14px 16px}
+.cite h2{margin:0 0 8px;font-size:14px;border-left:0;padding-left:0;color:var(--dim)}
+.cite p{margin:0 0 6px;font-size:14px}
+.cite .src{font-size:12.5px;color:var(--dim);word-break:break-all}
+.back{margin:22px 0 6px;font-size:14px}
+footer{max-width:760px;margin:0 auto;padding:18px 20px 40px;color:#7a8aa5;font-size:12.5px;
+border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+@media(max-width:520px){
+  h1{font-size:21px} main{padding:20px 14px 8px}
+  table th{width:96px;font-size:13px;padding:8px 10px} table td{font-size:13.5px;padding:8px 10px}
+}
