@@ -1,10 +1,99 @@
-# 脑智图谱 CogniMap
-# 这个文件只管「搜索爬虫能不能抓」，跟 Cloudflare 的 AI 爬虫策略是两回事。
+# 脑智图谱 CogniMap · robots.txt
+# 2026-12-08 重写：原来只有一行 User-agent: *，这次按厂商逐个具名放开，
+# 目的是「明确表态欢迎 AI 抓取」，而不是靠通配符让别人自己猜。
+#
+# 两点说明，免得以后看不懂这个文件：
+# 1. 具名的每一组都必须单独写 Disallow /stats.html。robots 的规则是
+#    「先匹配自己的组，匹配不到才看 * 组」，所以只把 Disallow 写在 * 组里，
+#    上面这些具名爬虫反而会无视它，把内部看板也抓走。
+# 2. 国内几家（豆包、元宝、混元、Kimi、通义、智谱、DeepSeek、MiniMax、商汤）
+#    没有公开的官方 UA 文档，下面用的是社区常用写法。写上不保证命中，
+#    也不会产生副作用——末尾 * 组仍然兜底所有没列到的爬虫。
 
+# ---------------------------------------------------------------- 搜索
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: Baiduspider
+User-agent: YandexBot
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- OpenAI
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- Anthropic
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- Google AI
+# Google-Extended 不是抓取用的 UA，是 robots 里的一个授权令牌，
+# 放在这里是为了对 Gemini 训练明确表态「允许」。
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- Apple / Meta
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: FacebookBot
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- 其他国际厂商
+User-agent: Amazonbot
+User-agent: CCBot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: YouBot
+User-agent: Timpibot
+User-agent: Omgilibot
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- 国内厂商
+User-agent: Bytespider
+User-agent: ToutiaoSpider
+User-agent: DoubaoBot
+User-agent: Doubao
+User-agent: YuanbaoBot
+User-agent: Yuanbao
+User-agent: HunyuanBot
+User-agent: Hunyuan
+User-agent: KimiBot
+User-agent: MoonshotBot
+User-agent: Moonshot
+User-agent: QwenBot
+User-agent: TongyiBot
+User-agent: ChatGLMBot
+User-agent: ZhipuBot
+User-agent: DeepSeekBot
+User-agent: MiniMaxBot
+User-agent: SenseTimeBot
+Allow: /
+Disallow: /stats.html
+
+# ---------------------------------------------------------------- 兜底
+# 上面没列到的一切爬虫（包括以后新出的）都走这一组
 User-agent: *
 Allow: /
-
-# 访问统计看板是内部工具页，没有检索价值，别再让爬虫浪费配额
 Disallow: /stats.html
 
 Sitemap: https://cognimap.top/sitemap.xml
