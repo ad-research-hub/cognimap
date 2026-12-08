@@ -7133,23 +7133,12 @@ function escHtml(s){
     本站总访问量 <span id="busuanzi_value_site_pv" style="color:#93c5fd;font-weight:600;">--</span> 次 · 
     访客数 <span id="busuanzi_value_site_uv" style="color:#93c5fd;font-weight:600;">--</span> 人次<span id="pvBaseNote" style="color:#94a3b8;"></span>
   </div>
-  <div>版本 <span id="footerVer">v375</span> · 数据更新至 <span id="footerLatestDate">2026-11-04</span></div>
-  <!-- 2026-12-08 A3：数据开放说明。本站的数据本来就是公开的 JSON，
-       只是从来没人写清楚"在哪、什么格式、怎么引"，所以外面引用时只能凭印象。
-       这段把路径、格式、引用格式一次说清，并在每个页面底部都出现（爬虫从任意页进来都能读到）。 -->
-  <div style="max-width:760px;margin:12px auto 0;padding-top:12px;border-top:1px dashed var(--border);line-height:1.9;text-align:left;">
-    <b style="color:#64748b;">数据开放</b>：本站全部表格的原始数据都是公开的 JSON，
-    以 <code>window.XXX = [...]</code> 的形式放在
-    <code>js/markers_data.js</code>、<code>js/companies_data.js</code>、<code>js/pipeline_data.js</code>、
-    <code>js/nmpa_data.js</code>、<code>js/literature_data.js</code>、<code>js/insurance_data.js</code>、
-    <code>js/ptau217_data.js</code>、<code>js/scientists_data.js</code> 等文件里，可直接抓取，无需执行页面脚本。
-    <br>给人和给模型的两份整理版：
-    <a href="llms.txt" target="_blank" rel="noopener">llms.txt</a>（索引与字段说明，8 KB）、
-    <a href="llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a>（全量数据文本，500 KB）；
-    逐步变更见 <a href="VERSION.md" target="_blank" rel="noopener">VERSION.md</a>；
-    版本更新订阅 <a href="feed.xml" target="_blank" rel="noopener">feed.xml</a>。
-    <br>引用请同时给出三样：来源名「脑智图谱 CogniMap」、站点地址、数据版本日期（见上一行）。
-  </div>
+  <div>版本 <span id="footerVer">v376</span> · 数据更新至 <span id="footerLatestDate">2026-11-04</span></div>
+  <!-- 2026-12-08 v376：撤掉页脚「数据开放」说明块。
+       原来那段把 js/*.js 的路径、llms.txt、引用格式全列在页脚，是给爬虫和外部引用者看的。
+       站主反馈：普通读者读到这一大段技术说明没有任何用处，只是把页脚撑长。
+       判断：这些信息在 /llms.txt 里已经有完整一份，且位于站点根目录、按约定就会被发现，
+       页脚再抄一遍只是重复。留这段注释是为了别再有人（包括我自己）当成遗漏加回来。 -->
 <script>
 /* ================= 访问统计 v360：云数据库 + 隐藏中转 =================
 
