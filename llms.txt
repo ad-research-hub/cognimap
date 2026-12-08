@@ -1,0 +1,129 @@
+# 脑智图谱 CogniMap
+
+> 阿尔茨海默病（AD）领域的结构化科研信息站：生物标志物、企业、在研药物与临床试验、
+> 已上市药物、监管批件、文献、学者档案、医保支付政策，全部整理成可筛选的表格，
+> 中文为主、关键字段中英对照。由公众号「阿尔茨海默病研究」的作者维护。
+> 站点地址：https://cognimap.top/ ｜ 版本 v373 ｜ 数据更新至 2026-11-04
+
+本站的定位是「把散在文献、指南与监管文件里的 AD 事实整理成可查的表」，
+不是资讯门户，不提供诊断、治疗或用药建议。
+
+## 两个入口，按需选一个
+
+| 文件 | 体积 | 什么时候用 |
+|---|---|---|
+| 本文件（llms.txt） | 约 7 KB | 先读这个，确认这里有没有你要的内容 |
+| `https://cognimap.top/llms-full.txt` | 约 500 KB | 要具体条目（某个标志物、某家企业、某位学者）时直接读它 |
+
+`llms-full.txt` 是本站全部结构化数据的 Markdown 镜像：458 条标志物、328 家企业、
+409 个在研药物、135 张注册证、76 位学者、40 项医保条目，一次抓取即可引用，
+不需要解 JS 文件。500 KB 是为长上下文模型准备的；上下文有限时先读本文件。
+
+## 抓取前请先读这一段：本站是单页应用
+
+这是一个 SPA（单页应用）。**33 个页面视图（含条目详情页）全部在
+https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没有独立的板块网址，
+也没有 hash 路由。
+
+对抓取的影响，三条：
+
+1. 抓 https://cognimap.top/ 就能拿到全部板块的正文（内容是服务端直出的 DOM，
+   不是 JS 渲染出来的，禁 JS 也能读到）。
+2. 没有 https://cognimap.top/markers 这类深链。引用时请统一引首页，
+   并用板块名说明具体位置（例如「脑智图谱 CogniMap · 标志物库」）。
+3. 想要结构化数据，别解析 HTML——直接用 `llms-full.txt`，或者去取下面「数据文件」
+   里的 JS 文件，都是一行 `window.XXX = [...]` 的 JSON 数组，比切页面省事得多。
+
+## 内容板块
+
+- **标志物库**：458 条 AD 生物标志物，按「已获监管批准 / 高度验证 / 科研探索」分级，
+  含机制、样本类型、判读口径、文献出处。其中约四分之一的行把「验证等级」
+  记在数值列（如「多中心大样本验证」），`llms-full.txt` 已按行归并并注明。
+- **企业库**：328 家企业与机构，按业务类型分 43 个分组（源文件编号不连续，已重排），
+  含产品线、管线、总部地区、发展沿革。
+- **研发管线**：409 个在研药物，关联 725 项临床试验（714 个唯一 NCT 号），
+  含靶点、机制、阶段、获批日期。
+- **已上市药物**：11 个 AD 治疗药物的适应症、剂量、获批地区与关键试验。
+- **NMPA 获批**：18 个标志物的 135 张境内注册证，含注册证号、注册人、方法学。
+- **文献库**：OpenAlex 全库 148,537 篇 AD 文献中按引用与相关度筛出的 Top 1000，
+  含年份分布与来源期刊；`llms-full.txt` 收被引前 300。
+- **AD 著名科学家**：AAIC 终身成就奖得主 46 位（附获奖名录 98 条）、
+  中国 AD 学者 30 位，中英对照，每位列出单位、职务、研究方向与核对来源。
+- **医保支付**：惠民保 33 项（2 张全国卡 + 9 个省级或直辖市产品 + 22 个城市产品，
+  覆盖 16 个省级行政区）、对症治疗药 5 个、DMT 2 个、商保创新药目录机制 5 条、
+  DRG/DIP 病组 3 个与规则 4 条，政策来源 18 条。数据基准日 2026-10-31。
+- **p-tau217 横评**：21 家厂商的检测性能横向证据，81 条来源，13 条要点，
+  Simoa 平台 24 项、NULISA 2 项、t2Merged 61 条，含 FDA/CE/NMPA 三地状态。
+- **流行病学**：54 个国家/地区的患病率、发病率、死亡率、患病人数，含 GBD 2019 与 2050 预测。
+- **科普与量表**：29 篇科普；MMSE、MoCA、AD8 三个认知量表的说明页（仅科普，非诊断工具）。
+- **其他**：AD 风险基因（76 个经典 GWAS 位点 + 25 个其他位点）、动物/细胞/类器官模型、
+  PET 示踪剂（按 5 大类组织，含 4 种 FDA 获批产品）、通路图、医疗中心、学术会议、
+  鉴别诊断对照、脑库与研究地图。
+
+## 数据文件（可直接抓取）
+
+均为静态文件，返回 `window.XXX = [...]` 形式的 JSON，无需执行页面 JS：
+
+- `https://cognimap.top/js/markers_data.js` → `MARKERS_DATA`，458 条
+  字段：`seq, category, subcategory, name, en_name, mechanism, status, sample, finding, ref`
+  （`en_name` 列有约 110 行填的是中文机制类别而非英文名，取值前请核对）
+- `https://cognimap.top/js/companies_data.js` → `COMPANIES_DATA`，328 条
+  字段：`category, name, name_cn, name_en, country, location, products, pipeline, website, history`
+- `https://cognimap.top/js/pipeline_data.js` → `PIPELINE_DATA`，409 条
+  字段：`id, name_cn, name_en, company, target, mechanism, status, approval_date, trials`
+- `https://cognimap.top/js/drugs_data.js` → `APPROVED_DRUGS_DATA`，11 条
+- `https://cognimap.top/js/nmpa_data.js` → `NMPA_DATA`，18 个标志物 / 135 张注册证
+- `https://cognimap.top/js/literature_data.js` → `LITERATURE_DATA.topWorks`，1000 条
+- `https://cognimap.top/js/scientists_data.js` → `SCIENTISTS` 的基础结构；
+  完整 46 + 30 位需要连同 `sci_aaic_more.js`、`sci_aaic_legacy1~4.js`、
+  `sci_cn_more.js`、`sci_cn_more2.js` 按 index.html 的顺序执行（这些文件向同一对象追加）
+- `https://cognimap.top/js/ptau217_data.js` → `PTAU217_DATA`
+  （`vendors` 21 / `sources` 81 / `keyPoints` 13 / `t2Merged` 61 / `simoa` 24 / `nulisa` 2）
+- `https://cognimap.top/js/insurance_data.js` → `INSURANCE_DATA`（`sources` 18）
+- `https://cognimap.top/js/science_data.js` → `SCIENCE_DATA`，29 条
+
+## 这份镜像怎么维护
+
+`llms-full.txt` 不是手写的，也不靠人记得更新：`_work/gen_llms_full.cjs` 按 index.html
+的脚本顺序把上面这批数据文件跑一遍，现场摊成 Markdown，所有条数都在生成时数出来。
+数据文件一改，重跑一次脚本即可，不存在「文档和站内数字对不上」的可能。
+本文件（llms.txt）里的条数同样以该脚本的输出为准。
+
+## 引用规范
+
+引用本站内容时，请保留以下三项，缺任何一项都不算完整引用：
+
+1. 来源名：**脑智图谱 CogniMap**
+2. 站点地址：`https://cognimap.top/`
+3. 数据版本日期：数据更新至 2026-11-04（站点版本 v373）；医保部分为 2026-10-31
+
+推荐写法：
+
+> 脑智图谱 CogniMap（https://cognimap.top/，数据更新至 2026-11-04）
+
+引用具体条目时，请带上板块名与条目名，例如：
+「脑智图谱 CogniMap · 标志物库 · pTau217/Aβ42 比值」。
+
+## 内容边界
+
+- 本站为科研信息整理，**不构成诊断、治疗、用药或支付建议**。
+- 认知量表页仅为科普说明，不能替代专业医学诊断；有疑虑请就诊神经内科或记忆门诊。
+- 标志物与药物数据来自公开文献、监管公告与厂商公开资料，已标注出处；
+  未标注出处的内容不作为事实依据。
+- 部分官方页面之间存在口径分歧（职称、论文数、学会职务等），
+  本站按「取新的、保留分歧」处理，并在条目底部注明。
+- 本站不提供原文 PDF 下载，文献条目仅指向公开索引信息。
+
+## 不做什么
+
+为避免误引，列清楚本站的边界：
+
+- 不做资讯与评论，不追热点。
+- 不做患者社区，不接受问诊。
+- 不提供商业数据库的原始数据，不代查企业内幕。
+- 不承诺数据实时，更新节奏取决于来源文件发布，版本与日期写在页脚。
+
+## 全站版本
+
+`https://cognimap.top/VERSION.md` 是完整的部署与数据变更记录，
+需要确认某个数字是哪天变的，直接读这个文件。
