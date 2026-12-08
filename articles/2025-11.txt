@@ -1,4 +1,4 @@
-# 阿尔茨海默病研究 · 2025-11（82 篇）
+# 阿尔茨海默病研究 · 2025-11（81 篇）
 
 来源：微信公众号「阿尔茨海默病研究」，作者 Archie_AD。
 用途：供检索与引用；每篇保留原文链接，引用请回到原文。
@@ -10368,94 +10368,6 @@ Aβ阴性但tau阳性患者是否有效
 如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-## 【诊断】pTau181受到肾功能和血脑屏障干扰，阈值约260 fg/mL
-
-- 日期：2025-11-27
-- 原文：https://mp.weixin.qq.com/s/ntr79TPL5aIVMEcanVIM2A
-- 配图：2 张
-
-“关键词：” AD，血液生物标志物，p‑tau181，Aβ42/40，肾功能，血脑屏障，纵向监测，ROC
-
-“keyword：” AD, blood biomarkers, p‑tau181, Aβ42/40, renal function, blood–brain barrier, longitudinal monitoring, ROC
-
-“期刊名：” 《Alzheimer’s & Dementia: Diagnosis, Assessment & Disease Monitoring》 影响因子（IF）：4.4；分区（JCR）：Q1
-
-“标题：” 阿尔茨海默病血液生物标志物：可靠变化阈值及肾功能与血脑屏障的影响（英文：Blood biomarkers for Alzheimer’s disease: Reliable change and impacts of renal and blood–brain barrier function）
-
-“第一作者及单位：” Anders Behrens，布莱金厄理工学院健康系；布莱金厄医院内科（瑞典卡尔斯克鲁纳）
-
-“发表时间：” 2025年
-
-“主要结论概要：” 血清p‑tau181在记忆门诊人群中重复测量变异较大，判定“真实变化”需约≥143 fg/mL；Aβ42/40相对稳定但诊断效能较差。肾功能与血脑屏障完整性显著影响血中p‑tau181水平，而对Aβ42/40无显著影响，纵向解读需同步考虑eGFR与Q_alb等因素[1]。
-
-研究设计与队列
-
-单中心记忆门诊连续入组57例疑似认知障碍患者，基线行腰穿与血样采集，2–4周后复采血样（中位随访27天）。血清p‑tau181采用MSD S‑PLEX，血浆Aβ42/40采用MSD V‑PLEX；CSF核心标志物用Fujirebio LUMIPULSE，按ATN框架判定A+与A+/T+[1]。男性Q_alb显著高于女性（p<0.001），为血–脑屏障（BBB）影响分析提供差异基础[1]。
-
-变异性与“可靠变化”阈值
-
-p‑tau181两次测量相关系数r=0.68，Bland–Altman 95%一致性限界±173 fg/mL；单侧检验下约>143 fg/mL方可判定“真实变化”，仪器层面CV均值仅4.1%，提示变异主要来自生物学而非分析学因素[1]。Aβ42/40复测相关r=0.995，95%分位一致性限界[-0.036, 0.028]，提示稳定但幅度窄、临床判别力有限[1]。既往健康人群的生物学变异也发现个体内“尖峰”波动，提醒单次异常值需谨慎解读[2]。
-
-〔图 1〕
-
-图1（B）Bland–Altman图：血清p‑tau181两次测量差值与均值关系；虚线为均值差与95%一致性限界。显示个体内变异幅度较大。
-
-图1（D）Bland–Altman图：血浆Aβ42/40两次测量差值与均值关系；区间窄、复测稳定。
-
-肾功能与血脑屏障的影响
-
-以p‑tau血/脑分布比（s‑p‑tau181/CSF‑p‑tau181）为因变量，Q_alb与eGFR均为显著预测因子：p‑tau比=0.2×Q_alb − 0.04×eGFR + 5.5（R²=0.27）[1]。当CSF‑p‑tau181取本队列中位数53 ng/L时，Q_alb较高且eGFR较低者估算s‑p‑tau181可较相反状况高出约74%[1]。证据支持：BBB完整性下降与肾清除受损均可升高血中p‑tau信号，而Aβ42/40未见类似关联[1]。社区与临床研究亦提示肾功能是p‑tau混杂因素，且采用p‑tau/total‑tau比值可显著缓解肾功能影响[4]。
-
-诊断效能与阈值
-
-基线样本中，血清p‑tau181区分CSF A+的AUC=0.79，区分A+/T+的AUC=0.82；最佳截点约260 fg/mL（不同结局下约259–261 fg/mL）。纳入复测样本后AUC降至0.75与0.73，提示体液标志物存在时间波动[1]。Aβ42/40与CSF对应指标无相关，本研究未进一步报告其诊断效能[1]。真实世界记忆门诊研究中p‑tau181 AUC约0.77相近[7]；而p‑tau217的磷酸化/非磷酸化比在多中心显示AUC>0.95，更具稳健性[5]。
-
-〔图 2〕
-
-图2（A）ROC曲线：血清p‑tau181判别CSF A+；AUC=0.79。
-
-图2（B）ROC曲线：判别CSF A+/T+；AUC=0.82。
-
-临床解读要点
-
-纵向监测：对单个患者，p‑tau181变动需超过约143 fg/mL才有较高把握代表“真实变化”；小幅波动更可能来自生物学或前分析变异[1][2]。
-
-报告配套信息：建议同时给出eGFR与Q_alb（若可得），并在解释中提示肾功能不全、BBB受损、男性可能导致p‑tau181偏高[1][4]。
-
-检测策略：Aβ42/40可用于稳定复测但判别力有限；若可及，考虑引入p‑tau217分型或p‑tau/total‑tau比值以提升稳健性[4][5]。
-
-截点使用：约260 fg/mL在本队列对A+/T+表现较佳，但跨平台与人群需重新校准[1][6]。
-
-相关研究
-
-生物学变异：健康中年队列给出p‑tau181参考变化值（增加约+62%，降低约−38%），分析学变异较小，与本研究一致[2]。
-
-混杂与缓解：肾功能影响p‑tau181/217的证据稳健；以p‑tau/总tau比值可显著缓解肾功能关联[4]。
-
-方法学差异：Aβ42/40的免疫法与质谱法头对头比较显示前者判别力较弱，折现幅度仅10%–20%限制其诊断用途[6]。
-
-真实世界效能：记忆门诊大型队列验证p‑tau181预测价值[7]；基层与专科多队列提示p‑tau217相关比值在转诊策略上更具潜力[5]。
-
-参考文献
-
-[1] Behrens, Anders et al. “Blood biomarkers for Alzheimer’s disease: Reliable change and impacts of renal and blood–brain barrier function.” Alzheimer’s & Dementia: Diagnosis, Assessment & Disease Monitoring 17 (2025): e70181. doi:10.1002/dad2.70181
-
-[2] Brum, WS et al. “Biological variation estimates of Alzheimer’s disease plasma biomarkers in healthy individuals.” Alzheimer’s & Dementia 20,2 (2023): 1284-1297.
-
-[3] Mielke, MM et al. “Performance of plasma phosphorylated tau 181 and 217 in the community.” Nature Medicine 28,7 (2022): 1398-1405.
-
-[4] Janelidze, S et al. “Mitigating the Associations of Kidney Dysfunction With Blood Biomarkers of Alzheimer Disease by Using Phosphorylated Tau to Total Tau Ratios.” JAMA Neurology 80,5 (2023): 516-522.
-
-[5] Palmqvist, S et al. “Blood Biomarkers to Detect Alzheimer Disease in Primary Care and Secondary Care.” JAMA 332,15 (2024): 1245.
-
-[6] Janelidze, S et al. “Head-to-Head Comparison of 8 Plasma Amyloid-β 42/40 Assays in Alzheimer Disease.” JAMA Neurology 78,11 (2021): 1375-1382.
-
-[7] Cano, A et al. “Clinical value of plasma pTau181 to predict Alzheimer’s disease pathology in a large real-world cohort of a memory clinic.” eBioMedicine 108 (2024): 105345.
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
 ## 【机制】Tau蛋白抗体如何识别关键序列VQIINK
 

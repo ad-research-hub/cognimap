@@ -6,8 +6,29 @@
 <atom:link href="https://cognimap.top/feed.xml" rel="self" type="application/rss+xml"/>
 <description>阿尔茨海默病结构化科研数据库的版本更新记录。每次发布一个新版本，条目摘要说明这一版改了什么。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 01:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
 <generator>gen_feed.cjs</generator>
+  <item>
+    <title>v380　文章存档复核：正文判重去掉 114 条重复，修 1 处残留标签</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v380-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+    <description>v379 上线后通读了一遍全部产物，查出四类问题，逐条修完再重推。 一、重复推送：同一篇正文被推了多次，最极端的一篇招募贴推了 12 次，日期跨两个月。 按正文指纹（段落文字 + 图片键序列）判重，保留最早那条，3,851 篇收成 3,737 篇， 判为重复 114 条。只看标题不行——有 7 组标题相同但正文不同（改版重发），那些全留；</description>
+  </item>
+  <item>
+    <title>v379　公众号文章存档上线：3,851 篇按月镜像，页面 + 纯文本 + 图片走 R2</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v379-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+    <description>站主要求导出公众号「阿尔茨海默病研究」的全部文章，测算体积后选 C 方案 （去通用首尾图 + 转 webp），目标是这些文章能被 AI 抓到，且能按每周约 100 篇继续增长。 抓取结果：清单 3,939 篇，落到 3,851 篇，缺 98 篇。缺的两类原因都查过： 个别是发布者已删除（正文只剩「该内容已被发布者删除」的提示页），</description>
+  </item>
+  <item>
+    <title>v378　AD智能助手：首屏问答入口 + 在线状态</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v378-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+    <description>站主反馈「主站上面没有看到ai对话框」。定位属实：问答此前只存在于论坛 （bbs.cognimap.top 右下悬浮面板），主站从首屏到页脚没有任何入口。 位置与形态：卡片插在英雄区与论坛入口之间，距页首 402 px（1280×1500 视口实测）， 宽 1217 px、高 206 px，未提问时约占一屏的七分之一，提问后向下生长。</description>
+  </item>
   <item>
     <title>v377　星图文本镜像上线：AI 终于能读到星图正文</title>
     <link>https://cognimap.top/</link>
@@ -41,7 +62,7 @@
     <link>https://cognimap.top/</link>
     <guid isPermaLink="false">cognimap-v373-2026-11-17</guid>
     <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 触发：用户截图圈住右上角，指出按钮太多、竖着堆，把蓝色页眉撑得太高。   · 根因不是&quot;按钮太多&quot;，是 .nav-actions 这条规则从来就没写过——它是个没有样式的 div，     而里面的搜索按钮和主题按钮都带 display:flex（块级），块级元素各占一行；     论坛按钮是 inline-flex 才跟它们错行。四个控件于是摞成四行，一行 34px 加内边距，</description>
+    <description>· 触发：用户截图圈住右上角，指出按钮太多、竖着堆，蓝色页眉被撑得太高。   · 根因不是&quot;按钮太多&quot;，是 .nav-actions 这条规则从来就没写过——它是个没有样式的 div，     而里面的搜索按钮和主题按钮都带 display:flex（块级），块级元素各占一行；     论坛按钮是 inline-flex 才跟它们错行。四个控件于是摞成四行，一行 34px 加内边距，</description>
   </item>
   <item>
     <title>v372　科学家卡片改成两层：点开原位扩展、再次点击缩回</title>
@@ -51,11 +72,11 @@
     <description>· 触发：用户看完 v371 的页面提了四条——外国专家名字要本国语言或英文名在前、中文译名在后；     姓名和单位职务这些基础信息放第一层，点开才看详细介绍；用&quot;原卡片扩展&quot;而不是跳转；     扩展和缩回都得有动画，别的卡片顺着扩展方向让开，缩回时归位保持紧密排列，中外两栏都要。   · 姓名顺序按两栏分开处理，不是一刀切。外国专家 h3 是「Adesola Ogunniyi + 阿德索拉·奥贡尼伊</description>
   </item>
   <item>
-    <title>v371　同日补丁：把 61 条来源链接逐条点了一遍</title>
+    <title>v371　同日补丁：61 条来源链接逐条点了一遍</title>
     <link>https://cognimap.top/</link>
     <guid isPermaLink="false">cognimap-v371-2026-11-04</guid>
     <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 起因：v370 写完就上线，链接只是&quot;从搜索结果里摘下来的&quot;，没人保证点得开。     这次把 30 位中国科学家的 61 条来源链接全部用 curl 逐条打了一遍（带浏览器 UA），     异常的去查原因，能换的换、能修的修。   · 改掉的 5 条：</description>
+    <description>· 起因：v370 写完就上线，链接只是&quot;从搜索结果里摘下来的&quot;，没人保证点得开。     这次对 30 位中国科学家的 61 条来源链接全部用 curl 逐条打了一遍（带浏览器 UA），     异常的去查原因，能换的换、能修的修。   · 改掉的 5 条：</description>
   </item>
   <item>
     <title>v370　中国科学家从 8 位扩到 30 位，覆盖 18 个省市</title>
@@ -90,28 +111,7 @@
     <link>https://cognimap.top/</link>
     <guid isPermaLink="false">cognimap-v366-2026-11-03</guid>
     <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 用户反馈：提示要出现在「全景导航」卡片下面，而不是「首页」两个字下面；伸出后要把下面的     内容挤下去；打开主站自动显示、几秒后收回；色块要和全景导航同一套配色。   · 撤掉 v363 那套挂在导航上的 .nav-bbs-wrap / .nav-bbs-tip（连同它的 :hover、     :focus-visible、桥接区、bbs-peek 脉冲动画和 localStorage 门），导航恢复成普通的「首页」。</description>
-  </item>
-  <item>
-    <title>v365　悬停标签为什么&quot;看不到&quot;：一次真实的根因修复 + 首次到访自动露出</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v365-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 现象：v363 的悬停标签上线后，用户两次反馈&quot;鼠标放上去没变化&quot;。本次用 CDP 真的把鼠标     移到「首页」上实测，结论分两半——     ① 提示本身是好的：触发后 opacity 0→1、visibility hidden→visible、标签矩形 y=113 正好在        导航下沿，elementFromPoint 命中的就是标签本身，点得中、没被遮挡。</description>
-  </item>
-  <item>
-    <title>v364　右上角常驻论坛入口</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v364-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 承 v363：悬停标签是&quot;顺带发现&quot;，但它只在桌面端存在——≤768px 整条 .nav-links 是隐藏的，     手机上没有任何进论坛的路。所以在 .nav-actions 里加一个常驻按钮「💬 CogniMap学术论坛」，     新窗口打开 bbs.cognimap.top，配色用青→蓝渐变与右上角另外三个白色半透明控件区分开。   · ≤980px 收起按钮文字、只留图标（title 仍是全名）：右上角已有搜索、主题、家属版三个控件，</description>
-  </item>
-  <item>
-    <title>v363　首页论坛入口 + 页脚日期改为真抓取</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v363-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 首页导航第一项「首页」下方加悬停标签「CogniMap学术论坛」，点击新窗口进 bbs.cognimap.top。     做法：把「首页」用一个 .nav-bbs-wrap 的 span 包起来定位，标签是同级 &lt;a，     用 :hover 出、::after 补 8px 桥接区（鼠标从「首页」往下挪的途中不能断），     200ms 渐变 + visibility 过渡，避免&quot;闪出来&quot;。键盘 Tab 到标签时同样展开（:focus-visible）。</description>
+    <description>· 用户反馈：提示要出现在「全景导航」卡片下面，而不是「首页」两个字下面；伸出后下方的     内容挤下去；打开主站自动显示、几秒后收回；色块要和全景导航同一套配色。   · 撤掉 v363 那套挂在导航上的 .nav-bbs-wrap / .nav-bbs-tip（连同它的 :hover、     :focus-visible、桥接区、bbs-peek 脉冲动画和 localStorage 门），导航恢复成普通的「首页」。</description>
   </item>
 </channel>
 </rss>

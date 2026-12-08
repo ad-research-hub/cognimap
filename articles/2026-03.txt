@@ -1,4 +1,4 @@
-# 阿尔茨海默病研究 · 2026-03（272 篇）
+# 阿尔茨海默病研究 · 2026-03（265 篇）
 
 来源：微信公众号「阿尔茨海默病研究」，作者 Archie_AD。
 用途：供检索与引用；每篇保留原文链接，引用请回到原文。
@@ -1860,52 +1860,6 @@ keyword： Alzheimer's, proteomics, microglia, mitochondria, immune response
 
 辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
 
-## 全新p-tau检测抗体，提升阿尔茨海默病诊断精度
-
-- 日期：2026-03-03
-- 原文：https://mp.weixin.qq.com/s/L-QYgcu-WodiP6tj7NcexQ
-- 配图：3 张
-
-关键词：阿尔茨海默病, tau蛋白, 生物标志物, 多克隆抗体, 血浆检测
-
-keyword：Alzheimer's disease, tau protein, biomarker, polyclonal antibody, plasma assay
-
-期刊名：《Scientific Reports》影响因子（IF）：4.6，分区（JCR）：Q1
-
-标题：Quantification of plasma tau species containing the proline-rich region as a biomarker in Alzheimer's disease（富含脯氨酸区域的血浆tau物种定量作为阿尔茨海默病生物标志物）
-
-第一作者及单位：Mohammad Arastoo（阿伯丁大学医学科学研究所）、Lewis K. Penny（阿伯丁大学医学科学研究所）等
-
-发表时间：2025年11月25日
-
-主要结论概要：本研究开发了一种针对tau蛋白富含脯氨酸区域的多克隆抗体（P.pAb），通过Simoa技术检测血浆中多种tau片段，能有效区分阿尔茨海默病患者与认知正常个体，且性能优于传统总tau assay，为AD诊断和疾病监测提供了新工具。
-
-tau蛋白在阿尔茨海默病病理中扮演核心角色，其过度磷酸化和截断片段的形成与神经元损伤密切相关。当前血浆生物标志物如pTau217虽具高诊断价值，但依赖于单克隆抗体，仅能检测有限表位，可能遗漏关键小片段信息。该研究通过超免疫绵羊生成亲和纯化的多克隆抗体P.pAb，靶向tau蛋白的113-251区域（富含脯氨酸结构域），旨在捕获更广泛的tau物种，提升检测灵敏度。
-
-〔图 1〕
-
-如图1所示，既往研究通过质谱分析脑脊液tau片段，但传统单克隆抗体无法覆盖全部片段，而P.pAb能识别蓝色框内区域，为血浆检测奠定基础。研究团队通过ELISA和表面等离子共振验证P.pAb对全长tau和113-251肽段的高亲和力，EC50低至0.09 nM，且能结合小至13个氨基酸的片段，凸显其多表位优势。
-
-在临床验证中，研究选取TRx-GTD-025队列的43名AD患者和45名认知正常个体血浆样本，先使用商业试剂盒确认NfL和pTau217水平符合AD神经退行性特征（AD组NfL升高1.6倍，pTau217升高3倍）。随后，构建两种Simoa assay：P.pAb自身配对（P.pAb-P.pAb）和pTau217单抗捕获与P.pAb检测（pTau217-P.pAb）。结果显示，P.pAb-P.pab assay中AD组血浆浓度较CU组升高1.4倍（20.2 pg/mL vs. 14.7 pg/mL, p<0.0001），而pTau217-P.pAb assay升高2.8倍（375.8 pg/mL vs. 149 pg/mL, p<0.001），均显著区分两组。
-
-〔图 2〕
-
-图5-A和5-B证实商业标志物在队列中的有效性，为P.pAb assay提供基准。进一步通过ROC分析，P.pAb-P.pAb和pTau217-P.pAb的AUC分别为0.731和0.760，虽低于商业pTau217 assay（AUC=0.839），但通过亚组分析（仅纳入pTau217>0.63 pg/mL的AD样本），AUC提升至0.808和0.904，灵敏度达78%和96%。尤为关键的是，传统商业T-tau assay无法区分AD与CU（p=0.82），而P.pAb-P.pAb在基线样本中还能区分疾病进展者与非进展者（升高1.7倍，p=0.0035），预示其预后潜力。
-
-〔图 3〕
-
-图10直观对比传统T-tau与P.pAb assay的性能差异，突出新方法的临床相关性。尽管pTau217-P.pAb assay灵敏度较低，但其高信号输出可能简化检测流程，无需超灵敏技术。研究者指出，未来需通过IP-MS明确片段组成，并探索混合单抗策略以提升批间一致性。
-
-参考文献
-
-[1] Arastoo, Mohammad et al. “Quantification of plasma tau species containing the proline-rich region as a biomarker in Alzheimer's disease.” Scientific Reports vol. 15,41881 (2025). https://doi.org/10.1038/s41598-025-25864-x
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
 ## 数据驱动框架优化Donanemab治疗方案：平衡疗效与ARIA副作用
 
 - 日期：2026-03-03
@@ -1953,116 +1907,6 @@ keyword：Alzheimer's, amyloid-beta aggregation, monoclonal antibodies, optimal 
 [4] Hardy, J. & Selkoe, D. J. “The amyloid hypothesis of Alzheimer's disease: progress and problems on the road to therapeutics.” Science, vol. 297, 353–356 (2002).
 
 [5] Swanson, C. J. et al. “A randomized, double-blind, phase 2b proof-of-concept clinical trial in early Alzheimer's disease with lecanemab.” Alzheimers Res Ther, vol. 13, 80 (2021).
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-## 大语言模型如何革新阿尔茨海默病临床数据分析,GPT-4表现最佳
-
-- 日期：2026-03-03
-- 原文：https://mp.weixin.qq.com/s/fGkQn9dZM5jvU6fLyXVx-A
-- 配图：2 张
-
-关键词：阿尔茨海默病, 自然语言处理, 大语言模型, GPT-4, Phi-4, DeepSeek, LLaMA
-
-keyword：Alzheimer's disease, natural language processing, large language models, GPT-4, Phi-4, DeepSeek, LLaMA
-
-期刊名：《npj Dementia》影响因子（IF）：6.0（基于2023年数据），分区（JCR）：Q1
-
-标题：中文：比较使用规则自然语言处理、GPT-4、Phi-4、LLaMA和DeepSeek提取阿尔茨海默病表型（英文：Comparing Alzheimer disease phenotype extraction using rule-based natural language processing, GPT-4, Phi-4, LLaMA, and DeepSeek）
-
-第一作者及单位：Inez Y. Oh, 华盛顿大学医学院
-
-发表时间：2025年11月25日
-
-主要结论概要：GPT-4在召回率（median=1）和F1分数（median=0.98）上显著优于其他方法，但规则基础NLP方法精确度最高（median=0.97）；模型选择需根据应用场景权衡精确度、召回率和可扩展性。
-
-阿尔茨海默病（AD）的临床管理高度依赖电子健康记录（EHR）中的非结构化文本数据，但传统方法难以高效提取关键表型。近期，华盛顿大学医学院团队在《npj Dementia》发表研究，系统比较了规则基础自然语言处理（NLP）与四种大语言模型（LLM）——GPT-4、Phi-4、DeepSeek和LLaMA——在AD表型提取中的性能。该研究基于100份真实世界临床笔记，覆盖认知衰退行为指标（如重复陈述、物品错放）、共病（高血压、抑郁）、痴呆家族史、脑影像发现（萎缩、梗死）及生物标志物（如tau蛋白水平）等表型，并以临床专家标注为金标准进行评估[1]。
-
-研究采用零样本和少样本提示策略，结果显示LLM无需复杂提示工程即可达到与规则方法相媲美的性能。其中，GPT-4在召回率和F1分数上表现最优，尤其在提取数值型数据（如MMSE、CDR评分）时近乎完美（F1>0.90），但规则方法在精确度上略胜一筹。这种差异凸显了LLM的泛化能力与规则方法确定性之间的平衡。例如，在提取“脑梗死”表型时，LLM易出现幻觉（如将“慢性小血管缺血”误判为梗死证据），而规则方法因依赖预定义模式而更稳定[1]。
-
-〔图 1〕
-
-如图3所示，GPT-4的召回率中位数达1.0，但精确度波动较大（范围0.71-1.0），而规则方法精确度更集中（中位数0.97）。这种权衡提示，高风险干预（如淀粉样蛋白靶向疗法）需高精确度方法，而大规模筛查可优先高召回模型。
-
-进一步分析发现，LLM的错误多源于训练数据中的模式关联缺乏临床细微知识。例如，LLaMA和DeepSeek在提取家族史表型时表现较差（F1<0.70），而GPT-4能捕捉标注者遗漏的信息（如CT报告中的“年龄相关性体积减少”）。研究还指出，开源模型（如Phi-4）性能接近GPT-4且成本更低，但依赖本地算力，影响可扩展性[1]。
-
-〔图 2〕
-
-图4的热图显示，不同表型下各方法精确度差异显著，如“梗死”表型上所有模型均表现不佳（精确度0.23-0.83），印证了自动化提取需人工监督的必要性。
-
-相关研究
-
-本研究团队前期工作已奠定基础：Oh等人在2023年于《JAMIA Open》发表规则基础NLP管道，首次系统提取AD临床表型，并验证其与专家标注的一致性（Cohen's kappa=0.72-1）[2]。其他经典研究如Bhattarai等（2023）比较了GPT-4与GPT-3.5在癌症表型提取中的性能，强调LLM在EHR分析中的潜力[3]；而Devlin等（2019）提出的BERT模型推动了Transformer架构在医疗NLP中的应用[4]。这些研究共同表明，LLM正逐步改变临床数据挖掘范式，但领域特定优化仍是关键。
-
-参考文献
-
-[1] Oh, Inez Y. et al. “Comparing Alzheimer disease phenotype extraction using rule-based natural language processing, GPT-4, Phi-4, LLaMA, and DeepSeek.” npj Dementia vol. 1,37 (2025). https://doi.org/10.1038/s44400-025-00043-x
-
-[2] Oh, Inez Y. et al. “Extraction of clinical phenotypes for Alzheimer's disease dementia from clinical notes using natural language processing.” JAMIA Open vol. 6,14 (2023).
-
-[3] Bhattarai, K. et al. “Leveraging GPT-4 for identifying cancer phenotypes in electronic health records.” JAMIA Open vol. 7,ooae060 (2024).
-
-[4] Devlin, J. et al. “BERT: Pre-training of deep bidirectional transformers for language understanding.” NAACL HLT 2019, 4171-4186 (2019).
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-## 轴突密度指数成为AD早期诊断和监测生物标志物
-
-- 日期：2026-03-03
-- 原文：https://mp.weixin.qq.com/s/4VmghOUQwLRnb2O1QwYohA
-- 配图：2 张
-
-关键词：阿尔茨海默病, 轴突退化, 扩散MRI, 生物标志物，轴突退化指数
-
-keyword：Alzheimer's, axonal degeneration, diffusion MRI, biomarker
-
-期刊名：《Journal of Clinical Investigation》影响因子（IF）：13.3，分区（JCR）：Q1
-
-标题：早期轴突退化与阿尔茨海默病临床下降的关联通过扩散MRI揭示（Early axonal degeneration linked to clinical decline in Alzheimer's disease progression revealed with diffusion MRI）
-
-第一作者及单位：Zhaoyuan Gong, 美国国立卫生研究院国家老龄化研究所（National Institute on Aging, National Institutes of Health, Baltimore, MD, USA）等
-
-发表时间：2025年
-
-主要结论概要：轴突退化是阿尔茨海默病的早期且有临床意义的特征，轴突密度指数（ADI）作为一种非侵入性生物标志物，在早期检测、预后预测和疾病监测方面表现出卓越敏感性，甚至优于部分传统生物标志物。
-
-阿尔茨海默病（AD）的病理机制复杂，传统淀粉样蛋白（Aβ）和tau蛋白生物标志物虽能识别病理，却常因侵入性、高成本或低可及性限制其临床应用。近年来，轴突退化被视为AD的早期事件，但对其动态轨迹与认知下降的关联仍缺乏深入理解。这项发表于《Journal of Clinical Investigation》的研究通过扩散MRI（dMRI）技术，首次系统揭示了轴突密度指数（ADI）在AD进展中的关键作用，为早期干预提供了新思路。
-
-研究团队利用阿尔茨海默病神经影像倡议（ADNI）数据库的纵向数据，分析了205名参与者（包括117名认知正常者和88名认知受损者）的多壳dMRI、脑脊液（CSF）和PET数据。通过线性混合效应模型，他们比较了三种dMRI生物物理模型（NODDI、C-NODDI和SMI）衍生的ADI值。结果发现，认知受损组的基线ADI值显著低于认知正常组，且随时间推移下降更陡峭（p<10^-6），表明轴突退化在疾病早期就已活跃。尤其值得注意的是，约束型NODDI（C-NODDI）模型在检测轴突完整性变化时表现出最高敏感性，其ADI值能更准确区分组间轨迹。
-
-〔图 1〕
-
-如图2所示，认知受损者的ADI图谱显示区域性值降低，且随时间推移下降明显，而认知正常者变化微小。这种轴突退化的动态变化与临床结局紧密相关：基线ADI值较低预测了更快的认知功能下降（MMSE评分p=0.03；CDR-SB评分p<10^-4），且ADI的纵向减少与认知恶化同步（MMSE p=0.001；CDR-SB p<10^-12）。进一步与CSF和PET生物标志物对比时，ADI在追踪疾病进展方面展现出同等或更优的性能。例如，在预测认知下降时，ADI与淀粉样蛋白PET标志物表现相当，但优于CSF生物标志物，突显其非侵入性和空间分辨率的优势。
-
-〔图 2〕
-
-研究还揭示，轴突健康可能充当认知韧性的指标：部分认知受损者若ADI值较高，其认知下降速度较慢，这提示轴突完整性或能缓冲病理带来的影响。这些发现不仅将轴突退化确立为AD的核心特征，还推动了AT(N)框架的扩展，强调将白质完整性纳入 neurodegeneration（N）组分的重要性。从临床角度看，ADI作为一种低成本、可重复的影像标志物，有望用于患者分层、治疗监测和早期诊断，尤其适合大规模筛查。
-
-相关研究
-
-该研究构建于AD生物标志物研究的基础之上。经典的AT(N)框架由Jack等人[2]提出，将AD生物标志物分为淀粉样蛋白（A）、tau蛋白（T）和神经退化（N），但主要聚焦灰质变化，而忽视了白质的作用。近年来，扩散MRI技术如NODDI[3]被广泛用于评估轴突密度，但其生理可靠性受质疑；本研究团队此前开发的C-NODDI模型[4]通过约束参数提高了准确性，并与神经丝轻链（NfL）相关，为当前研究奠定基础。其他研究如Gallagher等人[5]也强调白质微结构在AD中的价值，但多限于横断面分析。本工作的纵向设计填补了轨迹动态变化的空白，与Araque Caballero等人[6]在遗传性AD中观察到的白质改变相呼应，共同支持轴突退化作为早期事件。
-
-参考文献
-
-[1] Gong, Zhaoyuan et al. “Early axonal degeneration linked to clinical decline in Alzheimer's disease progression revealed with diffusion MRI.” J Clin Invest. 2025. https://doi.org/10.1172/JCI196638
-
-[2] Jack, C.R. Jr. et al. “A/T/N: An unbiased descriptive classification scheme for Alzheimer disease biomarkers.” Neurology vol. 87,5 (2016): 539-47.
-
-[3] Zhang, H. et al. “NODDI: practical in vivo neurite orientation dispersion and density imaging of the human brain.” Neuroimage vol. 61,4 (2012): 1000-16.
-
-[4] Alsameen, M.H. et al. “C-NODDI: a constrained NODDI model for axonal density and orientation determinations in cerebral white matter.” Front Neurol. vol. 14 (2023): 1205426.
-
-[5] Araque Caballero, M. et al. “White matter diffusion alterations precede symptom onset in autosomal dominant Alzheimer's disease.” Brain vol. 141,10 (2018): 3065-80.
-
-[6] Gallagher, R.L. et al. “Neuroimaging of tissue microstructure as a marker of neurodegeneration in the AT(N) framework.” Alzheimer's Res Ther. vol. 15,1 (2023): 180.
 
 本文内容来自公开信息及研究文献，不代表临床建议。
 
@@ -9236,7 +9080,7 @@ AD相关神经标志物检测全面列项
 
 参考文献
 
-[①](https://iivd.net/portal.php?mod=view&amp;aid=43493&amp;mobile=1) 国家医疗保障局医药价格和招标采购司. 《关于征求检验类立项指南意见的函》（附：检验类医疗服务价格项目立项指南（征求意见稿））. 2026年3月11日. 反馈邮箱：jcs_jzc@nhsa.gov.cn[②](https://www.iivd.net/article-43971-1.html) 国家医疗保障局. "2025年医疗保障领域10大热词：立项指南". 2025年12月31日. https://www.nhsa.gov.cn/col/col201/index.html[③](https://www.iivd.net/article-43314-1.html) 小桔灯网IIVD. "一文读懂：检验立项指南". 2026年. https://www.news.iivd.net/article-43493-1.html[④](https://bbs.iivd.net/article-43602-1.html) CAIVD全国体外诊断网. "2025中国体外诊断大事记". 2025年. https://caivd-org.cn/spdetail.asp?id=18789
+[①](https://iivd.net/portal.php?mod=view&aid=43493&mobile=1) 国家医疗保障局医药价格和招标采购司. 《关于征求检验类立项指南意见的函》（附：检验类医疗服务价格项目立项指南（征求意见稿））. 2026年3月11日. 反馈邮箱：jcs_jzc@nhsa.gov.cn[②](https://www.iivd.net/article-43971-1.html) 国家医疗保障局. "2025年医疗保障领域10大热词：立项指南". 2025年12月31日. https://www.nhsa.gov.cn/col/col201/index.html[③](https://www.iivd.net/article-43314-1.html) 小桔灯网IIVD. "一文读懂：检验立项指南". 2026年. https://www.news.iivd.net/article-43493-1.html[④](https://bbs.iivd.net/article-43602-1.html) CAIVD全国体外诊断网. "2025中国体外诊断大事记". 2025年. https://caivd-org.cn/spdetail.asp?id=18789
 
 本文内容来自公开信息及研究文献，不代表临床建议。
 
@@ -9719,70 +9563,6 @@ keyword：Alzheimer‘s, Epigenetics, DNA methylation, Subtyping, Microglia
 参考文献
 
 [1] Laroche, V. T., Cavill, R., Kouhsar, M., Müller, J., Reijnders, R. A., Harvey, J., Smith, A. R., Imm, J., Koetsier, J., Weymouth, L., MacBean, L., Pegoraro, G., Eijssen, L., Creese, B., Kenis, G., Tijms, B. M., van den Hove, D., Lunnon, K., & Pishva, E. Epigenomic subtypes of late-onset Alzheimer's disease reveal distinct microglial signatures. Acta Neuropathologica151, 20 (2026). https://doi.org/10.1007/s00401-026-02990-y
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-扫码加入ima知识库，获取本公众号所有文献全文资料，AI问答了解更多信息，文献实时更新
-
-〔图 3〕
-
-## 从尸检到临床：AD诊断准确率近80%，但这类疾病临床识别率为0
-
-- 日期：2026-03-12
-- 原文：https://mp.weixin.qq.com/s/RsUmKd4MMmC74P6qDK05yQ
-- 配图：3 张
-
-关键词：阿尔茨海默病，神经退行性疾病，临床诊断，神经病理学，诊断准确性，生物标志物
-
-keyword：Alzheimer's, Neurodegenerative Diseases, Clinical Diagnosis, Neuropathology, Diagnostic Accuracy, Biomarkers
-
-期刊名：《Journal of Neurology》影响因子（IF）：4.6，分区（JCR）：Q1
-
-标题：神经退行性疾病临床诊断的准确性——基于455例尸检病例的研究（Accuracy of clinical diagnosis in neurodegenerative diseases- a study of 455 autopsy cases）
-
-第一作者、通信作者及单位：Jonathan Voglein（德国慕尼黑大学医院神经内科，德国神经退行性疾病中心，慕尼黑系统神经病学集群）；Johannes Levin（德国慕尼黑大学医院神经内科，德国神经退行性疾病中心，慕尼黑系统神经病学集群）
-
-发表时间：2026年2月20日
-
-主要结论概要：本研究以神经病理学诊断为金标准，评估了德国真实世界临床环境中对9种神经退行性疾病的诊断准确性。结果显示，临床诊断的特异性普遍较高（89.5-100%），但灵敏度差异巨大（0-100%），是限制诊断准确性的主要瓶颈。随着针对病因蛋白病的疾病修饰疗法出现，开发和应用能够指示病因的分子生物标志物对于提高临床诊断灵敏度至关重要[1]。
-
-在神经退行性疾病的诊疗与研究领域，临床诊断的精确性直接关系到患者的个体化治疗和临床试验入组的准确性。尽管现代诊断标准不断完善，但临床诊断与最终的“金标准”——神经病理学诊断之间仍可能存在差距。为了系统评估真实世界临床实践中的诊断表现，一项最新研究对455例经尸检确诊的神经退行性疾病病例进行了回顾性分析，将临床诊断与神经病理学结果进行了一一对应[1]。
-
-研究方法与病例特征
-
-这项研究的数据来源于慕尼黑神经生物库（Neurobiobank München），该库是欧洲脑网络（BrainNet Europe）的一部分。研究人员筛选了1993年至2017年间的1310例尸检病例，最终纳入了455例具有明确神经病理学诊断和可用临床信息的神经退行性疾病病例。神经病理学评估由两位经验丰富的神经病理学家按照现行诊断标准进行。临床诊断则提取自德国各收治医院的真实世界医疗记录，反映了日常诊疗中的判断。研究涵盖了阿尔茨海默病（AD）、嗜银颗粒病（AGD）、皮质基底节变性（CBD）、额颞叶变性（FTLD）、亨廷顿病（HD）、路易体病（LBD）、运动神经元病（MND）、多系统萎缩（MSA）和进行性核上性麻痹（PSP）共九种疾病。
-
-诊断准确性呈现显著差异
-
-研究计算了各种疾病临床诊断的灵敏度、特异性及受试者工作特征曲线下面积（AUC）。分析发现，临床诊断的特异性在所有疾病中均保持在高水平（89.5-100%），意味着当医生做出某一诊断时，通常是对的。然而，诊断的灵敏度（即正确识别出真实患者的能力）波动极大，从0%到100%不等，成为诊断准确性的主要限制因素[1]。具体而言，HD、MND和MSA的临床诊断辨别力“非常好”（AUC > 0.9）；AD、路易体痴呆/帕金森病（DLB/PD）和PSP的诊断辨别力“良好”（AUC 0.8-0.9）；额颞叶痴呆（FTD）的辨别力“中等”（AUC 0.7-0.8）；而CBD（n=20例）的辨别力“有限”（AUC 0.51-0.7），AGD（n=6例）则完全没有辨别能力（AUC 0.5）[1]。
-
-〔图 1〕
-
-图1（Figure 1）：临床诊断与神经病理学诊断的关系
-
-该热图直观展示了各种临床诊断（行）与最终神经病理学诊断（列）之间的对应情况。对角线上的深色方块代表正确诊断，而非对角线上的色块则揭示了常见的误诊模式。例如，相当一部分病理确诊为AD的病例被临床诊断为血管性痴呆（VD）；而许多病理确诊为LBD的病例被临床诊断为AD[1]。
-
-不同疾病面临独特的诊断挑战
-
-对于AD，其临床诊断具有良好辨别力，但灵敏度为77.3%。导致假阴性的一个主要原因是误诊为血管性痴呆，这可能高估了血管病变对患者状况的影响[1]。而临床诊断为AD但病理为其他疾病的假阳性病例中，LBD占比最高，这主要因为两者痴呆表型在临床上通常难以区分。在路易体病谱系中，MSA的诊断准确性最高（AUC>0.9），而PD/DLB的准确性良好[1]。对于tau蛋白病，PSP的诊断辨别力良好，但灵敏度（67.5%）相对较低，这可能与非Richardson综合征表型的诊断不足有关。CBD的临床诊断灵敏度更低（35%），反映了其显著的临床异质性。最值得注意的是AGD，临床诊断的灵敏度为0%，所有6例病理确诊的AGD病例在生前均未被正确识别，分别被诊断为AD、CBD、FTD、PD和PSP[1]。
-
-〔图 2〕
-
-图2（Figure 2）：不同神经退行性疾病临床诊断的辨别力（AUC值）
-
-该条形图清晰展示了九种疾病临床诊断的AUC值及其95%置信区间。柱状图从高到低排列，一目了然地揭示了不同疾病临床诊断的可靠性差异，HD、MND和MSA位居前列，而AGD的AUC值为0.5，表明其临床诊断无辨别力[1]。
-
-提升诊断灵敏度是关键
-
-该研究揭示了在分子生物标志物广泛应用前，临床诊断神经退行性疾病的真实水平。研究结果强调，对于AD、FTD、PSP、CBD等疾病，临床诊断的灵敏度是当前的主要短板[1]。这种局限在针对特定蛋白病理的疾病修饰疗法时代显得尤为突出，因为准确识别病因是进行精准治疗的前提。作者指出，提高临床诊断的灵敏度可能关键在于分子生物标志物的开发和临床应用，例如基于血液和脑脊液的生物标志物、分子PET成像以及新兴的播种试验等，这些工具有望在生前直接捕捉潜在的蛋白病变，从而从根本上改善诊断准确性，为患者带来更及时、正确的治疗机会[1]。
-
-参考文献
-
-[1] Voglein J, Arzberger T, Ebner I, Herms J, Roeber S, Ruf V, Danek A, Giese A, Hoglinger G, Levin J. Accuracy of clinical diagnosis in neurodegenerative diseases- a study of 455 autopsy cases. J Neurol 273, 156 (2026). https://doi.org/10.1007/s00415-026-13680-w
 
 本文内容来自公开信息及研究文献，不代表临床建议。
 
@@ -23656,74 +23436,6 @@ Ordóñez-Gutiérrez等[46][47]
 
 〔图 3〕
 
-## 宣武等团队：TDP-43功能丧失诱导PKN1异常剪接产生神经毒性
-
-- 日期：2026-03-24
-- 原文：https://mp.weixin.qq.com/s/QWfbwPmK5eiNTDrCQvzaXw
-- 配图：3 张
-
-关键词：阿尔茨海默病, TDP-43蛋白病, 异常剪接, 神经毒性肽段, PKN207, 生物标志物
-
-keyword：Alzheimer's, TDP-43 proteinopathy, cryptic splicing, neurotoxic peptide, PKN207, biomarker
-
-期刊名：Nature Communications《自然·通讯》影响因子（IF）：15.7，分区（JCR）：Q1
-
-标题：TDP-43功能丧失诱导PKN1异常剪接产生稳定的神经毒性肽段
-
-第一作者、通信作者及单位：Mingming Yang（江汉大学医学部生物医学研究所）；Xiaochuan Wang（江汉大学医学部生物医学研究所）， Jianlan Gu（南通大学医学院）， Liyong Wu（首都医科大学宣武医院）
-
-发表时间：2026年1月20日
-
-主要结论概要：本研究通过RNA测序和分子生物学技术，发现TDP-43功能丧失会诱导PKN1基因中一个名为“5a1”的隐性外显子异常插入。该异常转录本可逃逸无义介导的mRNA降解，并被翻译成一个稳定的截短肽段PKN207。研究团队开发了特异性抗体，在伴有TDP-43病理的阿尔茨海默病患者脑组织中检测到了PKN207。在小鼠模型中，表达PKN207会导致认知功能损害、突触可塑性受损以及神经丝系统紊乱。该研究揭示了一种由异常剪接产生稳定神经毒性肽段的新致病机制，为TDP-43蛋白病的诊断和治疗提供了新思路。
-
-阿尔茨海默病和肌萎缩侧索硬化等神经退行性疾病的病理机制复杂，其中TDP-43蛋白的功能丧失和聚集是共同的关键特征。TDP-43作为重要的RNA结合蛋白，其核心功能之一是维持神经元基因前体mRNA剪接的保真性，抑制隐性外显子的异常插入。此前研究已知，TDP-43功能丧失会导致STMN2、UNC13A等多个关键神经元基因发生异常剪接，通常引入提前终止密码子，引发无义介导的mRNA降解，最终导致功能性蛋白的“功能丧失”。然而，这种异常剪接事件是否会产生稳定的、具有潜在毒性的蛋白质产物，一直是该领域悬而未决的问题。
-
-TDP-43缺失特异性激活PKN1基因的隐性剪接事件
-
-为了探索新的TDP-43调控靶点，研究团队在M17神经母细胞瘤细胞中敲低TDP-43并进行RNA测序[1]。分析发现，在蛋白激酶N1基因的内含子区域，存在一个此前未被注释的、长度为127个碱基对的隐性外显子，被命名为PKN1-5a1。当TDP-43被敲低后，该外显子被异常激活并插入到成熟mRNA中。研究人员利用基于dCas13a的活细胞RNA成像系统，在细胞核内直接观察到了该异常剪接产物的产生，证实了其在TDP-43缺失条件下的特异性激活。更重要的是，该剪接事件在肌萎缩侧索硬化患者的公开脑RNA测序数据中同样被显著激活，尤其是在受TDP-43病理影响显著的额叶皮质、运动皮质和脊髓区域，提示其与疾病的临床相关性。
-
-隐性剪接产物逃逸降解并翻译成稳定肽段PKN207
-
-PKN1-5a1隐性外显子的插入会引入提前终止密码子。理论上，这类含有提前终止密码子的异常转录本应被细胞的“无义介导的mRNA降解”机制识别并迅速清除。然而，本研究发现了有趣的反常现象。在稳定敲低TDP-43的细胞中，尽管全长PKN1蛋白水平下降，但Western Blot检测到一个分子量约25-33 kDa的新蛋白条带。序列分析表明，该条带对应PKN1蛋白N端的207个氨基酸，研究团队将其命名为PKN207。进一步的蛋白质稳定性实验显示，与全长PKN1相比，PKN207在细胞内的半衰期更长，表现出更高的稳定性。这表明，由TDP-43缺失诱导产生的PKN1异常剪接转录本，能够部分逃逸降解机制，并被翻译成可在细胞内稳定累积的截短肽段。
-
-〔图 1〕
-
-图1（Figure 1）：TDP-43缺失激活PKN1隐性外显子5a1并下调PKN1蛋白
-
-图1-a的IGV可视化图显示，在shTDP-43组M17细胞中，PKN1基因的5a1隐性外显子（粉色）被激活。图1-c的RT-PCR结果证实，TDP-43敲低后出现了对应5a1插入的异常条带。图1-j的Western Blot显示，TDP-43敲低导致全长PKN1蛋白水平下降，并伴随一个约33 kDa的新条带（红色箭头）出现，即PKN207。
-
-PKN207在AD患者脑组织中检出并具有神经毒性
-
-为了验证这一发现在人类疾病中的意义，研究团队合成了一个针对PKN207独特C末端序列的特异性抗体（E29426）。利用该抗体，他们在伴有TDP-43病理（磷酸化TDP-43阳性）的阿尔茨海默病患者海马组织裂解液中，明确检测到了PKN207肽段的存在，而在不伴有TDP-43病理的AD患者或健康对照脑中则未检出[1]。这表明PKN207的产生与脑内的TDP-43病理状态直接相关。为了探究PKN207的生物学功能，研究人员通过腺相关病毒载体，在小鼠海马区过表达PKN207。行为学实验发现，表达PKN207的小鼠在Morris水迷宫测试中表现出显著的空间学习和记忆能力缺陷。离体脑片电生理记录进一步显示，这些小鼠海马CA1区的长时程增强效应明显受损，表明其突触可塑性遭到破坏。
-
-〔图 2〕
-
-图5（Figure 5）：TDP-43敲低产生稳定的隐性肽段PKN207
-
-图5-h的Western Blot结果显示，在伴有pTDP-43病理的阿尔茨海默病患者（AD1， AD5）海马样本中，使用E29426抗体检测到了PKN207条带（~25-33 kDa），而对照样本中未见。图5-j的配对点图直观展示了PKN207的表达与个体pTDP-43病理存在与否的相关性。
-
-PKN207通过干扰关键神经元通路发挥毒性作用
-
-为了在分子层面揭示PKN207的致病机制，研究团队对过表达PKN207的小鼠海马组织进行了定量蛋白质组学分析。KEGG通路富集分析显示，PKN207表达引起了显著的信号通路改变，这些通路与肌萎缩侧索硬化、阿尔茨海默病等疾病密切相关，并且富集在与突触功能紧密相关的通路中，如“长时程增强”信号通路。对该通路的核心因子进行检查，发现包括Camk2d、Prkca、Itpr1在内的多个基因表达普遍下调，反映了LTP信号的整体抑制，这可能是导致突触可塑性缺陷和认知障碍的分子基础。此外，PKN207的表达还扰乱了以神经丝轻链为中心的蛋白质相互作用网络，导致与轴突运输和神经丝结构相关的蛋白（如Kif5a， Nefm）表达失调，提示其对神经元细胞骨架的稳定性产生了负面影响。
-
-展望与挑战
-
-该研究首次系统地证实，TDP-43功能丧失不仅通过“功能丧失”机制（如下调STMN2）致病，还能通过“毒性获得”机制，即产生稳定的隐性剪接肽段PKN207来驱动神经退行性病变[1]。这一发现扩展了人们对TDP-43蛋白病发病机制的理解，将致病载体从传统的“错误折叠蛋白聚集”延伸至“异常剪接产生的稳定毒性肽”。PKN207作为一种在患者脑内可检测、在动物模型中验证具有神经毒性的分子，具备成为新型生物标志物和治疗靶点的潜力。当然，该研究也存在一些局限，例如用于验证的AD患者样本量有限，PKN207特异性抗体在免疫荧光染色中的应用有待优化，以及PKN207精确的分子作用网络尚不清晰。未来的研究需要在更大的患者队列中验证其诊断价值，并深入探索其中和PKN207毒性或纠正异常剪接的治疗策略。
-
-参考文献
-
-[1] Yang, M., Wang, Q., Yan, R. et al. A neurotoxic cryptic peptide arising from TDP-43-dependent cryptic splicing of PKN1. Nat Commun(2026). https://doi.org/10.1038/s41467-026-68916-0
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-扫码加入ima知识库，获取本公众号所有文献全文资料，AI问答了解更多信息，文献实时更新
-
-〔图 3〕
-
 ## 同济协和：阿尔茨海默病攻击行为新机制，天然化合物熊果酸靶向Gab1实现双效治疗
 
 - 日期：2026-03-24
@@ -24893,66 +24605,6 @@ APOE基因状态未改变性别与社会性别的保护效应
 扫码加入ima知识库，获取本公众号所有文献全文资料，AI问答了解更多信息，文献实时更新
 
 〔图 3〕
-
-## 护理人员亲述：AD、HD和KS患者意识受损的挑战与应对
-
-- 日期：2026-03-25
-- 原文：https://mp.weixin.qq.com/s/mpwJq6kHhsXyObrER0Udzg
-- 配图：1 张
-
-关键词：阿尔茨海默病, 亨廷顿病, 科萨科夫综合征, 意识受损, 护理人员体验
-
-Keyword: Alzheimer's disease, Huntington's disease, Korsakoff's syndrome, impaired awareness, caregiver experiences
-
-期刊名：《Geriatric Nursing》影响因子（IF）：2.4，分区（JCR）：Q2（Nursing领域）
-
-标题：Impaired awareness in people with Alzheimer's Disease, Huntington's Disease and Korsakoff's Syndrome: Experiences of professional caregivers（阿尔茨海默病、亨廷顿病和科萨科夫综合征患者的意识受损：专业护理人员的体验）
-
-第一作者及单位：Esther de Groot，荷兰阿姆斯特丹UMC（自由大学阿姆斯特丹校区，老年人医学系）
-
-发表时间：2026年1月6日（在线可用）
-
-主要结论概要：本研究通过焦点小组发现，专业护理人员在照顾AD、HD和KS患者时，观察到意识受损的多种表现，体验到同情、惊讶和不确定性，并通过在适应患者与设定边界之间平衡来应对挑战，强调需要个性化护理策略。
-
-文献解读软文
-
-研究背景与目的
-
-意识受损是神经疾病患者的常见症状，涉及患者对自身状况的认知偏差，给护理工作带来困难。尽管在阿尔茨海默病（AD）、亨廷顿病（HD）和科萨科夫综合征（KS）中意识受损发生率较高（AD约20-80%，HD约38%，KS约71%），但专业护理人员的体验却鲜有研究。本研究旨在通过焦点小组探讨护理人员如何感知和处理AD、HD和KS患者的意识受损，以填补这一空白[1]。
-
-研究方法概述
-
-研究采用定性设计，在荷兰三家护理院中招募了28名专业护理人员（包括认证护理助理、职业培训护士和社会工作者），进行了五场焦点小组讨论（两组AD、一组HD、一组KS和一组混合疾病组）。会话录音转录后，通过主题分析法识别关键主题，确保数据饱和性和可靠性。这种方法允许护理人员分享日常经验，并比较不同疾病组的异同[1]。
-
-意识受损的多元表现
-
-护理人员观察到患者意识受损表现在多个维度：身体上，患者否认运动障碍（如HD患者的舞蹈样动作）或疼痛感知异常；认知上，患者缺乏对记忆丧失或判断力下降的洞察；行为上，出现强迫性行为或社交抑制缺失，例如在公共场合裸体。此外，患者往往低估风险，甚至拒绝诊断，认为自己被“错误关押”。这些表现跨疾病组高度一致，仅个别差异源于患者个性或认知水平[1]。护理人员还注意到意识受损影响患者间的互动，有的患者因对比他人而质疑自身状况，有的则充当“替代护理者”角色，凸显了意识受损的复杂性。
-
-护理人员的复杂情绪
-
-面对意识受损，护理人员流露出深切同情，尤其当患者部分意识到自身衰退时，其痛苦情绪加剧了护理负担。同时，护理人员常感到惊讶，例如原以为HD患者会因共病而相互支持，实则缺乏同理心。不确定性也是一大挑战：护理人员难以区分行为是疾病所致还是故意为之，这种模糊性影响了护理策略的选择。有护理人员指出，当患者 Conveniently 否认疾病时，他们可能是在利用症状作为防御机制，这增加了工作压力[1]。
-
-应对策略的平衡艺术
-
-护理人员采用两种主要方式应对意识受损：一是“顺应患者”，通过分散注意力或提供不准确信息（如将护理院称为“酒店”）来避免冲突；二是“设定边界”，当患者行为危及安全或跨越个人界限时，采取限制措施。平衡二者需要个性化考量，例如对于攻击性行为，护理人员会根据患者体形和脆弱性调整方法。建立信任关系被视为关键，使护理更有效且富有成就感[1]。
-
-研究启示与价值
-
-本研究表明，意识受损的护理挑战跨疾病组相似，呼吁开发通用培训指南，而非疾病特定方案。护理人员的经验强调了理解生物心理社会因素的重要性，如应用Clare等人的模型，以提升应对能力。未来研究应纳入更多专业角色（如心理学家），以优化支持体系[1]。总体而言，这项研究为改善神经疾病护理提供了实践见解，突出了以人为本的护理价值。
-
-参考文献
-
-[1] de Groot, E., Fidder, H., de Boer, M. E., Veenhuizen, R. B., Smalbrugge, M., & van Loon, A. M. (2026). Impaired awareness in people with Alzheimer's Disease, Huntington's Disease and Korsakoff's Syndrome: Experiences of professional caregivers. Geriatric Nursing, 69, 103906. https://doi.org/10.1016/j.gerinurse.2026.103906
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-扫码加入ima知识库，获取本公众号所有文献全文资料，AI问答了解更多信息，文献实时更新
-
-〔图 1〕
 
 ## 阿尔茨海默病早期检测新突破：基底前脑体积变化可提前6年预测发病
 
@@ -28629,82 +28281,6 @@ NRN1在不同物种和病理模型中的表达分析
 扫码加入ima知识库，获取本公众号所有文献全文资料，AI问答了解更多信息，文献实时更新
 
 〔图 8〕
-
-## 科学家发现血液中IGFBP-2升高，或成阿尔茨海默病早期警报
-
-- 日期：2026-03-31
-- 原文：https://mp.weixin.qq.com/s/bOIl1fvsjAqpEijMF6NdZw
-- 配图：7 张
-
-关键词：阿尔茨海默病, 代谢综合征, 胰岛素样生长因子结合蛋白2, 成纤维细胞生长因子21, 脂联素, 生物标志物
-
-keyword：Alzheimer‘s, metabolic syndrome, IGFBP-2, FGF-21, adiponectin, biomarker
-
-期刊名：《Alzheimer's & Dementia》影响因子（IF）：11.1，分区（JCR）：Q1
-
-标题：脂联素、成纤维细胞生长因子21和胰岛素样生长因子结合蛋白2的差异性改变将代谢失调与阿尔茨海默病谱系的认知衰退联系起来（Distinct alterations of adiponectin, fibroblast growth factor 21(FGF-21), and insulin-like growth factor binding protein 2(IGFBP-2) link dysmetabolism with cognitive decline across the Alzheimer's disease spectrum）
-
-第一作者及单位：Caroline Dallaire-Théroux，加拿大拉瓦尔大学魁北克大学医院研究中心（CHU de Québec-Université Laval）神经科学轴心
-
-发表时间：2026年（在线发表日期，根据接收日期推断）
-
-主要结论概要：本研究通过对287名处于不同认知阶段（从认知健康到阿尔茨海默病）的参与者进行分析，发现外周代谢标志物与认知功能存在复杂关联。其中，血清胰岛素样生长因子结合蛋白2（IGFBP-2）水平在主观认知下降（SCD）阶段即已升高，并与较差的整体认知、更高的血浆磷酸化tau水平及杏仁核萎缩相关，提示其可能作为认知衰退和阿尔茨海默病神经退行性变的早期血液生物标志物。而成纤维细胞生长因子21（FGF-21）虽在代谢紊乱和认知下降时均升高，但其关联性弱于IGFBP-2；脂联素则与认知表现无关。
-
-【代谢紊乱与标志物的背道而驰】
-
-研究者首先探究了三种代谢标志物与经典代谢综合征参数的关系，结果揭示了它们在代谢压力下截然不同的行为模式。如
-
-〔图 1〕
-
-〔图 2〕
-
-图2-a至2-m所示，代谢失调的标志（如更高的腰围、体重指数、血糖、糖化血红蛋白和甘油三酯）与更低的脂联素和IGFBP-2水平相关，却与更高的FGF-21水平相关联 [1]。这种相反的变化趋势表明，这些激素对代谢紊乱的反应机制不同：脂联素和IGFBP-2的下降可能反映了代谢功能障碍，而FGF-21的升高可能是一种试图恢复代谢稳态的代偿性反应，尽管在长期代谢压力下可能发展为抵抗。
-
-【代谢标志物与认知表现的复杂关联】
-
-尽管在代谢紊乱中IGFBP-2水平降低，但在阿尔茨海默病谱系中，它却表现出相反的轨迹。研究发现，血清IGFBP-2水平在阿尔茨海默病和轻度认知障碍组中显著高于认知健康组。更关键的是，在校正年龄和性别后，主观认知下降组的IGFBP-2水平也显著高于认知健康组（如图1-j所示），提示其升高可能是疾病临床进展中的早期事件 [1]。在认知关联上，
-
-〔图 3〕
-
-图3-d 显示，更高的IGFBP-2水平与更低的蒙特利尔认知评估量表（MoCA）分数（衡量整体认知）显著相关。而FGF-21则与特定认知领域，如注意力、处理速度（连线测验A部分耗时更长）和工作记忆（雷氏听觉词语学习测验即时回忆得分更低）的损害相关（图3-f, 3-i）[1]。脂联素未显示与任何认知测试的相关性。
-
-【IGFBP-2：连接外周代谢与中枢神经退行性变的桥梁】
-
-研究进一步探索了这些代谢标志物与阿尔茨海默病核心病理和脑结构变化的关系。
-
-〔图 4〕
-
-图4-d 揭示，血清IGFBP-2水平与血浆磷酸化tau-181（pTau-181，一种神经退行性变血液标志物）呈显著正相关 [1]。在脑结构方面，
-
-〔图 5〕
-
-图5-c 表明，更高的IGFBP-2水平与更小的杏仁核体积相关，这一关联在校正年龄和性别后依然存在 [1]。杏仁核是早期受阿尔茨海默病影响的脑区之一。这些发现将外周代谢改变（IGFBP-2升高）与阿尔茨海默病特征性的脑内tau病理和区域性萎缩直接联系起来。
-
-【探索性分析：在“前驱期”之前】
-
-为了更精确地定位生物标志物变化的时间点，研究者进行了一项探索性分析。他们将血浆pTau水平升高（≥8 pg/mL）但尚未达到阿尔茨海默病临床诊断标准的参与者定义为“前驱期”组。
-
-〔图 6〕
-
-图6 显示，前驱期组个体的IGFBP-2水平与阿尔茨海默病组一样高 [1]。尽管这部分样本量有限，但这一发现暗示，循环IGFBP-2的升高可能独立于基于pTau定义的“前驱期”状态而更早出现，或通过不同的途径发生，为其作为极早期筛查工具的潜力提供了进一步支持。
-
-总结与意义
-
-本研究系统性地描绘了脂联素、FGF-21和IGFBP-2三种外周代谢标志物在阿尔茨海默病连续谱中的变化图谱。其中，IGFBP-2脱颖而出，它不仅在主观认知下降这一极早阶段就出现升高，还与更差的认知功能、更高的血浆tau病理标志物以及负责情绪和记忆的杏仁核萎缩密切相关。这挑战了简单的“代谢紊乱导致一切指标异常”的假设，揭示了IGFBP-2在代谢健康（低水平有益）和大脑健康（高水平预警）背景下的双重甚至矛盾角色。该研究为理解代谢失调与阿尔茨海默病交织的复杂机制提供了新线索，并特别强调了血清IGFBP-2作为无创、廉价血液生物标志物，用于识别认知衰退高风险个体和疾病早期阶段的巨大价值。
-
-参考文献
-
-[1] Dallaire-Théroux C, Denis HL, Cottez R, et al. Distinct alterations of adiponectin, fibroblast growth factor 21(FGF-21), and insulin-like growth factor binding protein 2(IGFBP-2) link dysmetabolism with cognitive decline across the Alzheimer‘s disease spectrum. Alzheimer’s Dement. 2026;22:e71097. https://doi.org/10.1002/alz.71097
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）
-
-扫码加入ima知识库，获取本公众号所有文献全文资料，AI问答了解更多信息，文献实时更新
-
-〔图 7〕
 
 ## APOE分层蛋白质组学和代谢组学分析揭示阿尔茨海默病中的线粒体功能障碍、炎症和脂质失调
 

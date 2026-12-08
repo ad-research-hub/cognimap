@@ -27,173 +27,13 @@ figure img{display:block;max-width:100%;height:auto;border-radius:6px}
 nav.months{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
 nav.months a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
 nav.months a:hover{border-color:var(--accent);color:var(--accent)}
+.note{color:var(--muted);font-size:13.5px;font-style:normal}
 .disc{margin-top:34px;padding-top:14px;border-top:1px dashed var(--line);color:var(--muted);font-size:12px;line-height:1.7}
 </style>
 </head>
 <body>
 <main>
 <header class="top"><a href="../index.html">← 脑智图谱 CogniMap 主站</a><h1>2026-08 文章存档 · 第 2 部分</h1><div class="sub">127 篇 · 来源：微信公众号「阿尔茨海默病研究」· 作者 Archie_AD</div><nav class="months"><a href="index.html">全部月份</a><a href="2026-08.txt">本月纯文本</a></nav></header>
-<article id="a-ZWnlbrrR6JNz_FPFgmmtqg">
-<h2>成都中医药：阿尔茨海默病多尺度虚拟临床试验框架</h2>
-<div class="meta">2026-08-23 · <a href="https://mp.weixin.qq.com/s/ZWnlbrrR6JNz_FPFgmmtqg" target="_blank" rel="noopener">阅读原文</a></div>
-<p>内容导读</p>
-<p>阿尔茨海默病现有计算模型很难把细胞异质性、空间组织、病理级联反应和药物干预整合到一套可复现工作流中，各类模型各有局限，微分方程缺少空间与细胞多样性，智能体模型缺少药理模块，PK/PD模型脱离疾病底层生物学，难以完成从分子扰动到临床认知终点的端到端评估。这篇CellSwarm‑AD: A Multi‑Scale Agent‑Based Framework for Virtual Alzheimer’s Disease Trials（CellSwarm‑AD：面向阿尔茨海默病虚拟临床试验的多尺度智能体框架），通信作者mengxuanlin，由成都中医药大学与海军军医大学团队完成，发表于**International Journal of Molecular Sciences（JCR Q1，IF 4.9）**2026年8月，搭建四层模块化仿真框架完成AD虚拟临床试验，为AD药物临床前筛选提供可复现的概念验证工具。</p>
-<p>细胞层面复现阿尔茨海默病核心病理表型。这套框架设置神经元、小胶质细胞、星形胶质细胞等5类细胞智能体，梯度Aβ刺激下神经元存活能力、放电活性随Aβ浓度升高下降，胞内钙超载、tau过度磷酸化同步发生，小胶质细胞会向促炎M1表型转换，星形胶质细胞出现反应性激活，谷氨酸摄取功能丧失，仿真输出和AD已知细胞病理变化能够对应。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuSX0Uky3M8DoUFRExp4G6icpibKpFzQ1LC1cELGDbvFTkblTOmjJObw0JcxJIssibEfocZQichznJmLW0n6Bb9ZKIxZCMtWb8Czbc.webp" alt="成都中医药：阿尔茨海默病多尺度虚拟临床试验框架 配图 1" loading="lazy" decoding="async"></figure>
-<p>图1（Figure 1） 梯度Aβ刺激下细胞智能体响应结果</p>
-<p>图注：不同Aβ浓度处理下神经元活力、放电速率、小胶质细胞极化、星形胶质细胞功能、钙‑p‑tau通路的仿真结果，每组条件包含20次独立模拟重复。</p>
-<p>空间组织模拟斑块周边病理梯度特征。把各类细胞排布在二维组织网格，设置中心Aβ斑块源，仿真能够复现斑块周边病理梯度，离斑块核心越近神经元活力越低，小胶质细胞会向斑块发生趋化迁移，损伤细胞在斑块周围形成连续受损区域，同时产生TNF‑α、IL‑10细胞因子空间梯度。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtpXQFib4VCQKibicTBZZgf1PWlR96Oq24V3iaTdx44odUNibXxBFr0em08rOkPvrm9WFHQp0auMbcbjEZdZr9W0dlo2qib0UL3DOK9E.webp" alt="成都中医药：阿尔茨海默病多尺度虚拟临床试验框架 配图 2" loading="lazy" decoding="async"></figure>
-<p>图2（Figure 2） 组织模块Aβ扩散与斑块诱导细胞应答</p>
-<p>图注：200×200网格内细胞初始分布、Aβ扩散时空变化、小胶质趋化、神经元活力空间分布与细胞因子梯度仿真结果。</p>
-<p>78周虚拟临床试验评估多款AD药物疗效。框架整合PK/PD模型，开展每组200例受试者的78周虚拟试验，模拟仑卡奈单抗、多奈哌齐、多奈哌齐联合美金刚的干预效果，安慰剂组78周MMSE类评分变化‑1.747，药物组认知下降均得到一定延缓；全局敏感性分析提示tau损伤速率是决定神经元存活的最关键参数，联合用药采用Bliss独立性假设，仿真没有观察到持续优于单药的协同效应。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvHkuSbgcwKBwzPY3VibxmCOJjvAg0PtYb1B2k9ULTp6OE3R8szZrAEsk34VtDTMUBNWLTdmXDHGkvj9eic6ICl2hEQnRFt0gEpo.webp" alt="成都中医药：阿尔茨海默病多尺度虚拟临床试验框架 配图 3" loading="lazy" decoding="async"></figure>
-<p>图5（Figure 5） 78周引擎驱动虚拟临床试验汇总结果</p>
-<p>图注：虚拟受试者基线特征、纵向认知终点、20组独立试验效应量分布、APOE4交互作用、基线Aβ与结局关联等虚拟试验输出。</p>
-<p>这套CellSwarm‑AD框架打通细胞病理级联、药代药效模型到虚拟临床试验分析链路，模块化设计允许分开验证空间仿真与临床仿真组件，但框架仍存在明显短板：仑卡奈单抗的校正参数来自Clarity‑AD临床试验，没有独立外部验证，当前版本虚拟试验没有调用空间组织模块完成完全耦合运算，联合药效为模型假设而非真实药效相互作用。它无法直接预测真实临床疗效，但可以作为可审计的假设生成工具，后续可以引入脑脊液、影像生物标记物实现患者个体化仿真，助力AD新药组合方案前期筛选。</p>
-<p>Tan CL, Zheng XM, Zhu YF, Xiong QQ, Li H, Meng XL. CellSwarm‑AD: A Multi‑Scale Agent‑Based Framework for Virtual Alzheimer’s Disease Trials. Int J Mol Sci. 2026;27(15):6915. https://doi.org/10.3390/ijms27156915</p>
-<p>AD，agent‑based modeling（基于智能体建模），virtual clinical trial（虚拟临床试验），pharmacokinetics/pharmacodynamics（药代动力学/药效动力学），spatial diffusion（空间扩散），reproducibility（可复现性）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-3zbU1wddWemdEZJ1FPxTQQ">
-<h2>眼动训练对MCI患者的阶段依赖性效应研究</h2>
-<div class="meta">2026-08-23 · <a href="https://mp.weixin.qq.com/s/3zbU1wddWemdEZJ1FPxTQQ" target="_blank" rel="noopener">阅读原文</a></div>
-<p>内容导读</p>
-<p>40Hz γ频段感官调控是阿尔茨海默病早期干预的热点方向，既往大多采用被动闪烁刺激，较少利用眼动系统这条内源性通路，同时MCI内部疾病异质性很高，干预应答是否随疾病风险分层变化仍缺少多模态证据。这篇Attentionally directed oculomotor training produces disease‑stage‑dependent effects on plasma tau, cognition, and oculomotor signatures in patients with mild cognitive impairment（注意导向眼动训练对轻度认知障碍患者血浆tau、认知及眼动特征产生疾病阶段依赖性作用）由Hans Supèr作为通信作者，来自巴塞罗那大学神经科学研究所，发表于**GeroScience（JCR Q2，IF 7.5）**2026年8月，该研究完成游戏化眼动干预下生物标志物‑认知‑眼动多模态联合观测，提示MCI不同风险分层人群对同一项干预会出现完全不一样的分子与行为应答。</p>
-<p>正文</p>
-<p>认知改善不受MCI转化风险分层影响 研究纳入29名MCI受试者，依据MoCA和MoCA‑MIS划分高转化风险MCI‑HR组17人、低转化风险MCI‑LR组12人，开展8周每日游戏化眼动追踪训练。两组经过干预之后MoCA、MoCA‑MIS评分均获得显著提升，效应量分别处在1.27‑2.17和1.02‑1.68区间，组间提升幅度不存在统计学差异，说明即便处于疾病更高风险阶段，受试者依旧可以从这套眼动训练拿到认知层面收益。</p>
-<p>血浆磷酸化tau呈现分组反向变化 血浆Aβ、GFAP、NfL在干预前后没有明显波动，但pTau‑181出现组间分化，MCI‑LR组pTau‑181、pTau‑217下降，效应量分别为‑0.64、‑0.72；MCI‑HR组pTau‑181反而升高，组间差异效应量1.31。NfL、GFAP没有同步上升，可以排除这是神经元损伤加剧造成的tau释放，作者推测是高风险组脑内γ通路可被激活，但类淋巴清除功能已经受损，tau被动员却无法完成清除。</p>
-<p>眼动与行为表现仅低风险组维持稳定 任务态的辐辏、瞳孔斜率这类时间动态指标对干预响应很敏感，MCI‑HR组干预后靶刺激正确率下降，反应时间增加196.4ms，正确率降低同时反应变慢，不属于速度‑准确度权衡，反映注意加工效率下降；MCI‑LR组行为指标保持稳定，并且眼动特征改变和血浆pTau下降存在显著相关，ρ分别达到‑0.60、‑0.69，这种眼动‑分子的耦合关联只存在低风险亚组。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtAsuiadBiaMNBpLGnQScVUhvj4iaa680iaBj3fvLn7NYNGf2B2RnFNrxGZ3ibLwtbNxQRK4XtcRFYf1Weia9NicZ4nek8epF2ZjW8hyA.webp" alt="眼动训练对MCI患者的阶段依赖性效应研究 配图 1" loading="lazy" decoding="async"></figure>
-<p>图2（Figure 2） 干预前后整体及分层认知与记忆得分变化 图注：分别展示全部受试者、MCI‑HR、MCI‑LR三组MoCA总分与MoCA‑MIS干预前后个体轨迹，两组干预后认知均显著提升。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtQnpQdBzibCjQP47BeFQ79tY0bicUpaofpg578SVpcfdqS8TdpA7LgeAPZ4iaK3LsShho9niaw600FiaW7cdgEbMgvQibgbwshibGibWY.webp" alt="眼动训练对MCI患者的阶段依赖性效应研究 配图 2" loading="lazy" decoding="async"></figure>
-<p>图5（Figure 5） Oddball任务行为学准确率与反应时结果 图注：区分干扰刺激、靶刺激，对比两组训练前后正确率和反应时，MCI‑HR靶任务正确率下降、反应时延长。</p>
-<p>研究意义</p>
-<p>这项工作提示γ相关干预不能把MCI当作均质群体看待，即便干预带来相近的认知收益，底层分子、眼动生理改变可以完全相反。游戏化眼动训练具备居家使用的可行性，瞳孔、辐辏的动态眼动指标有潜力充当神经可塑性的功能分型标记物，用来筛选更易获得生物学获益的受试者，后续开展γ类干预临床试验时需要重视基于疾病阶段的受试者分层。</p>
-<p>Martínez‑Flores R, Pérez Zapata L, Del Campo Milan M, et al. Attentionally directed oculomotor training produces disease‑stage‑dependent effects on plasma tau, cognition, and oculomotor signatures in patients with mild cognitive impairment[J]. GeroScience, 2026. https://doi.org/10.1007/s11357-026-02474-7</p>
-<p>AD，mild cognitive impairment（轻度认知障碍），pTau‑181，pTau‑217，oculomotor training（眼动训练），glymphatic clearance（类淋巴清除）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-0a_6o4CQBDzviUKm8q5RfQ">
-<h2>FDA批准C2N的PrecivityAD2血液检测试剂！</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/0a_6o4CQBDzviUKm8q5RfQ" target="_blank" rel="noopener">阅读原文</a></div>
-<p>元信息：发布时间：2026年8月21日｜消息来源：圣路易斯华盛顿大学医学院 / 阿尔茨海默药物发现基金会（ADDF）</p>
-<p>导语</p>
-<p>美国食品药品监督管理局（FDA）批准C2N Diagnostics的PrecivityAD2血液检测用于辅助诊断阿尔茨海默病（AD），适用40岁及以上出现认知症状的成人，检测脑内淀粉样蛋白斑块准确率超90%。</p>
-<p>背景介绍</p>
-<p>AD核心病理之一是脑内β-淀粉样蛋白（amyloid beta, Aβ）斑块沉积，确诊常需腰椎穿刺或PET扫描，侵入性强、费用高。该检测由圣路易斯华盛顿大学医学院（WashU Medicine）孵化的C2N开发，采用高分辨率质谱法，单次抽血即可定量Aβ42/40比值与磷酸化tau蛋白217（p-tau217）。</p>
-<p>新闻主体</p>
-<p>研究显示其准确度与脑脊液检查、脑部扫描相当，症状轻微者同样适用。获批后可向更广泛临床机构推广，并有望纳入保险覆盖、降低患者负担。阿尔茨海默药物发现基金会（ADDF）的早期投资也为这一突破奠定基础。</p>
-<p>补充信息</p>
-<p>技术源自WashU巴特曼、霍尔茨曼教授的基础研究。早期准确诊断意义重大——新获批的延缓疾病进展药物越早使用效果越佳。</p>
-<p>参考链接：https://medicine.washu.edu/news/fda-clears-blood-test-to-aid-evaluation-for-alzheimers-disease/[1]</p>
-<p>引用链接</p>
-<p>[1]https://medicine.washu.edu/news/fda-clears-blood-test-to-aid-evaluation-for-alzheimers-disease/</p>
-</article>
-<article id="a-cq9ETqste_iVI0J1eiacQw">
-<h2>影像科技×康养社区：联影智慧与国华·合悦家共建AD科研基地</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/cq9ETqste_iVI0J1eiacQw" target="_blank" rel="noopener">阅读原文</a></div>
-<p>元信息：发布时间：2026年8月21日｜消息来源：中华网</p>
-<p>导语</p>
-<p>联影智慧健康管理中心与国华·合悦家康养社区近日共同主办&quot;共建阿尔茨海默病（AD）科研基地暨健康关爱活动&quot;，在国华·合悦家上海普陀国际康养中心签署战略合作协议，围绕AD防治开展联合科研攻关。</p>
-<p>背景介绍</p>
-<p>联影智慧以高端医学影像设备为核心，构建&quot;早期筛查、影像诊断、前沿单抗药物治疗及管理&quot;的**&quot;筛-诊-疗-管&quot;一体化AD服务体系**；其uMI Panorama PET-CT可实现1.4毫米空间分辨率，捕捉海马体等区域微小斑块。国华·合悦家拥有259套独立养老公寓、92张护理床位及超5000平方米康养会所。</p>
-<p>新闻主体</p>
-<p>活动中，上海市第六人民医院郭起浩教授指出，AD风险可比临床症状提前15~20年经血液标志物、量表与影像发现，抓住轻度认知障碍（MCI）黄金窗口联合单抗治疗可有效延缓进展；上海交大附属第九人民医院章一新教授介绍了中晚期AD的LVA（颈深淋巴-静脉吻合术）新进展，并启动科研志愿者招募。现场还开展了专家义诊与免费AD血液标志物检测。</p>
-<p>补充信息</p>
-<p>此次合作将整合联影智慧在血液标志物检测、医学影像、AI辅助诊断的技术优势与国华·合悦家的认知症照护经验，让前沿AD诊疗服务惠及社区长者。</p>
-<p>参考链接：https://hea.china.com/articles/20260821/202608211946145.html[1]</p>
-<p>引用链接</p>
-<p>[1]https://hea.china.com/articles/20260821/202608211946145.html</p>
-</article>
-<article id="a-jU6QPXxN5jASm9_4VKHphg">
-<h2>tau蛋白如何&quot;隔空&quot;损伤大脑？日本团队揭示痴呆认知症状新机制</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/jU6QPXxN5jASm9_4VKHphg" target="_blank" rel="noopener">阅读原文</a></div>
-<p>元信息：发布时间：2026年8月21日｜消息来源：客观日本（编译自《科学新闻》）/《科学进展》（Science Advances）</p>
-<p>导语</p>
-<p>日本量子科学技术研究开发机构（QST）团队在《科学进展》（Science Advances）发表研究，阐明tau蛋白异常聚集如何通过神经回路&quot;隔空&quot;损伤远端脑区并引发认知症状，为痴呆症早期预测与靶向回路治疗提供新思路。</p>
-<p>背景介绍</p>
-<p>tau蛋白在阿尔茨海默病（AD）等神经退行性疾病中异常聚集沉积，这类疾病统称&quot;tau蛋白病&quot;。**进行性核上性麻痹（PSP）**是典型代表：tau病变主要发生于调控运动的皮层下脑区，患者却普遍出现认知衰退，机制长期不明。</p>
-<p>新闻主体</p>
-<p>团队招募37名中度PSP患者，用自研探针定位tau沉积区，结合MRI评估脑萎缩，并利用健康人fMRI连接组数据库（CONNECTOME）计算病变功能连接模式。结果发现：患者tau聚集部位虽各不相同，却共同影响一组&quot;远端核心区域&quot;，涵盖前额叶、前扣带回、前岛叶、顶叶，被命名为**&quot;PSP-tau网络&quot;**；连接强度与额叶型认知障碍显著相关，证实认知症状由tau病变经神经回路远端引发。</p>
-<p>补充信息</p>
-<p>该机制被认为与AD等疾病共通。研究负责人堀祐树表示，未来有望以识别出的网络为靶标，通过超声或磁刺激等无创手段改善认知症状，并推动个体化治疗。</p>
-<p>参考链接：https://www.keguanjp.com/kgjp_keji/kgjp_kj_smkx/pt20260821000014.html[1]</p>
-<p>引用链接</p>
-<p>[1]https://www.keguanjp.com/kgjp_keji/kgjp_kj_smkx/pt20260821000014.html</p>
-</article>
-<article id="a-0O5WRKgvHGoKsvrpUC0SIw">
-<h2>记者亲测40分钟&quot;洗脑&quot;：郑海荣院士预测未来脑机接口会替代手机</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/0O5WRKgvHGoKsvrpUC0SIw" target="_blank" rel="noopener">阅读原文</a></div>
-<p>元信息：发布时间：2026年8月21日｜消息来源：扬子晚报/紫牛新闻</p>
-<p>导语</p>
-<p>8月20日南京&quot;智慧康养、科技创新与社会价值&quot;研讨会上，扬子晚报记者在南京曦光信息科技研究院羲和实验室体验无创AD干预设备：佩戴轻便头套，接受40赫兹声波与近红外光激励40分钟，以期促进大脑清除与阿尔茨海默病（AD）相关的异常蛋白。</p>
-<p>背景介绍</p>
-<p>AD核心病理是β-淀粉样蛋白（amyloid beta, Aβ）斑块与tau蛋白缠结堆积。设备通过声、光、电、磁多模态激励&quot;唤醒&quot;大脑自身清除系统加速代谢Aβ。据研发方戈志群博士介绍，2026年多项研究表明此类激励可快速调节脑内Aβ代谢，效应可持续至少5周；设备目前尚未上市。</p>
-<p>新闻主体</p>
-<p>同场演讲中，中国科学院院士、南京大学常务副校长郑海荣以《阿凡达》类比脑机接口：未来10到15年，脑机接口或逐步替代手机，实现无需文字编码的**&quot;脑际通信&quot;。他认为其潜力不止于修复功能缺陷，更在于增强人类能力**，如提升记忆效率。现场还展示了AI非接触情绪识别：摄像头扫描数秒即可生成心理报告，曾在44名员工筛查中识别出6名情绪易怒者与1名重度抑郁员工。</p>
-<p>补充信息</p>
-<p>研讨会由长三角现代服务业联盟、江苏省现代服务业联合会等主办。业内专家认为脑机接口是下一代智慧康养核心突破口，但需警惕技术异化、严守临床安全底线。</p>
-<p>参考链接：https://m.yzwb.net/video_details.html?id=5002853&amp;channelid=9[1]</p>
-<p>引用链接</p>
-<p>[1]https://m.yzwb.net/video_details.html?id=5002853&amp;channelid=9</p>
-</article>
-<article id="a-EWS2rUk_d0ZIstId0xTb3g">
-<h2>美国乡村医院开打AD新药Leqembi：早期患者不必再奔波大城市</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/EWS2rUk_d0ZIstId0xTb3g" target="_blank" rel="noopener">阅读原文</a></div>
-<p>元信息：发布时间：2026年8月21日｜消息来源：美国WIBW电视台</p>
-<p>导语</p>
-<p>美国堪萨斯州Wamego健康中心成为该州少数提供仑卡奈单抗（lecanemab，商品名Leqembi）输注治疗的医疗机构之一。该药是获FDA批准的抗淀粉样蛋白单克隆抗体，可减缓早期阿尔茨海默病（AD）进展。</p>
-<p>背景介绍</p>
-<p>Leqembi由卫材（Eisai）与渤健（Biogen）联合开发，通过清除大脑中β-淀粉样蛋白（amyloid beta, Aβ）斑块发挥作用。该院医生詹妮弗·米尔纳（Jennifer Milner）介绍，治疗并非根治，已丧失功能不会恢复，但能减缓进一步恶化。</p>
-<p>新闻主体</p>
-<p>目前该治疗仅适用于疾病早期患者，用药期间需配合MRI监测。米尔纳医生提醒，出现记忆问题应尽早就医。对乡村医院意义尤为特殊：此前当地家庭常需驱车前往堪萨斯城治疗，如今家门口即可完成。该院也成为该州少数提供该疗法的机构之一。</p>
-<p>补充信息</p>
-<p>美国已上市同类药物还包括多奈单抗（donanemab，商品名Kisunla）。医生提示，此类药物存在**脑水肿、脑出血（ARIA）**风险，须经专业评估后使用。</p>
-<p>参考链接：https://www.wibw.com/2026/08/21/wamego-health-center-among-locations-offering-breakthrough-therapy-early-alzheimers/[1]</p>
-<p>引用链接</p>
-<p>[1]https://www.wibw.com/2026/08/21/wamego-health-center-among-locations-offering-breakthrough-therapy-early-alzheimers/</p>
-</article>
-<article id="a-4qjsVVjZ0jXAOF54kqvOPA">
-<h2>46个痴呆症新药进入临床3期！首尔大学专家：攻克痴呆不是梦</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/4qjsVVjZ0jXAOF54kqvOPA" target="_blank" rel="noopener">阅读原文</a></div>
-<p>元信息：发布时间：2026年8月21日｜消息来源：韩国每日经济新闻（MK）</p>
-<p>导语</p>
-<p>韩国首尔大学医学院教授Koh In-hee表示，目前全球约有46个痴呆症治疗候选药物进入临床3期试验，即便只有10%成功，也将带来4~5个新药，患者治疗范围扩大、药价有望降低。</p>
-<p>背景介绍</p>
-<p>该教授从事阿尔茨海默病（AD）研究超过30年。过去新药研发集中于清除脑内β-淀粉样蛋白（amyloid beta, Aβ），但单一清除并不能完全阻止进展——即使约80%的Aβ被清除，认知功能改善也仅20%~30%，tau蛋白异常、神经炎症、代谢异常会相继发生。</p>
-<p>新闻主体</p>
-<p>未来研发将扩展至tau蛋白、脑炎症、代谢异常等多靶点，口服药与皮下注射剂型同步开发，长期或可实现针对Aβ、tau、炎症的**&quot;鸡尾酒疗法&quot;。专家同时强调早期诊断：过去临床试验失败多因患者入组过晚，血液检测有望替代昂贵的PET与脑脊液检查用于初筛，长远可纳入55岁以上**国民健康体检。</p>
-<p>补充信息</p>
-<p>该团队还关注**&quot;肠脑轴&quot;（gut-brain axis）**：将痴呆模型小鼠肠道菌群调整至接近正常后，脑内淀粉样蛋白与tau减少、认知改善。他建议多吃富含膳食纤维的蔬菜，保持每周两次力量训练与适量有氧运动。</p>
-<p>参考链接：https://www.mk.co.kr/en/society/12133355[1]</p>
-<p>引用链接</p>
-<p>[1]https://www.mk.co.kr/en/society/12133355</p>
-</article>
-<article id="a-ralhkmGtHzHhkisbyWz4ww">
-<h2>鼻腔递送硼化姜黄素衍生物，探索阿尔茨海默病BNCT治疗潜力</h2>
-<div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/ralhkmGtHzHhkisbyWz4ww" target="_blank" rel="noopener">阅读原文</a></div>
-<p>血脑屏障极大限制了中枢神经疾病的药物递送效率，硼中子俘获治疗（BNCT）多用于肿瘤领域，尚未在阿尔茨海默病（AD）开展探索，如何把足量硼载体选择性输送至脑内淀粉样斑块区域，是该方向亟待解决的瓶颈。这篇《Nose‑to‑brain delivery of a novel boronated curcuminoid via cyclodextrins: Biodistribution toward potential BNCT applications in Alzheimer's disease》（环糊精介导新型硼化姜黄素衍生物的鼻‑脑递送：面向阿尔茨海默病BNCT应用的生物分布研究）由Simonetta Geninatti Crich团队在意大利都灵大学完成，2026年8月接收发表于Journal of Controlled Release（JCR Q1，IF 11.7），研究证实环糊精包合的硼化姜黄素衍生物经鼻腔给药，可在AD模型小鼠淀粉样斑块富集脑区实现硼的选择性蓄积，为AD的BNCT策略提供了体内实验支撑。</p>
-<p>硼化姜黄素衍生物理化特性适合鼻脑给药但水溶性差 BMAC‑9同时携带姜黄素骨架与碳硼烷笼结构，pH5.5、7.4条件下logD均为3.45，脂膜穿透能力符合鼻脑给药的理化窗口，但分子水溶性不足，必须借助环糊精载体改善制剂性能。研究选用HP‑β‑CD和阳离子TMA‑poly‑β‑CD两种环糊精，二者与药物形成1:1包合物，结合常数处于10³‑10⁵ M⁻¹区间，TMA‑poly‑β‑CD和药物结合亲和力更强。</p>
-<p>包合物体外毒性低，药物释放受环糊精结合亲和力调控 在SH‑SY5Y神经细胞，短时间孵育下两种包合物均没有明显细胞毒性。高浓度条件下，TMA‑poly‑β‑CD对药物结合更牢固，会降低药物的细胞内吞量。鼻腔上皮RPMI 2650细胞4小时暴露实验，同样未观察到明显细胞损伤，初步说明制剂对鼻黏膜具备良好耐受性。</p>
-<p>鼻腔给药相比静脉给药降低全身暴露，实现脑靶向 健康小鼠体内对比两种给药途径，静脉给药总给药剂量是鼻腔的5倍，但鼻腔给药可以绕过血脑屏障，依靠嗅神经、三叉神经通路直接向脑内输送药物，脑‑血浆、脑‑肝脏的药物分布优势更突出，肝脏、血浆的硼水平显著更低，更适配后续需要多次给药的BNCT方案。</p>
-<p>BMAC‑9/HP‑β‑CD可在AD小鼠斑块富集脑区选择性蓄积硼 在12‑13月龄APP/PS1dE9 AD转基因小鼠鼻腔给药后，BMAC‑9/HP‑β‑CD组的皮层+海马区域硼含量显著升高，其余脑实质没有出现硼蓄积。TMA‑poly‑β‑CD则会在健康小鼠皮层海马也出现非特异性富集，提示HP‑β‑CD包合体系靶向特异性更优。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvsjMib9CdR5eiaKH8F0Iz5UWrotYZsoV8PPugcKuP8HdBgzFxaa6WzsVIJjqibu69xaJM4T8rRPVAfBXx8RrWBv6vUcg7jF2fK4RU.webp" alt="鼻腔递送硼化姜黄素衍生物，探索阿尔茨海默病BNCT治疗潜力 配图 1" loading="lazy" decoding="async"></figure>
-<p>图1（Figure 1） 研究工作总览，展示BMAC‑9/环糊精包合物制备、体外评价，以及在健康C57BL/6和APP/PS1dE9小鼠开展ICP‑MS体内生物分布的整套实验流程。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvsUvQdgFEazb53OtbCYib6fDhhlPJ8bwY0q4k1Vjvu9p3Y0wDfQeTYSPF2xUab1I1PWgCsX9jSktsxadkjJZkoS9JYPic6UMoss8.webp" alt="鼻腔递送硼化姜黄素衍生物，探索阿尔茨海默病BNCT治疗潜力 配图 2" loading="lazy" decoding="async"></figure>
-<p>图2（Figure 8） 小鼠鼻腔给药后脑组织硼的定量检测，对比健康C57BL/6、APP/PS1dE9小鼠皮层+海马、剩余脑组织的硼浓度，BMAC‑9/HP‑β‑CD在AD模型皮层海马出现特异性硼升高。</p>
-<p>研究意义</p>
-<p>该工作把BNCT的应用场景拓展到阿尔茨海默病，利用鼻腔递送规避血脑屏障障碍，借助姜黄素对Aβ斑块的亲和实现硼的局部富集。目前组织平均硼浓度还达不到传统肿瘤BNCT的阈值，但斑块微环境的局部硼浓度可能远高于组织均值。研究同时也点明局限，ICP‑MS无法解析硼在斑块微观层面的定位，后续需要LA‑ICP‑MS等高分辨元素成像技术验证斑块原位硼蓄积，为AD‑BNCT的进一步药效评估打下基础。</p>
-<p>D. Alberti, S. Micocci, A. Lanfranco, et al., Nose‑to‑brain delivery of a novel boronated curcuminoid via cyclodextrins: Biodistribution toward potential BNCT applications in Alzheimer's disease, Journal of Controlled Release (2026). https://doi.org/10.1016/j.jconrel.2026.115270</p>
-<p>AD，BNCT（硼中子俘获治疗），Intranasal Drug Administration（鼻腔给药），Cyclodextrins（环糊精），Blood‑Brain Barrier（血脑屏障）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
 <article id="a-TVXDxWHI5EK400r5UQ6h-g">
 <h2>AD 靶向药停药认知加速下降追平治疗前，长期疾病修饰获益或高估</h2>
 <div class="meta">2026-08-22 · <a href="https://mp.weixin.qq.com/s/TVXDxWHI5EK400r5UQ6h-g" target="_blank" rel="noopener">阅读原文</a></div>
@@ -740,143 +580,6 @@ nav.months a:hover{border-color:var(--accent);color:var(--accent)}
 <p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
 <p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
 </article>
-<article id="a-84l6-UbWMlztQBf94ki3ww">
-<h2>Neurona NRTX-1001同种异体神经细胞疗法推进癫痫临床，UCB以11.5亿美元完成收购</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/84l6-UbWMlztQBf94ki3ww" target="_blank" rel="noopener">阅读原文</a></div>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvv6nwy6icHic69qTfiaHbF5dHHADT3SMCuA88aURrVx6SgfZeDHIsHJXyrWOeDlbPv8wklsCQqlcNVKocmg4FuJa0KC4EyQZDicbLw.webp" alt="Neurona NRTX-1001同种异体神经细胞疗法推进癫痫临床，UCB以11.5亿美元完成收购 配图 1" loading="lazy" decoding="async"></figure>
-<p>一、企业基础信息</p>
-<p>Neurona Therapeutics（总部美国旧金山，官网：https://www.neuronatherapeutics.com），临床阶段再生细胞疗法企业。2026年4月优时比UCB宣布收购方案，2026年6月完成交易交割。阿尔茨海默病相关研究信息收录于AlzForum，癫痫相关临床试验以NeuronaTherapeutics作为申办方登记于ClinicalTrials.gov。企业依托多能干细胞技术开发可修复失衡神经环路的抑制性中间神经元疗法。</p>
-<p>二、研发整体布局</p>
-<p>核心管线NRTX-1001为同种异体再生GABA能抑制性中间神经元细胞疗法，通过立体定向脑内单次微创给药，移植细胞可释放γ-氨基丁酸，重建平衡受损神经环路。开发规划：</p>
-<p>主线适应症：耐药内侧颞叶癫痫，当前开展I/II期临床试验（NCT05135091、NCT06422923）；已获得FDA再生医学先进疗法RMAT、EMA PRIME资质；</p>
-<p>拓展方向：阿尔茨海默病。临床前研究显示AD患者颞叶存在亚临床异常电活动，推测神经元环路失衡加速病程。NRTX-1001正在开展临床前探索，评估调控颞叶神经环路、延缓认知衰退的潜力，暂未启动人体临床试验。</p>
-<p>并购交易：UCB收购交易总潜在金额最高11.5亿美元，包含6.5亿美元首付款，叠加最高5亿美元开发里程碑款项；收购完成后UCB全盘接管NRTX-1001全球开发权益。</p>
-<p>三、核心管线NRTX-1001详细介绍</p>
-<p>NRTX-1001源自人多能干细胞定向分化获得MGE型GABA中间神经元。癫痫临床前模型证实细胞可长期原位存活、整合宿主环路，持续抑制异常放电。I/II期癫痫临床试验初步数据显示多数患者发作频次显著下降。AD方向机制逻辑：阿尔茨海默病海马、颞叶神经元环路过度兴奋会加速tau病理扩散、神经元丢失；NRTX-1001理论上能够重塑颞叶神经抑制平衡，降低病理性异常放电，实现神经环路修复。UCB后续将评估是否推进该适应症临床转化。</p>
-<p>四、最新项目动态</p>
-<p>临床开发层面，NRTX-1001癫痫I/II期试验持续推进；UCB启动III期关键临床EPIC试验筹备工作；阿尔茨海默病相关临床前研究持续开展。产业端UCB依托本次收购正式布局中枢再生细胞疗法赛道。学术端持续在癫痫、老年神经疾病国际会议公布环路修复机制研究成果。</p>
-<p>五、管线发展关键时间线</p>
-<p>时间节点</p>
-<p>研发进展</p>
-<p>资本与商务动作</p>
-<p>团队调整</p>
-<p>2019–2024年</p>
-<p>NRTX-1001完成全套临床前评价；启动癫痫I/II期临床试验；同步开展AD方向机制探索</p>
-<p>持续完成多轮股权融资</p>
-<p>组建干细胞工艺、神经临床开发团队</p>
-<p>2026年4月17日</p>
-<p>UCB公布收购Neurona Therapeutics协议，交易总额最高11.5亿美元，首付款6.5亿美元</p>
-<p>启动反垄断审查流程</p>
-<p>管线开发运营保持独立推进</p>
-<p>2026年6月2日</p>
-<p>并购交易正式完成交割，UCB取得NRTX-1001全部全球权益</p>
-<p>UCB统筹癫痫全球临床开发规划</p>
-<p>AD拓展研究纳入UCB神经管线评估清单</p>
-<p>2026年</p>
-<p>NRTX-1001癫痫III期EPIC试验计划启动；持续推进阿尔茨海默病临床前研究</p>
-<p>研判AD适应症全球开发推进路径</p>
-<p>完善细胞制备商业化生产体系</p>
-<p>六、综合评述</p>
-<p>NRTX-1001是全球进展靠前的颅内移植GABA神经元再生细胞疗法，UCB高额并购凸显神经再生疗法赛道价值。管线现阶段重心聚焦难治性癫痫，阿尔茨海默病属于潜力拓展方向，依托神经环路修复全新机制，区别于传统Aβ、tau靶向疗法。后续UCB是否启动AD临床研究，将取决于癫痫适应症临床关键数据与阿尔茨海默病临床前研究结果。</p>
-<p>参考文献</p>
-<p>UCB收购官方公告：https://www.ucb-usa.com/stories-media/UCB-U-S-News/detail/article/ucb-acquire-neurona-therapeutics-advancing-its-innovativeNeurona管线官方页面：https://www.neuronatherapeutics.com/pipeline/NRTX-1001癫痫临床试验NCT06422923：https://clinicaltrials.gov/study/NCT06422923阿尔茨海默病神经环路异常机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-024-01803-y</p>
-<p>关键词：Neurona Therapeutics，NRTX-1001，同种异体神经细胞疗法，GABA中间神经元，阿尔茨海默病AD，UCB收购，11.5亿美元并购交易keyword：Neurona Therapeutics, NRTX-1001, allogeneic neuronal cell therapy, GABA interneuron, Alzheimer’s disease, UCB acquisition, $1.15B transaction</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-oah3oPn_vJHaM3M4CvqOYQ">
-<h2>Nura Bio NB-4746为口服脑穿透SARM1抑制剂，启动ALS全球1b/2a期临床</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/oah3oPn_vJHaM3M4CvqOYQ" target="_blank" rel="noopener">阅读原文</a></div>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvGrl2ytr6wwWJKDyWuhzfhpBXHNVy0oUPQBOFfpzDPGVMqiaoczjGpoZts4xc6oAsxGcGjsibnMozhON68vpMIVmdIEoMfWYvPw.webp" alt="Nura Bio NB-4746为口服脑穿透SARM1抑制剂，启动ALS全球1b/2a期临床 配图 1" loading="lazy" decoding="async"></figure>
-<p>一、企业基础信息</p>
-<p>Nura Bio, Inc.（官网：https://nurabio.com），美国南旧金山临床阶段生物医药企业。聚焦轴突变性机制，开发神经保护小分子创新疗法，阿尔茨海默病相关研究信息收录于AlzForum。公司管线围绕SARM1靶点布局，多项临床试验以NuraBio作为申办方登记于ClinicalTrials.gov。</p>
-<p>二、研发整体布局</p>
-<p>SARM1是神经元内NAD水解酶，为轴突变性核心驱动因子，轴突损伤是AD、ALS、周围神经病等多种神经退行疾病早期特征。核心管线NB-4746：第一代口服、可穿透血脑屏障可逆正构SARM1抑制剂。临床前模型证实能够阻断SARM1介导轴突变性，实现神经保护，理论适用阿尔茨海默病、肌萎缩侧索硬化（ALS）、化疗相关周围神经病变。临床推进路径：</p>
-<p>健康志愿者I期试验已完成，确认安全性、脑脊液脑部暴露达标；</p>
-<p>NB-4746全球ALS 1b/2a期临床试验NCT07369076正在开展；</p>
-<p>阿尔茨海默病属于临床前拓展适应症，暂未启动患者临床试验。</p>
-<p>后备管线NB-9402为第二代共价变构SARM1抑制剂，同步推进I期临床。</p>
-<p>融资信息：2026年6月完成7380万美元B轮融资，由The Column Group领投；企业累计融资规模超1.4亿美元。资金用于推进NB-4746全球ALS临床、拓展AD等适应症转化研究。</p>
-<p>三、核心管线NB-4746详细介绍</p>
-<p>NB-4746作用机制区别于Aβ、tau清除类药物，立足于上游轴突保护，延缓神经元损伤退变。AD动物模型数据显示，药物可降低轴突损伤标志物神经丝轻链（NfL）水平，改善神经元功能。当前临床试验聚焦ALS患者人群，公司规划后续探索前驱、轻度阿尔茨海默病人群开发方案。ALS全球1b/2a试验主要终点为安全性耐受性，次要终点评估生物标志物变化与运动功能改善情况。</p>
-<p>四、最新项目动态</p>
-<p>临床开发层面，NB-4746 ALS全球1b/2a期试验持续招募；NB-9402启动首次人体Ia期研究。产业端依托B轮资金持续开展AD适应症转化研究。学术端持续在AAIC、神经疾病国际大会公布SARM1靶点轴突变性机制、临床前神经保护数据。</p>
-<p>五、管线发展关键时间线</p>
-<p>时间节点</p>
-<p>研发进展</p>
-<p>资本与商务动作</p>
-<p>团队调整</p>
-<p>2018年</p>
-<p>Nura Bio正式成立，布局SARM1靶点小分子药物研发</p>
-<p>The Column Group早期孵化投资</p>
-<p>组建神经退行药物研发专班</p>
-<p>2023年8月</p>
-<p>启动NB-4746健康志愿者I期临床试验</p>
-<p>持续推进早期管线CMC开发</p>
-<p>扩充临床法规团队</p>
-<p>2024年9月</p>
-<p>完成A轮追加融资，累计融资突破1.4亿美元</p>
-<p>启动NB-4746 ALS全球1b/2a临床方案设计</p>
-<p>完善生物标志物检测体系</p>
-<p>2026年6月</p>
-<p>完成7380万美元B轮融资；NB-4746 ALS患者临床试验完成首例给药</p>
-<p>同步开展阿尔茨海默病适应症临床前评估</p>
-<p>规划AD临床开发路径</p>
-<p>六、综合评述</p>
-<p>NB-4746是SARM1靶点赛道推进进度靠前的口服脑渗透性抑制剂，轴突保护机制开辟神经退行疾病全新治疗方向。当前临床重心聚焦ALS，阿尔茨海默病仍处于拓展研究阶段。SARM1靶点尚未有药物成功上市，NB-4746临床试验数据将验证轴突保护策略在神经退行领域的转化潜力。</p>
-<p>参考文献</p>
-<p>Nura Bio官方网站：https://nurabio.comNura Bio完成7380万美元B轮融资官方新闻：https://nurabio.com/news/nura-bio-completes-73-8m-series-b-financing-and-advances-pipeline-of-sarm1-inhibitors/NB-4746 ALS全球1b/2a临床试验登记NCT07369076：https://clinicaltrials.gov/study/NCT07369076Nura Bio NB-4746启动I期临床试验公告：https://nurabio.com/news/nura-bio-initiates-phase-i-clinical-trial-for-its-oral-brain-penetrant-sarm1-inhibitor-nb-4746/SARM1介导轴突变性与阿尔茨海默病机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-024-01781-y</p>
-<p>关键词：Nura Bio, Inc.，NB-4746，SARM1抑制剂，轴突变性，阿尔茨海默病AD，ALS，7380万美元B轮融资keyword：Nura Bio, Inc., NB-4746, SARM1 inhibitor, axon degeneration, Alzheimer’s disease, ALS, $73.8M Series B financing</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-lKf_Dr7YaiEbDblL_JBktQ">
-<h2>Ciatrix研发Fluere™医疗器械，依托淋巴系统机制探索阿尔茨海默病干预方案</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/lKf_Dr7YaiEbDblL_JBktQ" target="_blank" rel="noopener">阅读原文</a></div>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvBeOsB8fftbibZQDeibDT7D1PUs9cEbPNB2BXQBRI4aGRTzqmtpq5n1SKAOrMQM6THvouicWtNnWich1MEtnBsQjp65rlJZ5aw7sc.webp" alt="Ciatrix研发Fluere™医疗器械，依托淋巴系统机制探索阿尔茨海默病干预方案 配图 1" loading="lazy" decoding="async"></figure>
-<p>一、企业基础信息</p>
-<p>CIATRIX, INC.（官网：https://www.ciatrix.com），美国明尼苏达州明尼阿波利斯神经科技企业。阿尔茨海默病相关临床试验以CIATRIX作为申办方登记于ClinicalTrials.gov。企业不开发小分子、抗体类药物，聚焦脑类淋巴清除系统（glymphaticsystem），研发数字化神经康复医疗器械。</p>
-<p>二、研发整体布局</p>
-<p>核心在研项目REGLYDE，依托自研Fluere™计算机控制诊疗设备开展研究。核心机制：同步引导脊柱舒缓运动与节律呼吸，增强脑脊液循环，促进脑内Aβ、tau等毒性蛋白清除。临床规划：</p>
-<p>REGLYDE可行性II期临床试验NCT06989242，捷克、斯洛伐克多家中心开展，计划入组60例阿尔茨海默病患者；</p>
-<p>后续规划开展III期确证临床试验，纳入240例受试者；</p>
-<p>管线同步布局帕金森病、轻度认知障碍等神经退行疾病探索研究。</p>
-<p>三、核心项目REGLYDE详细介绍</p>
-<p>Fluere™属于创新研究型医疗器械，并非获批药物。治疗模式为无创运动康复干预，和阿尔茨海默病主流靶向药物研发路线存在显著差异。临床试验核心评估方向：脑脊液动力学变化、血浆神经退行标志物波动、认知功能变化。研究设计以安全性、可行性作为主要终点，同步开展生物标志物、影像学探索分析。</p>
-<p>四、最新项目动态</p>
-<p>临床开发层面，REGLYDE II期临床试验持续推进中欧临床中心受试者招募；企业持续优化Fluere™设备操作方案。产业端推进欧盟、美国医疗器械监管路径规划。学术端持续在国际痴呆会议发布类淋巴系统流体动力学相关研究成果。</p>
-<p>五、管线发展关键时间线</p>
-<p>时间节点</p>
-<p>研发进展</p>
-<p>资本与商务动作</p>
-<p>团队调整</p>
-<p>2020–2024年</p>
-<p>完成Fluere™工程原型研发；开展脑脊液循环机制基础研究</p>
-<p>推进欧洲临床合作网络搭建</p>
-<p>组建神经工程、临床科研团队</p>
-<p>2025年3月</p>
-<p>正式公布REGLYDE阿尔茨海默病临床试验计划</p>
-<p>启动中欧临床试验中心伦理申报</p>
-<p>扩充医疗器械临床运营人员</p>
-<p>2025年6月</p>
-<p>REGLYDE试验NCT06989242完成CTG临床试验注册</p>
-<p>持续推进科研资金筹措工作</p>
-<p>完善脑脊液、血浆生物标志物配套检测方案</p>
-<p>2026年</p>
-<p>持续推进II期患者入组；同步筹备III期临床试验方案设计</p>
-<p>研判欧洲医疗器械上市路径规划</p>
-<p>拓展运动神经康复相关研究方向</p>
-<p>六、综合评述</p>
-<p>Ciatrix走出阿尔茨海默病药物研发赛道，采用物理干预手段激活脑类淋巴清除通路。REGLYDE为全球较早开展的脊柱运动脑脊液调控AD临床研究。目前尚无同类康复器械获批用于阿尔茨海默病疾病修饰治疗，中欧多中心II期试验数据将评估该物理干预方案的临床应用潜力。</p>
-<p>参考文献</p>
-<p>CIATRIX官方网站：https://www.ciatrix.comREGLYDE临床试验登记NCT06989242：https://clinicaltrials.gov/study/NCT06989242Ciatrix REGLYDE临床试验官宣新闻：https://www.ciatrix.com/post/ciatrix-announces-the-reglyde-clinical-trial脑类淋巴系统清除机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-023-01324-y</p>
-<p>关键词：CIATRIX, INC.，Fluere™，REGLYDE，类淋巴系统，阿尔茨海默病AD，脑脊液循环，医疗器械临床试验keyword：CIATRIX, INC., Fluere™, REGLYDE, glymphatic system, Alzheimer’s disease, cerebrospinal fluid circulation, medical device clinical trial</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
 <article id="a-mcJbSPPNEXLn9kkVFX6N-A">
 <h2>Moderna癌症mRNA突破后，AD治疗能借到哪些技术？</h2>
 <div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/mcJbSPPNEXLn9kkVFX6N-A" target="_blank" rel="noopener">阅读原文</a></div>
@@ -1018,92 +721,6 @@ nav.months a:hover{border-color:var(--accent);color:var(--accent)}
 <p>这篇多中心、跨领域专家联合述评，第一时间纠正领域内极具影响力的Cochrane综述带来的认知偏差，从靶点生物学、试验入组标准、统计方法、综述规范四层搭建抗Aβ单抗荟萃分析的质控框架，给后续同类证据整合提供可参照的方法学规范。同时文章从患者视角点明片面阴性结论会阻碍轻症AD人群获取获批治疗，提醒证据合成类期刊需严格约束综述推论边界，平衡循证分析与真实临床获益的关系，也推动行业重视真实世界数据对临床试验荟萃结论的补充校正价值。</p>
 <p>Snyder HM, Tampi MP, Aisen PS, et al. Recent Cochrane review has serious flaws: A perspective of clinicians and researchers from around the world. Alzheimer's Dement. 2026;22:e71696.https://doi.org/10.1002/alz.71696</p>
 <p>AD，monoclonal antibodies（单克隆抗体），amyloid beta（β淀粉样蛋白），systematic review（系统综述），clinical trial（临床试验），biomarker（生物标志物），meta-analysis（荟萃分析）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-w8ruB_n_lIGrZP9yr50ZpA">
-<h2>血浆P-tau217同步反映脑内Aβ与tau病理并介导二者关联</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/w8ruB_n_lIGrZP9yr50ZpA" target="_blank" rel="noopener">阅读原文</a></div>
-<p>血浆P-tau217是近年AD领域极具潜力的外周生物标志物，能精准区分AD痴呆与其他类型痴呆，但领域内一直存在核心疑问：该指标升高究竟是由脑内Aβ斑块驱动，还是tau神经原纤维缠结驱动，或是二者共同作用，且二者病理间是否通过可溶性P-tau217形成调控通路。这篇Soluble P-tau217 reflects amyloid and tau pathology and mediates the association of amyloid with tau（可溶性P-tau217反映淀粉样蛋白与tau病理并介导淀粉样蛋白与tau的关联）由Niklas Mattsson-Carlgren、Oskar Hansson团队（瑞典隆德大学临床记忆研究中心）于2021年5月发表在EMBO Molecular Medicine（JCR Q1，IF 14.26），研究依托尸检病理队列与BioFINDER-2 PET成像队列交叉验证，明确血浆P-tau217独立关联Aβ、tau两类病理，且在疾病早期主要反映Aβ沉积、晚期同步反映广泛tau皮层病变，还可介导Aβ向新皮层tau病理进展，完善了Aβ级联假说的外周标志物证据链，为AD早期筛查与靶向tau治疗提供分子依据。</p>
-<p>Aβ、tau病理独立且协同升高血浆P-tau217研究先用88例有完整死后脑组织病理量化数据的样本建模，单独纳入Aβ斑块密度模型校正后R²为0.40，单独tau缠结模型R²达0.47，同时纳入二者并添加交互项的模型拟合度最优，R²升至0.58，AIC数值显著低于其余模型。斑块、缠结密度及二者交互项均与血浆P-tau217水平显著正相关，斑块负荷越高时tau缠结对标志物的提升效应更强，反之同理。426例BioFINDER-2活体PET队列完全复现该规律，Aβ PET、tau PET信号同样独立正向预测血浆P-tau217，二者存在明显协同作用。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvautXkPUibe21YYeRtE9yturicsFOuavAyxM4dxp4gBEKxF4P2nsCicF4OQy78c5hC6q3DgBsJGaGIicgV5ibTRQGp51Jia8vuPVo7Q.webp" alt="血浆P-tau217同步反映脑内Aβ与tau病理并介导二者关联 配图 1" loading="lazy" decoding="async"></figure>
-<p>图1 斑块、缠结密度对血浆P-tau217的独立效应A展示四类回归模型校正R²与AIC数值，交互项模型拟合最优；B按tau密度三分层绘制P-tau217与斑块密度拟合曲线；C按斑块密度三分层绘制P-tau217与tau密度拟合曲线，可见双病理负荷越高，血浆标志物浓度上升越明显。</p>
-<p>血浆P-tau217介导Aβ诱导新皮层tau缠结形成中介分析数据显示，在全脑tau缠结模型中，血浆P-tau217可解释60% Aβ斑块促进tau沉积的效应；仅局限于内侧颞叶（内嗅皮层、海马）的tau病变几乎无中介作用，中介占比仅17%；剔除内侧颞叶、仅保留新皮层tau缠结时，中介效应升至77%，此时Aβ对tau的直接关联不再具备统计学意义。活体PET队列结果匹配尸检数据，全局tau PET的中介比例63%，内侧颞叶tau仅29%。说明可溶性P-tau217是Aβ促使tau病理向新皮层扩散的关键中间介质，内侧颞叶早期tau聚集不依赖Aβ-P-tau217通路。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvwbqVoPaWU3JkpXqQLtiaFZmZUImf2mUpnIicWm8N1ZLb1yqlanwTFZTIMcl2iaU0fmjMK9CmB0H2UcP0URbFBrRS1qZCn8CSrTc.webp" alt="血浆P-tau217同步反映脑内Aβ与tau病理并介导二者关联 配图 2" loading="lazy" decoding="async"></figure>
-<p>图2 血浆P-tau217的中介效应模型A为全脑tau缠结中介模型，中介效应60%；B为内侧颞叶tau中介模型，无显著中介；C为去除内侧颞叶的新皮层tau模型，中介效应77%，标注各通路回归系数与P值。</p>
-<p>血浆P-tau217仅在AD病理背景下升高纳入9例原发性tau病（7例进行性核上性麻痹PSP、2例皮质基底节变性CBD）做对照，这类患者脑内存在大量tau缠结，但几乎无Aβ斑块沉积，血浆P-tau217浓度和无神经退行性病变的健康人群无差异（P=0.66）。即便仅纳入tau局限在内侧颞叶、新皮层无缠结的42例早期样本，血浆P-tau217仍只和Aβ斑块密度相关，和内侧颞叶tau负荷无关联。这直接说明单纯tau聚集不足以提升外周P-tau217，该标志物具备AD病理特异性。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtR6ibOz4166tKv1ticxWeYS4Ng6iaXgfToDEiaGzJKBLuXX8EpDDlfBTbTwGK9oVLBaKB2J9qTibAhDuP8RVSnLaUKcwiclAepcJvwk.webp" alt="血浆P-tau217同步反映脑内Aβ与tau病理并介导二者关联 配图 3" loading="lazy" decoding="async"></figure>
-<p>图7 研究整合的AD病理通路假说模型模型梳理完整病程：Aβ沉积先诱导可溶性tau磷酸化释放、血浆P-tau217上升；该可溶性P-tau进一步驱动tau缠结扩散至新皮层；内侧颞叶孤立tau、非AD tau病均不会改变血浆P-tau217水平。</p>
-<p>病程不同阶段P-tau217的主要对应病理不同将BioFINDER-2受试者分为三类：Aβ、tau PET双阴性，仅Aβ PET阳性，Aβ、tau PET双阳性。双阴性人群血浆P-tau217和两种PET信号均无相关性；仅Aβ阳性组标志物只和Aβ PET相关，与tau PET无关联；双阳性组血浆P-tau217同时关联两类PET，且和tau PET的相关性更强，R²达到0.46，远高于Aβ对应的0.14。能看出临床前期仅Aβ沉积阶段，P-tau217是Aβ负荷的外周标记，当tau扩散至新皮层后，标志物浓度更多反映广泛tau病理。</p>
-<p>该研究用尸检病理与活体PET两大独立队列完成双向验证，厘清了长期模糊的血浆P-tau217病理来源，推翻单一对应tau沉积的固有认知，证实Aβ可独立驱动外周P-tau217升高，解释了临床中tau PET阴性人群仍能检出血浆P-tau217升高的现象；中介分析直接搭建起Aβ、可溶性P-tau217、新皮层tau扩散的病理链条，补充完善淀粉样蛋白级联假说；同时明确该标志物对AD病理的特异性，可区分原发性tau病，优化血浆P-tau217在鉴别诊断中的解读逻辑；也为AD新药研发提供新思路，靶向可溶性磷酸化tau的疗法有望阻断Aβ到tau病理的传递，延缓皮层tau扩散与后续脑萎缩、认知衰退。</p>
-<p>Niklas Mattsson-Carlgren, Shorena Janelidze, Randall J Bateman, et al. Soluble P-tau217 reflects amyloid and tau pathology and mediates the association of amyloid with tau. EMBO Molecular Medicine, 2021, 13(6): e14022.https://doi.org/10.15252/emmm.202114022</p>
-<p>AD，P-tau217（磷酸化tau217），amyloid（β淀粉样蛋白），tau（tau蛋白），plasma biomarker（血浆生物标志物），tauopathy（tau蛋白病），PET（正电子发射断层显像）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-2J083hVFHVZ8zN54YXTOqg">
-<h2>多功能纳米酶平台用于中枢神经系统疾病转化医学综述</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/2J083hVFHVZ8zN54YXTOqg" target="_blank" rel="noopener">阅读原文</a></div>
-<p>全球阿尔茨海默病、脑卒中、脊髓损伤等中枢神经疾病患病人数超34亿，现有药物难以穿透血脑屏障，仅靶向单一通路，临床试验失败率居高不下，氧化应激与神经炎症恶性循环是各类脑病共通核心病理，天然酶又存在半衰期短、稳定性差的硬伤，纳米酶作为人工催化纳米材料成为破局方向。2026年7月四川大学华西医院刘小银、安祺、中科院范克龙、北京老年医院张智勇团队在Theranostics（JCR Q1，IF 11.6）发表综述Multifunctional nanozyme platforms in central nervous system therapies: from rational design to translational medicine（多功能纳米酶平台在中枢神经系统治疗：从理性设计到转化医学），搭建材料-催化-递送-疾病分期-转化五维分析框架，系统梳理纳米酶多通路神经保护作用，明确联合治疗是提升临床转化的核心路径。</p>
-<p>纳米酶四大基础材料体系各有适配场景现有纳米酶分为金属、金属氧化物、碳基、MOF多孔框架四类，金属氧化物以氧化铈为代表，依靠可逆Ce³⁺/Ce⁴⁺价态实现SOD、CAT多重催化，1.2 nm超薄氧化铈纳米片应变效应能将SOD活性提升2.6倍；碳基生物相容性好但催化效率中等；贵金属本征活性高却成本高易蓄积；MOF负载量高、可生物降解，更适合干细胞共递送体系。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvQ0NV0OjgxIuYQBp7T1Pob2t1ic3rWQw69I8m68iaR0AGogpS7kwh01Qn9Z01zUoGSctEm8rLibghicrZesmoBoCFQ1QsrPAMjzO0.webp" alt="多功能纳米酶平台用于中枢神经系统疾病转化医学综述 配图 1" loading="lazy" decoding="async"></figure>
-<p>图2 超薄氧化铈晶格应变调控催化活性：超薄氧化铈纳米片产生面内、面外拉伸应变，提升Ce³⁺占比，降低催化反应能垒，体外酶活实验验证薄层结构抗氧化能力显著优于立方块状材料，高分辨电镜直观呈现晶格畸变结构特征。</p>
-<p>多模态联合递送突破单一纳米酶局限单纯静脉注射纳米酶穿透血脑屏障效率有限，文章整理四类联合方案：与药物共载同步清除ROS、抑制炎症；复合水凝胶实现病灶原位长效滞留；结合核酸调控致病蛋白表达；和神经干细胞共递送改善移植微环境。给药途径分为静脉、鼻内、脑内、鞘内四种，鼻内递送可绕过血脑屏障，适合阿尔茨海默病长期干预，鞘内注射更适配脊髓损伤局部治疗。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuEqFAORF7BN7NHibZV36HNwwBiclA4MjUX1iaw9UCib8ibBAXzHLIibx66mc4EDy1R3LImhTBjIywjNg2zQbMZqMia4RJzDTl6Q4I9ico.webp" alt="多功能纳米酶平台用于中枢神经系统疾病转化医学综述 配图 2" loading="lazy" decoding="async"></figure>
-<p>图1 纳米酶递送系统与神经治疗机制总览：左侧展示纳米酶分别与药物、基因、水凝胶、细胞组装复合平台，右侧标注四种临床给药路径，下方拆解纳米酶四大治疗通路：清除ROS、降解错误折叠蛋白、促进神经发生、小胶质细胞M2极化。</p>
-<p>不同脑病适配差异化纳米酶设计逻辑急性缺血性卒中、脑出血以爆发式ROS损伤为主，优先选用可炎症靶向细胞膜包裹纳米酶；创伤脑、脊髓损伤可搭配原位注射水凝胶，持续修复损伤微环境；阿尔茨海默、帕金森慢性退行性疾病需要长效、可重复给药体系，侧重金属离子螯合、抑制蛋白聚集功能纳米酶。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvu4vxa5muicSsflUGOiaiapoS3YoRaKjIQMqric9mzKSnFj1XEp0oncLKF4zjHdibLkk88Tto2pgokjkwn53aWkqkc9VlhQ1OP96fmI.webp" alt="多功能纳米酶平台用于中枢神经系统疾病转化医学综述 配图 3" loading="lazy" decoding="async"></figure>
-<p>图12 纳米酶干预阿尔茨海默病病理通路：分别展示中性粒细胞膜、红细胞膜包覆纳米酶的脑部递送路径，通过清除ROS、调控小胶质细胞、减少Aβ斑块沉积缓解认知损伤，鼻用氧化锰纳米酶长期给药可持续抑制神经炎症。</p>
-<p>这篇综述跳出过往单一材料、单一疾病的碎片化总结，首创五维一体化评估框架，给后续神经领域纳米酶的定向材料设计、给药方案筛选提供标准化分析思路，系统汇总纳米酶+药物/水凝胶/干细胞全套联合治疗范式，同时完整梳理从动物实验到人医转化的安全性、量产、物种差异瓶颈，为后续先导纳米酶的临床前开发划定完整评估标准，也为脑机接口植入材料等交叉神经工程提供新型功能涂层思路。</p>
-<p>Multifunctional nanozyme platforms in central nervous system therapies: from rational design to translational medicine. Theranostics, 2026, 16(14):8385-8426.https://doi.org/10.7150/thno.136080</p>
-<p>AD，nanozymes（纳米酶），central nervous system disorders（中枢神经系统疾病），neural regeneration（神经再生），oxidative stress（氧化应激），neuroinflammation（神经炎症）（全文926字）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-5FLjMrnZEHKJ7KBWRgizOQ">
-<h2>首次区分Tau单体与纤维化病理不同自噬通路，明确Tau纤维逃逸降解的双重屏障</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/5FLjMrnZEHKJ7KBWRgizOQ" target="_blank" rel="noopener">阅读原文</a></div>
-<p>典文献分享</p>
-<p>阿尔茨海默病脑内神经原纤维缠结由Tau纤维堆积形成，已知自噬可清除泛素化蛋白聚集体，AD病灶中Tau纤维同时结合p62泛素受体却无法被降解，这个相悖现象长期缺少完整分子解释。本文《Tau fibrils evade autophagy by excessive p62 coating and TAX1BP1 exclusion》（Tau纤维通过过量p62包裹与TAX1BP1排斥逃逸自噬）由Sascha Martens团队（奥地利维也纳马克斯佩鲁茨实验室、维也纳大学）发表于Science Advances（JCR Q1，IF 11.7），2024年6月见刊，通过体外重构体系结合AD患者脑组织来源Tau纤维，完整阐明病理Tau逃逸自噬的两步核心机制，填补Tau蛋白稳态失衡领域关键空白。</p>
-<p>分子伴侣调控单体Tau泛素化并启动有效自噬级联体外重构HSP70-CHIP泛素化体系，更换E2酶可调控Tau泛素链类型，UBCH5B快速生成K48泛素链，UEV1:UBCH13慢速富集K63链，质谱证实体外修饰位点和AD患者脑内Tau泛素化位点高度重合。只有泛素化Tau才能结合p62与NBR1，K63链诱导的蛋白凝聚体数量显著更高；去除泛素修饰酶或加入去泛素酶USP21，凝聚体完全消失，说明单体Tau的自噬分选完全依赖泛素修饰。p62需要PB1寡聚结构域与UBA泛素结合域协同发挥功能，NBR1可辅助增强凝聚体形成效率，组装完成后会稳定招募TAX1BP1，启动下游自噬体生成。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvsibKxRjYViaXG00BFQfxjicA0wUTzBqlysXmUFL5m0yFNvmjIbmLP3z3qtrbYV3AmdUb0icGGM1voN9FdLHqpEv2lWj4DWlria3dGc.webp" alt="首次区分Tau单体与纤维化病理不同自噬通路，明确Tau纤维逃逸降解的双重屏障 配图 1" loading="lazy" decoding="async"></figure>
-<p>图1（Figure 1）分子伴侣介导Tau泛素化成为选择性自噬底物图注：A-B验证两种E2介导Tau泛素化动力学差异；C质谱定量K48/K63泛素链丰度；D对比体外与AD患者脑组织Tau泛素化赖氨酸位点；E荧光成像验证泛素化Tau特异性结合p62、NBR1。</p>
-<p>AD患者Tau纤维可结合p62/NBR1但抵抗去泛素化从AD人脑 Sarkosyl不溶组分提取Tau纤维，电镜观察到典型成对螺旋丝，免疫印迹检测高磷酸化与泛素修饰信号；体外共孵育证实纤维能稳定招募p62与NBR1形成凝聚体，无Tau沉积的对照脑组织提取物几乎不产生凝聚颗粒。和单体Tau完全不同，高活性USP21无法清除纤维表面泛素修饰，靶向质谱定量7个泛素化赖氨酸位点，加USP21和失活突变组修饰肽段强度无明显下降，纤维致密空间结构会阻挡去泛素酶接触泛素位点，让p62与纤维的结合变为不可逆状态。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvaQI3lTibGPricd7iaXVic0LFBWHGJzickDqBcCtwv7zxV93jGe1icn14onstpgEQiaSynO4icqIegk2mSBpuSN7UeXkQ4ibLGYcwxDEcE.webp" alt="首次区分Tau单体与纤维化病理不同自噬通路，明确Tau纤维逃逸降解的双重屏障 配图 2" loading="lazy" decoding="async"></figure>
-<p>图3（Figure 3）体外重构AD脑组织Tau纤维与p62/NBR1凝聚反应图注：A免疫印迹鉴定AD与对照脑组织Tau、磷酸化Tau、泛素表达；B电镜观察纯化AD Tau原纤维；C-E荧光成像定量Tau纤维诱导p62-NBR1凝聚体形成，AD样本凝聚数量显著高于非AD对照。</p>
-<p>p62/NBR1饱和泛素位点阻断TAX1BP1招募，自噬通路中断正常单体泛素Tau形成的凝聚体超95%可结合TAX1BP1，而AD Tau纤维凝聚体仅不足20%共定位TAX1BP1。TAX1BP1依靠ZnF结构域识别泛素才能稳定结合凝聚体，p62、NBR1多拷贝UBA结构域对泛素亲和力更高，会完全占据纤维表面有限的泛素修饰位点，竞争排斥TAX1BP1。将p62、NBR1的UBA结构域敲除后，TAX1BP1才能重新结合Tau纤维；人脑AD组织免疫组化也验证神经原纤维缠结仅表达p62，几乎无TAX1BP1信号，证实体内自噬通路同步受阻。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtgBiaf86HKGQGyBgojXC6K6lkK3DU7YsU6iajgiadl8rSmq0WKZ9mQGFrE15nHDxs8s1OD0GeM6KCdlmnqibwQfvB8wSI4Xgpfgvc.webp" alt="首次区分Tau单体与纤维化病理不同自噬通路，明确Tau纤维逃逸降解的双重屏障 配图 3" loading="lazy" decoding="async"></figure>
-<p>图6（Figure 6）生理与病理Tau的自噬互作模型图注：上图单体泛素Tau：p62-NBR1聚合物结合泛素，TAX1BP1顺利招募启动自噬降解；下图病理Tau纤维：泛素位点被p62-NBR1完全封闭，TAX1BP1无法结合，纤维抵抗去泛素化持续堆积。</p>
-<p>该研究首次区分单体Tau与病理纤维化Tau在选择性自噬通路中的完全相反命运，明确Tau纤维逃逸降解的双重屏障：一是纤维致密构象造成泛素修饰无法被清除，形成稳定p62包裹层；二是泛素位点被p62、NBR1饱和，阻断TAX1BP1介导的自噬起始信号。这套机制解释了AD脑内p62阳性神经原纤维缠结持续累积的核心矛盾，同时为tau病治疗提供新思路，绕过p62直接靶向TAX1BP1锚定病理Tau纤维，有望恢复聚集体自噬清除效率，也为其他蛋白聚集类神经退行性疾病的自噬抵抗现象提供通用分子范式。</p>
-<p>Ferrari L, Bauer B, Qiu Y, et al. Tau fibrils evade autophagy by excessive p62 coating and TAX1BP1 exclusion. Science Advances, 2024, 10(24): eadm8449.https://doi.org/10.1126/sciadv.adm8449</p>
-<p>AD，tau（Tau蛋白），autophagy（自噬），p62，TAX1BP1，ubiquitination（泛素化），aggrephagy（聚集体自噬），neurofibrillary tangles（神经原纤维缠结）</p>
-<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
-<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
-<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
-</article>
-<article id="a-tKcA2r89-rz_6BW96g1YFg">
-<h2>外泌体介导tau寡聚体的类朊病毒式传播</h2>
-<div class="meta">2026-08-20 · <a href="https://mp.weixin.qq.com/s/tKcA2r89-rz_6BW96g1YFg" target="_blank" rel="noopener">阅读原文</a></div>
-<p>经典文献分享</p>
-<p>tau蛋白错误聚集是阿尔茨海默病等tau病核心病理事件，学界已证实tau寡聚体是早期毒性关键分子，能在神经元间扩散，但细胞间转运的载体通路长期存在争议，外泌体是否参与、如何调控tau种子传递是领域待厘清的核心问题。本篇The prion-like transmission of tau oligomers via exosomes（外泌体介导tau寡聚体的类朊病毒式传播）由Diana L. Castillo-Carranza（蒙特雷大学医学院）团队于2022年08月发表在Frontiers in Aging Neuroscience（JCR Q2，IF 4.8），系统梳理外泌体参与tau寡聚体产生、释放、摄取全流程，核心结论为外泌体是tau寡聚体实现类朊病毒播散的关键胞间转运载体，可作为tau病早期生物标志物与治疗靶点，为AD病理扩散机制及干预策略提供完整理论框架。</p>
-<p>tau寡聚体是tau病早期核心毒性致病分子</p>
-<p>过去研究普遍将神经原纤维缠结（NFTs）视作神经元损伤的元凶，近年体内外数据推翻这一认知。NFTs本身细胞毒性有限，而作为单体与纤维中间产物的可溶性tau寡聚体，才是触发突触、线粒体、细胞核功能损伤的毒性实体。AD、进行性核上性麻痹患者脑脊液、血清中能提前检出tau寡聚体，其丰度直接关联临床症状严重程度；小鼠脑内注射tau寡聚体可快速诱导认知衰退，靶向清除寡聚体的免疫治疗能逆转记忆损伤，进一步佐证寡聚体在病程早期的驱动地位。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvv8AkiaNZkFVq58TLlZju3thh4w9FFbcUQLaelMRQ08juNnzib17q1sIib7bWcKaXoCQ6zrXV0bMtjCqOW8EJwlCicTyj48rVAC8bY.webp" alt="外泌体介导tau寡聚体的类朊病毒式传播 配图 1" loading="lazy" decoding="async"></figure>
-<p>图1（Figure 1）tau寡聚体种子诱导聚集动力学示意图图注：预形成tau寡聚体作为种子可大幅缩短蛋白聚集迟滞期，分为种子诱导快速聚集、无种子缓慢滞后两个动力学曲线，直观体现tau寡聚体的类朊病毒成核扩增特性。</p>
-<p>tau寡聚体具备典型类朊病毒增殖与扩散特征</p>
-<p>错误折叠tau寡聚体和朊蛋白拥有一致致病逻辑：成熟寡聚体作为“种子”，结合正常单体tau，诱导其构象转变形成富含β折叠的新寡聚体，持续扩增病理蛋白。脑内注射微量tau寡聚体即可在小鼠全脑沿神经环路扩散病理沉积，扩散范围由神经元连接模式决定，而非细胞距离；细胞死亡释放的胞外tau寡聚体经巨胞饮进入邻近细胞，在胞内重启聚集循环，完整复刻朊蛋白跨细胞增殖模式。</p>
-<p>外泌体提供tau寡聚体生成与转运的微环境</p>
-<p>外泌体起源于多泡体（MVBs），30-200nm的囊泡结构能包裹tau单体、寡聚体、RNA结合蛋白与核酸，囊泡内部受限空间可加速tau寡聚化。神经元、胶质细胞均可分泌携带tau的外泌体，这类囊泡能穿透血脑屏障，在AD临床症状出现前就能在脑脊液中被检测。脑内颗粒空泡变性小体（GVBs）、应激颗粒内的TIA1、Musashi等RNA结合蛋白会和tau寡聚体共定位于早期外泌体，RNA与RNA结合蛋白进一步促进tau聚集，让外泌体成为tau毒性种子富集的天然载体。</p>
-<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtxvEZicPBMFicXsroDafiapj7SwuUaCpcia25YY7LDQ0ojb2aeyxyxBmZoJYzZ7wblqw3WTOHzveM0kIuRPJqItQQjFtMnBhcULTs.webp" alt="外泌体介导tau寡聚体的类朊病毒式传播 配图 2" loading="lazy" decoding="async"></figure>
-<p>图2（Figure 2）外泌体介导tau寡聚体跨细胞传播通路模型图注：受体细胞通过胞吞摄取含tau寡聚体的外泌体，经早期内体形成多泡体，多泡体与细胞膜融合释放囊泡；外泌体内包含tau种子、单体、RNA结合蛋白，入胞后释放tau寡聚体诱导内源tau错误折叠。</p>
-<p>外泌体完整介导tau寡聚体跨神经元传递全流程</p>
-<p>外泌体释放后结合靶细胞膜，通过胞吞进入神经元，囊泡内tau寡聚体可破坏内溶酶体膜屏障释放至胞质，随即作为种子诱导细胞自身正常tau蛋白发生寡聚化。动物实验证实，清除小胶质细胞或抑制外泌体合成，能直接阻断脑内tau病理扩散；慢性创伤性脑病患者血浆外泌体中tau载量显著升高，也证明体液中外泌体tau可反映脑内病理负荷。</p>
-<p>这篇综述整合体外细胞、动物模型、患者体液样本多维度证据，明确外泌体是tau寡聚体实现类朊病毒脑内播散的核心载体，填补tau跨细胞转运通路的理论空白。临床层面，外周体液中携带tau的神经元源性外泌体可开发为tau病早期无创生物标志物，提前预警认知损伤；治疗层面，抑制外泌体生成、阻断外泌体摄取、靶向清除外泌体tau寡聚体，三类策略均可作为tau病全新干预方向，为阿尔茨海默病等tau相关神经退行性疾病新药研发提供新思路。</p>
-<p>Jackson NA, Guerrero-Muñoz MJ, Castillo-Carranza DL. The prion-like transmission of tau oligomers via exosomes. Frontiers in Aging Neuroscience, 2022,14:974414.https://doi.org/10.3389/fnagi.2022.974414</p>
-<p>AD，tau oligomers（tau寡聚体），exosomes（外泌体），prion-like（类朊病毒），RNA binding proteins（RNA结合蛋白），tauopathies（tau蛋白病）</p>
 <p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
 <p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
 <p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
@@ -3864,6 +3481,440 @@ nav.months a:hover{border-color:var(--accent);color:var(--accent)}
 <p>该研究首次区分单体Tau与病理纤维化Tau在选择性自噬通路中的完全相反命运，明确Tau纤维逃逸降解的双重屏障：一是纤维致密构象造成泛素修饰无法被清除，形成稳定p62包裹层；二是泛素位点被p62、NBR1饱和，阻断TAX1BP1介导的自噬起始信号。这套机制解释了AD脑内p62阳性神经原纤维缠结持续累积的核心矛盾，同时为tau病治疗提供新思路，绕过p62直接靶向TAX1BP1锚定病理Tau纤维，有望恢复聚集体自噬清除效率，也为其他蛋白聚集类神经退行性疾病的自噬抵抗现象提供通用分子范式。</p>
 <p>Ferrari L, Bauer B, Qiu Y, et al. Tau fibrils evade autophagy by excessive p62 coating and TAX1BP1 exclusion. Science Advances, 2024, 10(24): eadm8449.https://doi.org/10.1126/sciadv.adm8449</p>
 <p>AD，tau（Tau蛋白），autophagy（自噬），p62，TAX1BP1，ubiquitination（泛素化），aggrephagy（聚集体自噬），neurofibrillary tangles（神经原纤维缠结）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-HCS_6fMWK5ZuuuTjJt_eiQ">
+<h2>Nature子刊：83万例单细胞测序，发现激活小胶质细胞的关键通路</h2>
+<div class="meta">2026-08-13 · <a href="https://mp.weixin.qq.com/s/HCS_6fMWK5ZuuuTjJt_eiQ" target="_blank" rel="noopener">阅读原文</a></div>
+<p>小胶质与血管周巨噬细胞是阿尔茨海默病免疫病理核心，但既往单细胞研究样本规模偏小，且新鲜活细胞、冷冻细胞核两套测序数据难以统一分型，缺少连接 AD 遗传风险与细胞吞噬功能的完整调控通路。本文Plasticity of Human Microglia and Brain Perivascular Macrophages in Aging and Alzheimer’s《人类小胶质与脑周巨噬细胞在衰老及阿尔茨海默病中的可塑性》由西奈山伊坎医学院Donghoon Lee、Panos Roussos团队发表于Nature Genetics（JCR Q1，IF 41.3），研究纳入 1607 例人脑样本，总计 832505 个髓系细胞完成单细胞测序，核心结论为 MITF 是 GPNMB 上游转录激活因子，形成 TREM2 依赖的保护性 AD 特征小胶质细胞，为 AD 生物标志物与免疫靶向药物开发提供直接分子依据。</p>
+<p>构建双队列统一人脑髓系细胞分类体系</p>
+<p>团队搭建两套独立人脑髓系单细胞队列：FreshMG队列取自137例新鲜尸检前额叶活细胞，PsychAD队列包含1470例冷冻脑组织细胞核样本，合计832505个细胞，覆盖0-108岁全生命周期与不同AD病理分级。两套数据集交叉验证后划分13种转录亚型，归为稳态、适应性、增殖、AD相关（ADAM）、体外激活、血管周巨噬细胞6大功能亚类，亚型间皮尔逊相关系数均值达0.77，分型稳定性可靠。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuCvRR1miaHskBS9BGDXMicwMAmIGT5UEXfeB8nEFia3XPfCGaftReMMrGdicwDXzVQZ6eVqkzAj0wNhZsVrEqVaN2arYtfQmQ32Hw.webp" alt="Nature子刊：83万例单细胞测序，发现激活小胶质细胞的关键通路 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1 人类髓系单细胞图谱总览整合新鲜细胞与冷冻细胞核两套测序队列，展示13种髓系亚型分群、标记基因、多模态验证结果，包含空间免疫荧光与原位转录组数据。</p>
+<p>GPNMB亚型随AD病理负荷特异性扩增</p>
+<p>衰老阶段仅稳态CECR2亚型减少、PICALM亚型增多，但AD病程中GPNMB（ADAM）亚型扩张幅度远高于其他细胞类群。因果中介分析显示，AD多基因风险评分通过β淀粉样斑块累积驱动GPNMB细胞占比上升，该亚型占遗传风险介导效应的60.5%，同时痴呆严重程度8.29%的变化由GPNMB细胞丰度调控，说明该细胞既是病理产物，也直接影响认知衰退。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuH8BDXe11syjiaO1YcdicFVr2GUQiaQWGiaY1xlPMmudicDPkGv6No4sh0TLjBicvYk712T31faH6rVJicO4jjXpkricRed8uRoGOwDdQ.webp" alt="Nature子刊：83万例单细胞测序，发现激活小胶质细胞的关键通路 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2 衰老与AD下髓系亚型组成变化Meta分析展示年龄、CERAD、Braak、痴呆四项指标下各亚型丰度改变，因果模型解析多基因风险、Aβ斑块、GPNMB、痴呆四者调控通路。</p>
+<p>MITF-GPNMB轴调控吞噬功能且依赖TREM2</p>
+<p>基因调控网络SCENIC分析锁定MIT为调控GPNMB的核心上游转录因子，HMC细胞CRISPR激活实验证实MITF过表达直接上调GPNMB mRNA，两类基因激活均提升小胶质对Aβ、髓鞘的吞噬能力，MITF抑制剂可完全逆转该效应。携带R47H/R62H致病TREM2突变的人脑样本、Trem2敲除小鼠、iPSC诱导小胶质中，GPNMB与MITF表达均显著下调，吞噬活性同步受损，证明这条保护性通路完全依赖TREM2信号。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuRdCicZ6ke2Xl4dlfbrwtNNmy3Go3j2hEkWQib4fpI6VCIsibDckr0JTdqKEhgia06wHwmCfGT95y0OZoWNicrsQWguic04fOemKTZQ.webp" alt="Nature子刊：83万例单细胞测序，发现激活小胶质细胞的关键通路 配图 3" loading="lazy" decoding="async"></figure>
+<p>图4 TREM2缺失对GPNMB与细胞互作的影响展示AD关键配体受体对APOE-TREM2变化，TREM2突变/敲除模型中GPNMB丰度、Aβ吞噬能力下降的定量结果。</p>
+<p>研究意义</p>
+<p>研究搭建目前规模最大、多技术交叉验证的人类全生命周期脑髓系细胞参考图谱，解决新鲜细胞与冷冻核测序数据分型不统一的领域痛点；明确GPNMB可作为AD病程脑脊液细胞标志物，同时阐明MITF-GPNMB-TREM2完整保护性调控轴，填补AD微胶质吞噬功能的转录调控空白，为靶向激活小胶质清除斑块的小分子药物、基因治疗提供明确分子靶点，也为多脑退行性疾病的免疫细胞遗传关联分析提供标准化分型工具。</p>
+<p>Lee D, Vicari JM, Porras C, et al. Plasticity of Human Microglia and Brain Perivascular Macrophages in Aging and Alzheimer’s Disease. Nature Genetics, 2026. https://doi.org/10.1101/2023.10.25.23297558</p>
+<p>AD，microglia（小胶质细胞），perivascular macrophages（血管周巨噬细胞），GPNMB，MITF，TREM2，single-cell RNA-seq（单细胞 RNA 测序），phagocytosis（吞噬作用）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-_d6Pm46nQe1XXlAUtzQLTA">
+<h2>柳叶刀：1990–2023欧洲痴呆疾病负担分析</h2>
+<div class="meta">2026-08-13 · <a href="https://mp.weixin.qq.com/s/_d6Pm46nQe1XXlAUtzQLTA" target="_blank" rel="noopener">阅读原文</a></div>
+<p>内容导读</p>
+<p>欧洲是全球老龄化程度最高的大洲，现有系统综述多局限单一区域、单一指标或陈旧数据，缺少覆盖1990至2023年、同时包含患病率、死亡、伤残调整生命年的统一评估，也未量化各类可干预危险因素对痴呆负担的贡献，无法适配当下阿尔茨海默病靶向新药落地、各国照护体系规划的现实需求。本文是Burden of Dementia in Europe, 1990–2023: a systematic analysis from the Global Burden of Disease Study 2023（1990–2023年欧洲痴呆疾病负担：2023全球疾病负担研究系统分析），通信作者Daniele Urso，依托意大利巴里大学、日内瓦大学等多国机构联合完成，刊发于The Lancet Regional Health - Europe（JCR Q1，IF 16.1）2026年9月，核心结论为欧洲标化痴呆患病率小幅下降，但人口老龄化推高病例总量，空气污染、高血糖、肥胖是最关键可调控风险，研究为欧洲各国痴呆防控与医疗资源分配提供标准化人群流行病学依据。</p>
+<p>正文</p>
+<p>病例总量大幅上涨，标化患病率轻微回落2023年欧盟27国痴呆患者达776万，WHO欧洲区域合计1228万，对比1990年两地病例涨幅分别接近90%、81%，但年龄标化患病率均下降1.7%。拆解数据变化来源后能看到，人口老龄化贡献了55.2%的欧盟痴呆DALY增长，人口增长贡献48.7%，人群本身患病风险的降低反而小幅抵消负担增幅。西欧病例数与标化患病率在欧洲分区域里最高，德国、意大利、希腊是欧盟内患病水平靠前的国家。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvt2UdcM9iaquU9DUXiavHiaj9036zhjehT9v7JDFk1Xozc8qpNTFUegZuVl6aPNCLopMn7yEgzlAZlxJXibSsk2ficKa39Cic4M6qzNk.webp" alt="柳叶刀：1990–2023欧洲痴呆疾病负担分析 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1（Figure 1）2023欧盟痴呆年龄标化患病率分布图图注：覆盖欧盟27国及瑞士、挪威、冰岛、英国，色块越深代表每10万人标化患病率越高，德国为全区域患病峰值区间，卢森堡、丹麦患病率最低。</p>
+<p>女性全年龄段痴呆患病风险显著高于男性40–64岁人群痴呆患病率不足1%，其中早发性痴呆（65岁前发病）在欧盟约有49.6万患者。65岁后患病概率随年龄陡峭上升，90–94岁女性患病率36.4%，同期男性仅29.0%，全区域女性标化患病率是男性的1.21倍，欧盟女性痴呆患者503万，男性仅273万，性别差异贯穿所有年龄分层。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvs3oM1uTEsplhHcHLkswUOmrIjM8TB7KX6YZgibWia2zk8KHUSZiclBNb48BuyeszGAHoNztpVWjlnuaIWJPSoHNg63dicCRMvjDHo.webp" alt="柳叶刀：1990–2023欧洲痴呆疾病负担分析 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2（Figure 2）2023欧盟分年龄性别痴呆患病率柱状图图注：5岁年龄分组统计，红色为女性、蓝色为男性，误差线代表95%不确定区间，95岁以上男女患病率差值仍持续扩大。</p>
+<p>痴呆致死排名持续前移，可调控风险覆盖四成疾病负担1990年痴呆仅为欧盟第八大死亡原因，2023年升至第三位，全欧盟痴呆相关死亡34.3万。41%的欧盟痴呆伤残调整生命年可通过干预可控危险因素消除，室外颗粒物空气污染贡献19.6%的可预防负担，其次是高空腹血糖、高BMI，固体燃料室内污染影响最弱。高社会发展指数国家痴呆标化DALY更高，并非患病风险更高，而是诊断覆盖、老年生存期更长带来的统计差异。</p>
+<p>研究意义</p>
+<p>该研究统一了欧洲跨国家、跨33年的痴呆流行病学测算标准，弥补既往研究只统计患病率、缺失死亡与伤残负担的短板，明确人口老龄化是病例激增核心推手，打破大众“痴呆患病风险整体走高”的认知偏差；量化空气污染、代谢疾病等公共卫生干预靶点，为欧盟各国制定空气治理、慢病筛查政策提供人群层面数据支撑；同时提示经济欠发达欧洲区域存在大量漏诊人群，需要完善基层认知障碍筛查体系，也为新型阿尔茨海默病抗体药物的人群适配、诊疗资源规划提供分年龄、分性别、分区域的精准基线数据。</p>
+<p>Daniele Urso, Emma Nichols, Stefano Giannoni-Luza, et al. Burden of Dementia in Europe, 1990–2023: a systematic analysis from the Global Burden of Disease Study 2023[J]. The Lancet Regional Health - Europe, 2026, 68:101796.https://doi.org/10.1016/j.lanepe.2026.101796</p>
+<p>AD，dementia（痴呆），prevalence（患病率），DALYs（伤残调整生命年），modifiable risk factors（可调控危险因素），air pollution（空气污染）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-KPyzszydLgM0_d0J2akJPg">
+<h2>Nura Bio NB-4746为口服脑穿透SARM1抑制剂，启动ALS全球1b/2a期临床</h2>
+<div class="meta">2026-08-13 · <a href="https://mp.weixin.qq.com/s/KPyzszydLgM0_d0J2akJPg" target="_blank" rel="noopener">阅读原文</a></div>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvGrl2ytr6wwWJKDyWuhzfhpBXHNVy0oUPQBOFfpzDPGVMqiaoczjGpoZts4xc6oAsxGcGjsibnMozhON68vpMIVmdIEoMfWYvPw.webp" alt="Nura Bio NB-4746为口服脑穿透SARM1抑制剂，启动ALS全球1b/2a期临床 配图 1" loading="lazy" decoding="async"></figure>
+<p>一、企业基础信息</p>
+<p>Nura Bio, Inc.（官网：https://nurabio.com），美国南旧金山临床阶段生物医药企业。聚焦轴突变性机制，开发神经保护小分子创新疗法，阿尔茨海默病相关研究信息收录于AlzForum。公司管线围绕SARM1靶点布局，多项临床试验以NuraBio作为申办方登记于ClinicalTrials.gov。</p>
+<p>二、研发整体布局</p>
+<p>SARM1是神经元内NAD水解酶，为轴突变性核心驱动因子，轴突损伤是AD、ALS、周围神经病等多种神经退行疾病早期特征。核心管线NB-4746：第一代口服、可穿透血脑屏障可逆正构SARM1抑制剂。临床前模型证实能够阻断SARM1介导轴突变性，实现神经保护，理论适用阿尔茨海默病、肌萎缩侧索硬化（ALS）、化疗相关周围神经病变。临床推进路径：</p>
+<p>健康志愿者I期试验已完成，确认安全性、脑脊液脑部暴露达标；</p>
+<p>NB-4746全球ALS 1b/2a期临床试验NCT07369076正在开展；</p>
+<p>阿尔茨海默病属于临床前拓展适应症，暂未启动患者临床试验。</p>
+<p>后备管线NB-9402为第二代共价变构SARM1抑制剂，同步推进I期临床。</p>
+<p>融资信息：2026年6月完成7380万美元B轮融资，由The Column Group领投；企业累计融资规模超1.4亿美元。资金用于推进NB-4746全球ALS临床、拓展AD等适应症转化研究。</p>
+<p>三、核心管线NB-4746详细介绍</p>
+<p>NB-4746作用机制区别于Aβ、tau清除类药物，立足于上游轴突保护，延缓神经元损伤退变。AD动物模型数据显示，药物可降低轴突损伤标志物神经丝轻链（NfL）水平，改善神经元功能。当前临床试验聚焦ALS患者人群，公司规划后续探索前驱、轻度阿尔茨海默病人群开发方案。ALS全球1b/2a试验主要终点为安全性耐受性，次要终点评估生物标志物变化与运动功能改善情况。</p>
+<p>四、最新项目动态</p>
+<p>临床开发层面，NB-4746 ALS全球1b/2a期试验持续招募；NB-9402启动首次人体Ia期研究。产业端依托B轮资金持续开展AD适应症转化研究。学术端持续在AAIC、神经疾病国际大会公布SARM1靶点轴突变性机制、临床前神经保护数据。</p>
+<p>五、管线发展关键时间线</p>
+<p>时间节点</p>
+<p>研发进展</p>
+<p>资本与商务动作</p>
+<p>团队调整</p>
+<p>2018年</p>
+<p>Nura Bio正式成立，布局SARM1靶点小分子药物研发</p>
+<p>The Column Group早期孵化投资</p>
+<p>组建神经退行药物研发专班</p>
+<p>2023年8月</p>
+<p>启动NB-4746健康志愿者I期临床试验</p>
+<p>持续推进早期管线CMC开发</p>
+<p>扩充临床法规团队</p>
+<p>2024年9月</p>
+<p>完成A轮追加融资，累计融资突破1.4亿美元</p>
+<p>启动NB-4746 ALS全球1b/2a临床方案设计</p>
+<p>完善生物标志物检测体系</p>
+<p>2026年6月</p>
+<p>完成7380万美元B轮融资；NB-4746 ALS患者临床试验完成首例给药</p>
+<p>同步开展阿尔茨海默病适应症临床前评估</p>
+<p>规划AD临床开发路径</p>
+<p>六、综合评述</p>
+<p>NB-4746是SARM1靶点赛道推进进度靠前的口服脑渗透性抑制剂，轴突保护机制开辟神经退行疾病全新治疗方向。当前临床重心聚焦ALS，阿尔茨海默病仍处于拓展研究阶段。SARM1靶点尚未有药物成功上市，NB-4746临床试验数据将验证轴突保护策略在神经退行领域的转化潜力。</p>
+<p>参考文献</p>
+<p>Nura Bio官方网站：https://nurabio.comNura Bio完成7380万美元B轮融资官方新闻：https://nurabio.com/news/nura-bio-completes-73-8m-series-b-financing-and-advances-pipeline-of-sarm1-inhibitors/NB-4746 ALS全球1b/2a临床试验登记NCT07369076：https://clinicaltrials.gov/study/NCT07369076Nura Bio NB-4746启动I期临床试验公告：https://nurabio.com/news/nura-bio-initiates-phase-i-clinical-trial-for-its-oral-brain-penetrant-sarm1-inhibitor-nb-4746/SARM1介导轴突变性与阿尔茨海默病机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-024-01781-y</p>
+<p>关键词：Nura Bio, Inc.，NB-4746，SARM1抑制剂，轴突变性，阿尔茨海默病AD，ALS，7380万美元B轮融资keyword：Nura Bio, Inc., NB-4746, SARM1 inhibitor, axon degeneration, Alzheimer’s disease, ALS, $73.8M Series B financing</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-UibPGs-PT1iOKF1EIuSLsw">
+<h2>Neurona NRTX-1001同种异体神经细胞疗法推进癫痫临床，UCB以11.5亿美元完成收购</h2>
+<div class="meta">2026-08-13 · <a href="https://mp.weixin.qq.com/s/UibPGs-PT1iOKF1EIuSLsw" target="_blank" rel="noopener">阅读原文</a></div>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvv6nwy6icHic69qTfiaHbF5dHHADT3SMCuA88aURrVx6SgfZeDHIsHJXyrWOeDlbPv8wklsCQqlcNVKocmg4FuJa0KC4EyQZDicbLw.webp" alt="Neurona NRTX-1001同种异体神经细胞疗法推进癫痫临床，UCB以11.5亿美元完成收购 配图 1" loading="lazy" decoding="async"></figure>
+<p>一、企业基础信息</p>
+<p>Neurona Therapeutics（总部美国旧金山，官网：https://www.neuronatherapeutics.com），临床阶段再生细胞疗法企业。2026年4月优时比UCB宣布收购方案，2026年6月完成交易交割。阿尔茨海默病相关研究信息收录于AlzForum，癫痫相关临床试验以NeuronaTherapeutics作为申办方登记于ClinicalTrials.gov。企业依托多能干细胞技术开发可修复失衡神经环路的抑制性中间神经元疗法。</p>
+<p>二、研发整体布局</p>
+<p>核心管线NRTX-1001为同种异体再生GABA能抑制性中间神经元细胞疗法，通过立体定向脑内单次微创给药，移植细胞可释放γ-氨基丁酸，重建平衡受损神经环路。开发规划：</p>
+<p>主线适应症：耐药内侧颞叶癫痫，当前开展I/II期临床试验（NCT05135091、NCT06422923）；已获得FDA再生医学先进疗法RMAT、EMA PRIME资质；</p>
+<p>拓展方向：阿尔茨海默病。临床前研究显示AD患者颞叶存在亚临床异常电活动，推测神经元环路失衡加速病程。NRTX-1001正在开展临床前探索，评估调控颞叶神经环路、延缓认知衰退的潜力，暂未启动人体临床试验。</p>
+<p>并购交易：UCB收购交易总潜在金额最高11.5亿美元，包含6.5亿美元首付款，叠加最高5亿美元开发里程碑款项；收购完成后UCB全盘接管NRTX-1001全球开发权益。</p>
+<p>三、核心管线NRTX-1001详细介绍</p>
+<p>NRTX-1001源自人多能干细胞定向分化获得MGE型GABA中间神经元。癫痫临床前模型证实细胞可长期原位存活、整合宿主环路，持续抑制异常放电。I/II期癫痫临床试验初步数据显示多数患者发作频次显著下降。AD方向机制逻辑：阿尔茨海默病海马、颞叶神经元环路过度兴奋会加速tau病理扩散、神经元丢失；NRTX-1001理论上能够重塑颞叶神经抑制平衡，降低病理性异常放电，实现神经环路修复。UCB后续将评估是否推进该适应症临床转化。</p>
+<p>四、最新项目动态</p>
+<p>临床开发层面，NRTX-1001癫痫I/II期试验持续推进；UCB启动III期关键临床EPIC试验筹备工作；阿尔茨海默病相关临床前研究持续开展。产业端UCB依托本次收购正式布局中枢再生细胞疗法赛道。学术端持续在癫痫、老年神经疾病国际会议公布环路修复机制研究成果。</p>
+<p>五、管线发展关键时间线</p>
+<p>时间节点</p>
+<p>研发进展</p>
+<p>资本与商务动作</p>
+<p>团队调整</p>
+<p>2019–2024年</p>
+<p>NRTX-1001完成全套临床前评价；启动癫痫I/II期临床试验；同步开展AD方向机制探索</p>
+<p>持续完成多轮股权融资</p>
+<p>组建干细胞工艺、神经临床开发团队</p>
+<p>2026年4月17日</p>
+<p>UCB公布收购Neurona Therapeutics协议，交易总额最高11.5亿美元，首付款6.5亿美元</p>
+<p>启动反垄断审查流程</p>
+<p>管线开发运营保持独立推进</p>
+<p>2026年6月2日</p>
+<p>并购交易正式完成交割，UCB取得NRTX-1001全部全球权益</p>
+<p>UCB统筹癫痫全球临床开发规划</p>
+<p>AD拓展研究纳入UCB神经管线评估清单</p>
+<p>2026年</p>
+<p>NRTX-1001癫痫III期EPIC试验计划启动；持续推进阿尔茨海默病临床前研究</p>
+<p>研判AD适应症全球开发推进路径</p>
+<p>完善细胞制备商业化生产体系</p>
+<p>六、综合评述</p>
+<p>NRTX-1001是全球进展靠前的颅内移植GABA神经元再生细胞疗法，UCB高额并购凸显神经再生疗法赛道价值。管线现阶段重心聚焦难治性癫痫，阿尔茨海默病属于潜力拓展方向，依托神经环路修复全新机制，区别于传统Aβ、tau靶向疗法。后续UCB是否启动AD临床研究，将取决于癫痫适应症临床关键数据与阿尔茨海默病临床前研究结果。</p>
+<p>参考文献</p>
+<p>UCB收购官方公告：https://www.ucb-usa.com/stories-media/UCB-U-S-News/detail/article/ucb-acquire-neurona-therapeutics-advancing-its-innovativeNeurona管线官方页面：https://www.neuronatherapeutics.com/pipeline/NRTX-1001癫痫临床试验NCT06422923：https://clinicaltrials.gov/study/NCT06422923阿尔茨海默病神经环路异常机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-024-01803-y</p>
+<p>关键词：Neurona Therapeutics，NRTX-1001，同种异体神经细胞疗法，GABA中间神经元，阿尔茨海默病AD，UCB收购，11.5亿美元并购交易keyword：Neurona Therapeutics, NRTX-1001, allogeneic neuronal cell therapy, GABA interneuron, Alzheimer’s disease, UCB acquisition, $1.15B transaction</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-_62TAhsqm0X9toLQB-bI9w">
+<h2>Ciatrix研发Fluere™医疗器械，依托淋巴系统机制探索阿尔茨海默病干预方案</h2>
+<div class="meta">2026-08-13 · <a href="https://mp.weixin.qq.com/s/_62TAhsqm0X9toLQB-bI9w" target="_blank" rel="noopener">阅读原文</a></div>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvBeOsB8fftbibZQDeibDT7D1PUs9cEbPNB2BXQBRI4aGRTzqmtpq5n1SKAOrMQM6THvouicWtNnWich1MEtnBsQjp65rlJZ5aw7sc.webp" alt="Ciatrix研发Fluere™医疗器械，依托淋巴系统机制探索阿尔茨海默病干预方案 配图 1" loading="lazy" decoding="async"></figure>
+<p>一、企业基础信息</p>
+<p>CIATRIX, INC.（官网：https://www.ciatrix.com），美国明尼苏达州明尼阿波利斯神经科技企业。阿尔茨海默病相关临床试验以CIATRIX作为申办方登记于ClinicalTrials.gov。企业不开发小分子、抗体类药物，聚焦脑类淋巴清除系统（glymphaticsystem），研发数字化神经康复医疗器械。</p>
+<p>二、研发整体布局</p>
+<p>核心在研项目REGLYDE，依托自研Fluere™计算机控制诊疗设备开展研究。核心机制：同步引导脊柱舒缓运动与节律呼吸，增强脑脊液循环，促进脑内Aβ、tau等毒性蛋白清除。临床规划：</p>
+<p>REGLYDE可行性II期临床试验NCT06989242，捷克、斯洛伐克多家中心开展，计划入组60例阿尔茨海默病患者；</p>
+<p>后续规划开展III期确证临床试验，纳入240例受试者；</p>
+<p>管线同步布局帕金森病、轻度认知障碍等神经退行疾病探索研究。</p>
+<p>三、核心项目REGLYDE详细介绍</p>
+<p>Fluere™属于创新研究型医疗器械，并非获批药物。治疗模式为无创运动康复干预，和阿尔茨海默病主流靶向药物研发路线存在显著差异。临床试验核心评估方向：脑脊液动力学变化、血浆神经退行标志物波动、认知功能变化。研究设计以安全性、可行性作为主要终点，同步开展生物标志物、影像学探索分析。</p>
+<p>四、最新项目动态</p>
+<p>临床开发层面，REGLYDE II期临床试验持续推进中欧临床中心受试者招募；企业持续优化Fluere™设备操作方案。产业端推进欧盟、美国医疗器械监管路径规划。学术端持续在国际痴呆会议发布类淋巴系统流体动力学相关研究成果。</p>
+<p>五、管线发展关键时间线</p>
+<p>时间节点</p>
+<p>研发进展</p>
+<p>资本与商务动作</p>
+<p>团队调整</p>
+<p>2020–2024年</p>
+<p>完成Fluere™工程原型研发；开展脑脊液循环机制基础研究</p>
+<p>推进欧洲临床合作网络搭建</p>
+<p>组建神经工程、临床科研团队</p>
+<p>2025年3月</p>
+<p>正式公布REGLYDE阿尔茨海默病临床试验计划</p>
+<p>启动中欧临床试验中心伦理申报</p>
+<p>扩充医疗器械临床运营人员</p>
+<p>2025年6月</p>
+<p>REGLYDE试验NCT06989242完成CTG临床试验注册</p>
+<p>持续推进科研资金筹措工作</p>
+<p>完善脑脊液、血浆生物标志物配套检测方案</p>
+<p>2026年</p>
+<p>持续推进II期患者入组；同步筹备III期临床试验方案设计</p>
+<p>研判欧洲医疗器械上市路径规划</p>
+<p>拓展运动神经康复相关研究方向</p>
+<p>六、综合评述</p>
+<p>Ciatrix走出阿尔茨海默病药物研发赛道，采用物理干预手段激活脑类淋巴清除通路。REGLYDE为全球较早开展的脊柱运动脑脊液调控AD临床研究。目前尚无同类康复器械获批用于阿尔茨海默病疾病修饰治疗，中欧多中心II期试验数据将评估该物理干预方案的临床应用潜力。</p>
+<p>参考文献</p>
+<p>CIATRIX官方网站：https://www.ciatrix.comREGLYDE临床试验登记NCT06989242：https://clinicaltrials.gov/study/NCT06989242Ciatrix REGLYDE临床试验官宣新闻：https://www.ciatrix.com/post/ciatrix-announces-the-reglyde-clinical-trial脑类淋巴系统清除机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-023-01324-y</p>
+<p>关键词：CIATRIX, INC.，Fluere™，REGLYDE，类淋巴系统，阿尔茨海默病AD，脑脊液循环，医疗器械临床试验keyword：CIATRIX, INC., Fluere™, REGLYDE, glymphatic system, Alzheimer’s disease, cerebrospinal fluid circulation, medical device clinical trial</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-UF-LpzVGki-YlgJ94mfbRA">
+<h2>Quanterix Q2财报：阿尔茨海默病血检获保险覆盖，整体营收不及预期</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/UF-LpzVGki-YlgJ94mfbRA" target="_blank" rel="noopener">阅读原文</a></div>
+<p>发布时间：2026年08月11日消息来源：Quanterix官方财报公告</p>
+<p>美国 biomarker企业Quanterix发布2026年第二季度财报，阿尔茨海默病（AD）血液检测LucentAD Complete实现保险报销的商业化里程碑，但公司整体营收不及前期指引，下调全年业绩预期，现金流盈亏平衡时间延后至2027年。本季度公司实现总营收3290万美元，同比增长34%，较此前指引低约300万美元，缺口约9%。</p>
+<p>Quanterix依托Simoa®（单分子阵列）超敏蛋白检测平台，可在外周血中精准检出磷酸化tau蛋白217（pTau217）等AD核心病理标志物，LucentAD Complete为其多标志物AD血液检测产品，可同步评估淀粉样蛋白、tau蛋白、神经损伤与神经炎症多重病理改变，相较PET‑CT、脑脊液穿刺，具备无创、易推广的优势。此前该产品已获得商业保险Anthem的报销覆盖，是美国首批实现商业保险支付的AD血液检测产品，FDA注册申报目标为2026年末。</p>
+<p>财报显示，本季度营收增长主要来自收购Akoya Biosciences带来的业务并表，剔除并购影响后模拟口径营收同比下滑23%，科研工具板块受学术、政府端需求疲软拖累出现下滑，公司已启动销售团队组织重构，转向解决方案式销售模式，希望拉动Simoa核心业务回暖。截至二季度末，公司现金及有价证券余额9690万美元，完成Akoya业务整合，实现年度8500万美元成本节约，非GAAP毛利率提升至47.9%。</p>
+<p>AD血检业务成为公司重要增长抓手，AAIC 2026公布的临床数据进一步证实LucentAD Complete的诊断效能，多标志物联合方案可降低临床诊断不确定性。但当前保险报销落地尚未快速转化为财报收入，短期仍受商业化落地节奏制约。管理层表示将强化商业化执行，重点推进AD检测产品的临床落地，同时管控现金消耗，等待下游市场回暖。</p>
+<p>补充信息：公司将2026全年营收指引下调至1.42‑1.48亿美元，原指引区间为1.69‑1.74亿美元；调整后预计2027年实现现金流盈亏平衡。</p>
+<p>关键词：Quanterix，Simoa，LucentAD Complete，磷酸化tau蛋白217（pTau217），阿尔茨海默病血液检测keyword：Quanterix，Simoa，LucentAD Complete，pTau217，Alzheimer’s disease blood‑based biomarker test</p>
+<p>Quanterix Releases Financial Results for the Second Quarter of 2026.https://www.quanterix.com/news-media-center/press-releases/quanterix-releases-financial-results-for-the-second-quarter-of-2026/Anthem Blue Cross and Blue Shield Establishes Commercial Coverage for LucentAD® Complete.https://www.quanterix.com/news-media-center/press-releases/anthem-blue-cross-and-blue-shield-establishes-commercial-coverage-for-lucentad-complete-quanterix-to-present-new-data-highlighting-multi-analyte-advantages/</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-d60yYXa0A-wTPHbZbIe1ZQ">
+<h2>仑卡奈单抗治疗下血浆p-tau217应答异质性与认知轨迹关联</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/d60yYXa0A-wTPHbZbIe1ZQ" target="_blank" rel="noopener">阅读原文</a></div>
+<p>抗Aβ单抗lecanemab已经改变早期阿尔茨海默病（AD）治疗模式，但不同患者治疗后疗效差异极大，临床缺少能早期预判获益的动态生物标志物；血浆p-tau217是公认AD病理标志物，但其纵向变化规律、个体应答差异以及和远期认知衰退的关联，仍缺少真实世界队列证据。2026年6月发表于Alzheimer's Dementia（JCR Q1，IF 12.8）的Heterogeneity in plasma p‐tau217 response and its association with cognitive trajectories under lecanemab treatment（Lecanemab治疗下血浆p-tau217应答异质性及其与认知轨迹的关联），由Sung Hoon Kang团队（韩国高丽大学九老医院神经内科）完成，依托153例韩国早期AD真实队列证实血浆p-tau217可作为药效学生物标志物，高血压是削弱标志物应答的独立基线因素，早期p-tau217降幅更大的患者认知衰退速度显著更慢，为精准分层治疗提供血液检测依据。</p>
+<p>p-tau217用药后3个月即下降，3-6个月降幅最大研究纳入153例启动lecanemab（10mg/kg每2周静滴）的早期AD患者，分别在基线、3、6、12个月采血检测血浆p-tau217。整体人群3个月标志物水平已显著低于基线，6个月下降幅度达到峰值，12个月仅小幅继续降低后进入平台期。这个变化规律贴合药物作用逻辑：lecanemab先清除脑内Aβ，间接下调tau病理，而tau沉积本身进展缓慢，所以6个月后p-tau217不再大幅回落。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvcG2lorclQPmglOjkCibWTy9qFjyUtdGwCYBdF3oiaDKAMibhgWzRlH0p4ZzM70FwgzYQ3a6en8NYGSibbSgMiaVFJzGCEtJDJT1ic4.webp" alt="仑卡奈单抗治疗下血浆p-tau217应答异质性与认知轨迹关联 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1（Figure 1）lecanemab治疗后血浆p-tau217纵向变化图注：灰色细线代表每一位患者的个体标志物变化轨迹，黑色实线搭配灰色阴影为队列均值与95%置信区间；*代表p&lt;0.05，**代表p&lt;0.001，3个月就出现统计学显著下降，3-6个月是标志物降幅最突出的阶段。</p>
+<p>患者分为两类应答亚组，降幅差异显著对有基线、3、6个月完整血样的81例患者做k-means聚类，直接分出两类人群：大幅下降组全程持续压低p-tau217，小幅下降组3个月甚至短暂升高，6个月仅轻微回落。两组基线p-tau217基础浓度没有区别，说明初始tau水平不能预判后续应答强弱。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvTA1piccBbBiatMPngkOL19WdgVRWYygxywVUZHLKqT40oB7uT099tdVPMibF2KjfO9uvBz4JrjqQV4m59jZwibULahf2KsFt83E8.webp" alt="仑卡奈单抗治疗下血浆p-tau217应答异质性与认知轨迹关联 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2（Figure 2）p-tau217两类应答轨迹分层图注：左侧大幅下降组p-tau217随治疗持续走低，右侧小幅下降组3个月出现一过性标志物上升，两组人群个体变化轨迹分离特征清晰。</p>
+<p>高血压独立降低p-tau217下降幅度多因素回归校正年龄、认知、淀粉样负荷、APOE基因型等变量后，合并高血压的患者进入大幅下降组的概率降低91%，同时p-tau217下降斜率明显更平缓。机制上高血压损伤血脑屏障、类淋巴系统清除功能，Aβ与tau的脑间质清除受阻，直接削弱lecanemab下游对tau标志物的调控效果。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuWvJEqBMReKtPgaia09gl1pyHXSWewTH6q6pic5oOW5VmCCT3G893XNWQdiblia6o8vdKKclLVdFM261CTTfWHV90OS04qSIUCN2c.webp" alt="仑卡奈单抗治疗下血浆p-tau217应答异质性与认知轨迹关联 配图 3" loading="lazy" decoding="async"></figure>
+<p>图3（Figure 3）基线因素与p-tau217大幅下降组归属的森林图图注：左侧多变量分析可见高血压OR值远小于1，是唯一独立负向预测因素；MMSE、淀粉样负荷仅单变量关联显著，校正混杂变量后不再具备统计学意义。</p>
+<p>p-tau217下降幅度直接对应认知衰退速度随访12个月认知评分显示，大幅下降组MMSE基本维持稳定，CDR-SB评分（痴呆严重度）上升速度仅为小幅下降组的一半。即便纳入基线认知、淀粉样PET负荷、初始p-tau217等变量构建预测模型，新增p-tau217轨迹分组仍能显著提升模型拟合度，证明早期标志物降幅能提供基线指标之外的增量预后信息。</p>
+<p>研究意义</p>
+<p>该研究填补亚裔真实世界lecanemab生物标志物数据空白，明确3-6个月血浆p-tau217检测可作为早期药效评判手段，临床能通过采血快速区分潜在获益人群；高血压作为可干预血管危险因素，提示启动抗Aβ治疗前优先管控血压，可能改善药物生物学应答；血液标志物分层思路也为AD个体化给药、临床试验受试者分层提供低成本、易推广的检测方案。</p>
+<p>Kang SH, Park YJ, Lee S, et al. Heterogeneity in plasma p‐tau217 response and its association with cognitive trajectories under lecanemab treatment. Alzheimer's Dement. 2026;22:e71705.https://doi.org/10.1002/alz.71705</p>
+<p>AD，lecanemab（莱卡奈单抗），plasma p-tau217（血浆磷酸化tau217），hypertension（高血压），CDR-SB（临床痴呆评定量表总分），biomarker（生物标志物），cognitive trajectory（认知轨迹）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-PphB3-MZ7CWDl_LnRD4aZQ">
+<h2>国泰海通证券研报：阿尔茨海默病迈入疾病修饰治疗时代，本土创新药企管线竞争力凸显</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/PphB3-MZ7CWDl_LnRD4aZQ" target="_blank" rel="noopener">阅读原文</a></div>
+<p>发布时间：2026年08月10日</p>
+<p>消息来源：智通财经APP、新浪财经</p>
+<p>原文链接：https://cj.sina.cn/article/norm_detail?finpagefr=ttmp&amp;url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-08-10%2Fdoc-inimuzxt4968596</p>
+<p>导语</p>
+<p>2026年8月10日，国泰海通证券发布行业研报，指出国内阿尔茨海默病（AD）患病群体持续扩容，神经退行性药物市场增速领跑全球；行业正式告别传统对症治疗，抗Aβ单抗开启疾病修饰治疗（DMT）新阶段，口服小分子、透脑递送新技术加速迭代，国内创新药企多条差异化管线具备产业竞争优势。</p>
+<p>背景介绍</p>
+<p>阿尔茨海默病是高发神经退行性疾病，传统多奈哌齐等药物仅缓解认知衰退症状，无法干预疾病根源；疾病修饰治疗（DMT）通过清除脑部致病病理蛋白延缓病程，是当前全球研发核心方向。β淀粉样蛋白（Aβ）为AD核心致病靶点，现有静脉单抗存在输注不便、淀粉样蛋白相关影像学异常（ARIA）、价格高昂等短板，口服制剂、透脑双抗成为产业迭代主流方向。</p>
+<p>一、国内AD患病与市场规模高速扩容</p>
+<p>研报测算，国内AD患者由2020年1250万增长至2025年1510万，预计2030年、2035年分别达1800万、2150万，患者增长速度高于全球平均水平。国内神经退行性疾病药物市场2025年规模约26亿美元，预计2030年攀升至55亿美元，复合年增速16.0%，大幅高于全球**8.1%**的增速，长期市场成长空间充足。</p>
+<p>二、治疗范式切换：从对症缓解到源头干预</p>
+<p>传统对症药物增长见顶：多奈哌齐类产品仅改善表象，市场进入存量竞争；仑卡奈单抗、多奈单抗等抗Aβ单抗陆续落地，实现从根源清除脑部Aβ斑块，标志AD治疗正式进入DMT时代。</p>
+<p>口服小分子补齐单抗短板：静脉给药依从性差、ARIA风险限制单抗放量，口服Aβ聚集抑制剂ALZ-801在轻度认知障碍（MCI）人群中验证脑保护疗效，便捷给药模式具备普及潜力。</p>
+<p>透脑技术突破递送瓶颈：TfR/ATV受体转运、聚焦超声等技术可将脑内药物浓度提升5-8倍，同时大幅降低ARIA病变风险，是下一代抗体药物核心升级路径。</p>
+<p>三、本土创新药企管线差异化布局凸显竞争力</p>
+<p>国内多家企业完成差异化赛道卡位，核心管线进展清晰：</p>
+<p>康诺亚CM383：半衰期优于海外已上市抗Aβ单抗；</p>
+<p>和铂医药：布局NEU2005双抗、NEU3001抗体药物偶联物（AOC）；</p>
+<p>康方生物AK152：国内首款Aβ/血脑屏障（BBB）双抗，已进入I期临床；</p>
+<p>新华制药OAB-14：全新机制口服RXR激动剂，2a期临床完成全部受试者入组。</p>
+<p>关键词：阿尔茨海默病（AD）、疾病修饰治疗（DMT）、Aβ单抗、透脑双抗、国内创新药、神经退行性疾病市场</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-U6iDw99MCrx8CUYFjNP1RA">
+<h2>Circulation：解决卒中试验认知评估缺失数据的标准化方案</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/U6iDw99MCrx8CUYFjNP1RA" target="_blank" rel="noopener">阅读原文</a></div>
+<p>卒中、心衰、心脏术后普遍伴随认知衰退，但当前心血管临床试验仅依赖量表测评认知，存在工具不统一、跨文化偏倚、重度受损患者无法完成测试、数据非随机缺失等硬伤，大量高危人群的认知损害被直接排除统计，还难以给临床、监管方提供可落地的疗效判定标准。本文为Major Adverse Cognitive Events (MACE-Cog)（主要不良认知事件），通信作者Richard H. Swartz（多伦多Sunnybrook健康科学中心）、Aravind Ganesh，发表于Circulation（JCR Q1，IF 41.3）2026年7月，核心结论是建立一套不单纯依赖纸笔测试、整合多维度证据的复合认知终点，大幅减少失访偏倚，适配各类心血管临床试验，填补血管性认知损伤结局标准化空白。</p>
+<p>现有认知测评存在多重结构性缺陷目前卒中、心脏介入试验多用MoCA、MMSE等短筛查量表或NINDS-CSN成套神经心理测查，60分钟完整版量表随访可行性极低，5分钟简化版存在明显天花板、地板效应。量表缺少多语言标准化版本，教育、文化差异会扭曲得分；更关键的是失语、重度淡漠、意识障碍患者根本无法完成测评，这部分人群恰好是认知损害最重的群体，直接造成幸存者偏倚，牛津血管研究数据显示仅门诊量表随访会低估近一半痴呆发病。就算量表完成，量表分值对应的临床获益边界（MCID）在心血管人群中缺乏统一界定，药企、监管机构很难仅凭分数调整诊疗方案。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtgh8icgr9pDMlCzqeWhqOWicibhvQs7pqCWWwnyBKWWniaIIUbCZpvFq6UaEpKhu4NbGAxKAxFhrh3peIQG2CiaBT2uSnAOJWwRkiaA.webp" alt="Circulation：解决卒中试验认知评估缺失数据的标准化方案 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1 神经认知损伤完整疾病谱系图注：划分正常认知、轻度神经认知障碍（MCI）、重度神经认知障碍（痴呆）三阶段，同时标注各阶段功能、认知特征与对应的评估判定标准，IADL为工具性日常生活能力、ADL为基础日常生活能力。</p>
+<p>MACE-Cog包含六类可采集的认知不良事件这套复合终点不强制全部收集，可根据试验资源灵活取舍，任一指标阳性即判定发生MACE-Cog。包含标准化量表认知受损、认知行为因素导致测评无法完成、患者/照料者主诉认知下降、工具性日常活动能力受损、新发痴呆临床诊断、认知相关养老机构入院六大模块。其中测评未完成需区分诱因，失语、激越、重度淡漠等认知相关原因计入终点，听力障碍、患者单纯拒绝、肢体偏瘫等躯体问题不计入，用标准化记录表统一判定标准，减少主观误差。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvsAPibYtCC6E0Hibibz01CrWqXVp7ocyVUhXycx00MibkLFZ3bHU4YXaxyv720OHNepaiawf2AOqOe3ScCof87vl4ych6iafMPyicOOJ8.webp" alt="Circulation：解决卒中试验认知评估缺失数据的标准化方案 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2 传统认知评估短板与MACE-Cog解决方案总览图注：左侧总结传统心血管试验认知评估五大局限，右侧展示MACE-Cog六大构成维度，底部说明该框架的三大核心临床优势。</p>
+<p>MACE-Cog支持三类成熟统计分析方案研究者可按需选用二分类、有序、分层赢比三种分析模型。二分类法适合90天短期卒中试验，用Logistic回归对比两组事件发生率；有序模型划分轻度、重度认知损害，采用有序Logistic回归捕捉损伤严重程度偏移；分层赢比模型按临床严重性排序事件（养老入院＞痴呆确诊＞IADL功能衰退＞认知主诉＞量表受损＞测评无法完成），优先权重度更高的临床终点，更贴合医患真实关注的预后分层。死亡可作为最严重层级纳入分层分析，避免死亡病例直接归为缺失数据带来的统计偏倚。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtYhXSp0OgP35hC0dzsAel3YtJ3aO17as9YmHXucPgEZ10bWXtcXkjbibmaiaKoZhckm0mVoHrhquW7DYWrgLH0hsNib2vice2Tk8U.webp" alt="Circulation：解决卒中试验认知评估缺失数据的标准化方案 配图 3" loading="lazy" decoding="async"></figure>
+<p>图4 MACE-Cog分层赢比分析逻辑示意图图注：自上而下按临床严重程度排序MACE-Cog所有终点事件，说明两两患者对比规则，高等级终点出现差异即判定胜负，同级无差异则顺延至下一等级。</p>
+<p>MACE-Cog打通了临床试验认知结局与临床诊疗标准的隔阂，不再把认知评估局限于能配合量表的轻症患者，覆盖从轻度主观记忆下降到痴呆入住护理院的全病程认知损伤，解决长期困扰血管认知领域的随访缺失、评估不统一问题。框架兼顾问卷、病历、行政登记多渠道低成本数据采集，急性卒中、心脏手术、长期二级预防各类心血管试验均可适配，后续经多中心验证后有潜力成为FDA、EMA认可的标准化认知复合终点，也能延伸应用于阿尔茨海默病、多发性硬化、重症脑病等存在认知随访偏倚的疾病研究。</p>
+<p>Ganesh A, Sujanthan S, Muir RT, et al. Major Adverse Cognitive Events (MACE-Cog): A New “MACE” Framework for Cognitive Outcomes in Cardiovascular Diseases and Stroke. Circulation, 2026, 154(4):378-394.https://doi.org/10.1161/CIRCULATIONAHA.125.077180</p>
+<p>AD，MACE-Cog（主要不良认知事件），CVD（心血管疾病），VCID（血管性认知障碍与痴呆），MoCA（蒙特利尔认知评估），IADL（工具性日常生活活动能力）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-BiTAk1WXCbJEDKNHdUTBmg">
+<h2>多元人群中痴呆多暴露评分与阿尔茨海默病内表型的关联</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/BiTAk1WXCbJEDKNHdUTBmg" target="_blank" rel="noopener">阅读原文</a></div>
+<p>目前各类痴呆临床风险评分（CRS）多用于社区初筛，但多数工具仅在白人队列验证，缺少黑种人、拉丁裔多族群数据，且不清楚评分能否反映AD早期生物病理改变，这也是基层低成本筛查落地的核心阻碍。2026年5月发表于Alzheimer's Dementia（JCR Q1，IF 12.8）的《Associations of dementia polyexposure scores to Alzheimer’s disease endophenotypes in a diverse population》（多元人群中痴呆多暴露评分与阿尔茨海默病内表型的关联），由加州大学旧金山分校Shea J. Andrews团队完成，依托德州多族群HABS-HD横断面队列对比mCAIDE、WHICAP、LIBRA、CogDRisk四款主流风险评分，核心结论为CogDRisk在不同种族中均可稳定关联AD血浆、影像、认知内表型，是适配多元人群的社区初筛工具，为少数族裔公平化AD风险分层提供循证依据。</p>
+<p>CogDRisk跨种族稳定关联全部AD内表型</p>
+<p>研究纳入2627名含非西班牙裔白人、拉丁裔、黑人的社区受试者，同步检测血浆Aβ42/Aβ40、pTau217、脑皮层厚度、海马体积及全维度认知得分。四款评分里只有CogDRisk升高后，全队列均同步出现tau蛋白升高、淀粉样蛋白比值下降、海马萎缩、记忆与执行功能受损，分层分析中拉丁裔人群pTau217关联效应显著高于白人，黑人受试者海马体积损伤效应更强。mCAIDE仅在拉丁裔人群与血浆标志物存在关联，WHICAP、LIBRA在黑人、拉丁裔亚组中血浆生物标志物关联大多无统计学意义。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvseDC1sSgb4gF8k79CpXhTH9TpDqSeFdnD9Sa3h2wh02ENEp4Vick2BBInTZQvM9obYsq0lSPIU3Y5qDvUh8zIxvYqWbs1aJaCQ.webp" alt="多元人群中痴呆多暴露评分与阿尔茨海默病内表型的关联 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1（Figure 1）四款CRS与认知、神经影像、血浆生物标志物的标准化β系数森林图分三列展示认知功能、脑结构影像、血浆标志物结果，四条行分别对应mCAIDE、WHICAP、LIBRA、CogDRisk，紫色代表白人、蓝色拉丁裔、红色黑人，黑色实线代表FDR校正后显著相关，能直观看出CogDRisk在三类人群中几乎所有指标均存在稳定负/正向关联，其余三款评分存在大量种族特异性缺失效应。</p>
+<p>CogDRisk是唯一跨种族预测pTau217/Aβ42阳性的风险评分</p>
+<p>pTau217/Aβ42比值是FDA获批替代淀粉样PET的血浆检测指标，本研究用尤登指数确定截断值划分病理阳性人群。每标准差CogDRisk升高，全队列病理阳性风险提升63%，黑人、拉丁裔、白人亚组OR分别为1.76、1.60、1.63，三类族群全部显著相关。WHICAP仅在白人、拉丁裔有效，mCAIDE仅黑人、拉丁裔有微弱关联，基础LIBRA评分完全无预测作用，仅剔除人口学变量的敏感性模型才出现统计学关联。模型区分效能上，人口学+APOE基因型组合AUC最高（0.74），CogDRisk AUC为0.62，显著优于其余三款评分（0.51–0.52），说明风险评分不能单独替代基因、年龄，但可作为低成本前置筛查手段。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvjILEkmBxCfl2G19ohhrO9TGCLiaHOOxuVHVXuBf4SHhOicXgicllMVv3EpicQicwAriayT8nGKsFNNKcfDoOVMnTsApIxt7XfKThIs.webp" alt="多元人群中痴呆多暴露评分与阿尔茨海默病内表型的关联 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2（Figure 2）各评分预测血浆AD病理阳性的OR、Nagelkerke R²、ROC曲线左上森林图展示分种族比值比，右上柱状图对比模型拟合度，下方分四组展示不同族群ROC曲线；CogDRisk的OR置信区间在所有族群均完全大于1，AUC曲线下面积稳定高于另外三款CRS。</p>
+<p>痴呆风险评分升高普遍提升各民族痴呆发病概率</p>
+<p>四款评分分值上升均对应痴呆诊断风险增加，WHICAP效应最强（OR1.73），CogDRisk次之（OR1.68），mCAIDE预测效能最低（AUC0.61）。有意思的是黑人亚组所有评分AUC都高于白人，团队分析是该队列黑人轻度认知障碍、痴呆患病率更高，病例对照分布差异放大了区分能力，不能直接认定评分对黑人预测效果天然更好。剔除年龄、教育等不可修改人口学指标后，所有评分预测能力明显下滑，说明人口学变量是风险分层核心基线，可干预生活方式、血管危险因素仅能提供增量预测价值。</p>
+<p>这项多族群真实社区队列研究填补了既往痴呆风险评分缺乏少数族裔验证的短板，明确纳入血管、心理、社交多维度可变风险的CogDRisk适配不同种族基层筛查。临床落地层面，基层医疗机构无需基因、PET、脑脊液检测，仅靠问卷完成CogDRisk评分，就能初步识别存在AD病理早期改变的高风险人群，再针对性安排血浆tau检测，大幅降低筛查成本与健康种族差距。同时研究证实单一风险评分无法达到人口学+APOE基因的预测精度，未来标准化风险分层应采用“问卷初筛+血浆生物标记物+易感基因”多模态组合模式。研究横断面设计无法证实因果，且缺少亚裔、原住民样本，后续纵向队列还需验证评分与生物标志物随时间演变的时序关系。</p>
+<p>Okorie M, Jiang X, Yaffe K, et al. Associations of dementia polyexposure scores to Alzheimer’s disease endophenotypes in a diverse population. Alzheimer's Dement. 2026;22:e71567.https://doi.org/10.1002/alz.71567</p>
+<p>AD，clinical risk score（临床风险评分），pTau217（苏氨酸217磷酸化tau蛋白），Aβ42（β淀粉样蛋白42），biomarkers（生物标志物），health disparities（健康差异），modifiable risk factors（可干预危险因素）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-kJQdXLcdUHtzCJajj6IOKw">
+<h2>18年随访队列：血浆GFAP是老年女性痴呆最强预测标志物</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/kJQdXLcdUHtzCJajj6IOKw" target="_blank" rel="noopener">阅读原文</a></div>
+<p>老年女性痴呆发病风险显著高于男性，现有外周血标志物研究缺少针对女性人群的长期队列数据，年龄、APOE基因型、激素替代治疗是否改变标志物预测效力一直缺少统一结论。这篇Alzheimer’s blood-based biomarkers, incident dementia, and interactions with age, APOE status, and hormone therapy（阿尔茨海默病外周血生物标志物、新发痴呆及与年龄、APOE基因型、激素治疗的交互作用）由Michelle M. Mielke（维克森林大学流行病学与预防医学系）团队发表于Alzheimer’s &amp; Dementia（JCR Q1，IF 12.8），2026年6月接收，依托WHIMS 2467名65岁以上绝经女性、平均18.1年随访数据完成分析，核心结论为血浆GFAP预测痴呆效力最优，APOE ε4携带会放大p-tau181、NfL的风险关联，激素治疗对标志物的调控效应随用药方案不同存在明显差异，填补了女性人群外周血AD标志物长期预后证据缺口。</p>
+<p>四种外周血标志物均关联MCI/痴呆发病风险</p>
+<p>研究纳入Aβ42/40、p-tau181、GFAP、NfL四类标志物，全部校正混杂因素后，基线指标水平能长期预测后续轻度认知障碍或痴呆。Aβ42/40比值越低，淀粉样病理负荷越高，痴呆发病风险下降；p-tau181、GFAP、NfL数值升高分别对应tau磷酸化、星形胶质活化、轴突损伤加重，三者均升高患病风险。同单位Z值增量下，GFAP对应的风险比最高，合并终点HR达1.28，在所有标志物里预测能力最强，剔除肾功能受损人群、校正死亡竞争风险后结果没有改变。</p>
+<p>年龄非线性修饰标志物与认知损伤的关联</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtyRTTM0vhQWqKWR4zXvvh0Kdliap4TcgYP1kVGJvLoVKWXLmhIGcZ3N2QOEIAYljRTK9rBcicU1V9IIH54bxGFdIfJk9ucblxEk.webp" alt="18年随访队列：血浆GFAP是老年女性痴呆最强预测标志物 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1（Figure 1）年龄分层下各标志物预测MCI/痴呆的风险比，注：64–69、70–74、75+三组人群，除Aβ42/40外其余标志物交互P均＜0.001。70–74岁女性体内GFAP、p-tau181升高带来的患病风险增幅最大，GFAP该年龄段HR达1.47，高于64–69岁（1.28）与75岁以上（1.16）。NfL的规律完全相反，70–74岁人群HR仅1.09，低于另外两个年龄组，说明神经轴突损伤标志物的致病效应存在年龄窗口差异，单纯统一阈值筛查会低估特定年龄段女性风险。</p>
+<p>APOE ε4携带放大NfL的致病关联</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuVp4J4mWN2lSuuxMc7MYj55y7ic7o3AkWutrCUEZiaSlewy4IibhhxjKYSWIj1K0ZlHozcLlsibYWKVmETlVDtfTUCGfvdYn05QbA.webp" alt="18年随访队列：血浆GFAP是老年女性痴呆最强预测标志物 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2（Figure 2）ε4携带者与非携带者标志物对应的风险比，注：NfL交互P=0.0077，GFAP无明显交互。APOE ε4携带者中NfL每升高一个标准差，MCI/痴呆风险HR为1.18，非携带者仅1.11，交互作用统计学显著。p-tau181同样在ε4人群中风险更高，但组间差异未达阈值；GFAP在两类人群的风险幅度几乎一致，星形胶质活化对认知的损伤不受APOE基因型调控，临床分层评估时，NfL结果需要结合基因型解读。</p>
+<p>不同激素治疗方案改变标志物预后价值</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtkT0qibC8faxdlmCZqcIzhJFKtvib7VXIw8pLqEzGSJcicpK6qoDVMQqSrf2KR9R7q1erM9LBiaA0obhg9ic1gMhFJnASia4mqetbV8.webp" alt="18年随访队列：血浆GFAP是老年女性痴呆最强预测标志物 配图 3" loading="lazy" decoding="async"></figure>
+<p>图3（Figure 3）单纯共轭马雌激素（CEE）与安慰剂对比，注：Aβ42/40、p-tau181交互P分别＜0.001、0.0053。子宫切除、单用CEE的女性，Aβ42/40比值升高本是保护因素，但在用药组反而对应更高痴呆风险；p-tau181升高的风险增幅也显著大于安慰剂组。保留子宫、联用CEE+MPA（雌激素+孕激素）的队列中，仅NfL存在显著交互，高NfL人群用药后患病风险进一步上升，两类激素方案修饰的通路完全不同，推测孕激素会改变星形胶质、轴突损伤相关通路的激素应答。</p>
+<p>这项超长期绝经女性队列明确了GFAP在女性AD风险筛查中的优先地位，打破既往仅聚焦tau、Aβ标志物的思路；证实年龄、APOE、激素治疗三类临床常见变量会差异化调控外周血标志物的预测效力，为女性分层筛查模型提供校正依据；激素治疗与标志物的交互差异提示雌、孕激素对脑病理的调控通路独立，后续针对不同绝经女性群体设计预防干预方案时，不能统一套用同一套标志物风险截断值。</p>
+<p>Mielke MM, Gaussoin SA, Casanova R, et al. Alzheimer’s blood-based biomarkers, incident dementia, and interactions with age, APOE status, and hormone therapy. Alzheimer’s Dement. 2026;22:e71704.https://doi.org/10.1002/alz.71704</p>
+<p>AD，Aβ42/40（淀粉样蛋白42/40比值），p-tau181（磷酸化tau181），GFAP（胶质纤维酸性蛋白），NfL（神经丝轻链蛋白），APOE ε4（载脂蛋白E ε4），HT（激素治疗），MCI（轻度认知障碍）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-8JVkOiYYubi6D3vIIfbM6A">
+<h2>CI-994衍生物W2A-28：靶向I类HDAC与Wnt通路的阿尔茨海默病双效候选药物</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/8JVkOiYYubi6D3vIIfbM6A" target="_blank" rel="noopener">阅读原文</a></div>
+<p>阿尔茨海默病存在Aβ沉积、tau过度磷酸化、表观遗传紊乱、Wnt通路抑制多重病理，单一靶点药物疗效有限，开发能同时调控多条致病通路的小分子是领域核心方向。已知I类HDAC抑制剂CI-994可同时轻度激活Wnt通路，但Wnt激活活性偏弱，药代性质仍有优化空间。本文围绕CI-994骨架改造，筛选活性更优的双靶点先导分子，这篇Discovery of a CI-994 derivative as a dual modulator of class I histone deacetylases and Wnt/β-catenin signaling for Alzheimer’s disease therapy（CI-994衍生物：靶向I类组蛋白去乙酰化酶与Wnt/β-catenin通路的阿尔茨海默病双效调节剂发现）由Yonghe Li团队在梅奥诊所完成，2026年7月发表于Neurotherapeutics（JCR Q1，IF 7.4），核心结论为衍生物W2A-28是优于母药CI-994的AD多靶点候选药物，体外细胞与患者iPSC脑类器官均验证其表观调控、通路激活、病理改善三重作用，为AD疾病修饰药物开发提供全新先导结构。</p>
+<p>W2A-28对I类HDAC抑制选择性优于CI-994研究以CI-994为母核合成3个衍生物，10 μM初筛仅W2A-28、W2A-42、W2A-43特异性抑制HDAC1/2/3，其余HDAC亚型几乎无抑制作用。W2A-28对HDAC3的IC50仅0.22 μM，对比CI-994的0.47 μM抑制强度提升一倍，对HDAC1、2抑制活性和母药接近，整体对HDAC3具备2~3倍选择性，而HDAC3已被证实是AD神经损伤关键靶点。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvGR3ich12WRDvfkSabJlF5IvRo9bbfnf0He1ibljU72gCQa3zrW4iaTG5Xrcicpa7fgFDqnX4g4W661OsycUbtJrnkb3cDSBfMSUg.webp" alt="CI-994衍生物W2A-28：靶向I类HDAC与Wnt通路的阿尔茨海默病双效候选药物 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1（Figure 1）CI-994及衍生物化学结构、HDAC抑制IC50、Wnt报告基因EC50；W2A-28的Wnt激活EC50=1.61 μM，显著低于CI-994的5.82 μM</p>
+<p>W2A-28通过稳定LRP6激活Wnt通路Wnt通路在AD脑内普遍下调，LRP6共受体降解是重要诱因。实验在HT1080、HEK293细胞中给药，W2A-28可剂量依赖性上调LRP6蛋白水平；用siRNA敲低LRP6后，W2A-28提升Wnt报告基因活性的效应几乎消失，反向证实LRP6是该分子作用的必需靶点。同为CI-994类似物的氯硝柳胺会降解LRP6、抑制Wnt通路，二者作用完全相反，也侧面印证骨架修饰直接改变了分子对LRP6的调控功能。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvu2U3c8yLZu9aAwEbzgQYJibkxKGtf5CXW0WNQb82Pfd87MI5lSGCZVqel4DfJ0Lz57OCb1DfWYdsryOpqxEzb9a9OGzpiaoY9BA.webp" alt="CI-994衍生物W2A-28：靶向I类HDAC与Wnt通路的阿尔茨海默病双效候选药物 配图 2" loading="lazy" decoding="async"></figure>
+<p>图3（Figure 3）LRP6蛋白免疫印迹、Wnt荧光素酶报告实验；敲低LRP6完全消除W2A-28的通路激活效应</p>
+<p>W2A-28具备理想成药理化特征药物透过血脑屏障需要高跨膜渗透性、不被P-gp外排、代谢稳定。MDR1-MDCKII渗透性实验显示W2A-28顶侧至基底侧渗透系数25.09×10⁻⁶ cm/s，是CI-994的2.7倍，外排比值0.9，不属于P-gp底物；小鼠与人肝微粒体孵育40 min后母体化合物留存率高，固有清除率低，预示口服生物利用度、脑组织穿透潜力更强。</p>
+<p>W2A-28在AD患者脑类器官逆转核心病理研究选用携带APOE ε4/ε4、APOE ε3/ε4+PSEN1 M146V两种AD致病基因型的iPSC脑类器官给药。1、2 μM W2A-28处理72 h后，组蛋白H3乙酰化水平显著上升，β-catenin与下游神经发生因子NeuroD1同步升高；tau蛋白AT8、AT180位点磷酸化水平明显下降，ELISA检测Aβ40、Aβ42含量同步降低，两种疾病模型中病理改善趋势完全一致，直接证明分子在人类病变神经组织内具备疾病修饰活性。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvveD1JdpfEuaGLrMneeveQBjaLib2g9Aup2heaVn8HwVxcAL1v4RjNia4oDNTTM9hkbibOzmqpFD58djiaA57pvv1vYbehDahf74rA.webp" alt="CI-994衍生物W2A-28：靶向I类HDAC与Wnt通路的阿尔茨海默病双效候选药物 配图 3" loading="lazy" decoding="async"></figure>
+<p>图5（Figure 5）两种AD基因型脑类器官乙酰化H3、β-catenin、NeuroD1免疫印迹定量，给药后蛋白水平呈剂量依赖性升高</p>
+<p>这项工作打通了从已知临床候选药物CI-994到优化双靶点先导分子的改造路线，W2A-28同时解决母药Wnt激活活性弱、跨膜渗透不足两大短板，体外多种细胞体系、患者来源脑类器官双重模型验证了表观调控、通路修复、Aβ与tau病理抑制的多重药效。分子高选择性靶向致病相关I类HDAC亚型、不作用其余HDAC，降低广谱抑制带来的脱靶风险；依托LRP6稳定机制激活Wnt通路，补充现有HDAC抑制剂缺失的神经保护通路调控功能，成药性质适配中枢给药需求，后续动物体内药代、行为学验证完成后，有潜力推进AD疾病修饰疗法的临床前开发。</p>
+<p>Lu W, Caulfield TR, Lee E, et al. Discovery of a CI-994 derivative as a dual modulator of class I histone deacetylases and Wnt/β-catenin signaling for Alzheimer’s disease therapy. Neurotherapeutics, 2026, 23: e00974.https://doi.org/10.1016/j.neurot.2026.e00974</p>
+<p>AD，HDAC（组蛋白去乙酰化酶），Wnt/β-catenin signaling（Wnt/β连环蛋白信号通路），tau phosphorylation（tau磷酸化），amyloid β（β淀粉样蛋白），cerebral organoids（脑类器官）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-GFTNHhIP2OOLxbUeusCihg">
+<h2>阿尔茨海默病谱系默认网络早期功能异常的机制解读</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/GFTNHhIP2OOLxbUeusCihg" target="_blank" rel="noopener">阅读原文</a></div>
+<p>AD临床前阶段默认模式网络（DMN）连接异常一直存在解释分歧，部分研究观察到早期超连接，另一部分却记录到连接减弱，同时淀粉样PET仅能检出达到阈值的蛋白沉积，无法捕捉极早期分子病理，现有研究很难厘清网络改变是病变前置驱动、代偿适应还是短暂重构阶段。本文是一封发表于Brain（JCR Q1，IF 12.6）2026年的编辑来信，标题为Interpreting early default mode network dysfunction across the Alzheimerʼs disease spectrum，中文译名解读阿尔茨海默病谱系下默认网络的早期功能异常，通信作者Forough Sodaei任职于南丹麦大学欧登塞医院精神病学研究单元，全文围绕同期一篇纵向fMRI+淀粉样PET队列研究展开评述，核心观点是不能将DMN早期超连接简单归为上游致病标记，其属于短暂网络重构，同时单一淀粉样分期框架不适用于异质性AD亚型，给早期生物标志物开发与靶向干预提供了关键反思视角。</p>
+<p>淀粉样PET存在病理检出滞后性原文队列发现基线DMN连接能预测后续淀粉样PET阳性，很容易推导网络改变先于淀粉样沉积，但血浆Aβ42/Aβ40这类流体标志物早已证实淀粉样堆积会比PET阳性提前数年出现。PET只识别超过固定阈值的淀粉样负荷，那些PET阴性人群体内可能已经启动病理进程，所以观测到的“连接改变早于PET阳性”，只是影像检出时序差，不能证明网络异常出现在淀粉样病理之前。</p>
+<p>早期超连接是动态瞬时重构而非稳定代偿不同fMRI、MEG研究对临床前AD网络连接的观测结果互相矛盾，部分人出现超连接，部分直接表现连接下降。文中认可倒U型变化轨迹可以调和这些冲突，疾病最早期短暂出现连接升高，随病理进展逐步转为连接涣散，这就解释了不同横断面研究结论不一。这种一过性超连接伴随神经元过度兴奋，会加速tau蛋白在脑区间扩散，并非纯粹保护性功能代偿，只是机体短暂维持认知、代价是加剧神经元损伤。</p>
+<p>统一网络模型难以适配异质性AD人群原文队列纳入的非典型AD样本偏少，lvPPA仅5例、PCA仅16例，这类亚型病变集中在语言、视觉专属脑区，DMN损伤模式和典型遗忘型AD完全不同。队列还纳入路易体痴呆（DLB）患者，该疾病同时存在α-突触核蛋白沉积与胆碱能损伤，会独立干扰静息态连接信号，混淆淀粉样蛋白相关网络改变，后续分析需要剔除DLB单独验证AD特异网络特征。</p>
+<p>靶向超连接干预存在转化局限现有支持调控神经元过度兴奋的证据大多来自癫痫动物模型与海马局部小样本MCI试验，DMN是大范围分布式皮层网络，动物层面有效方案很难直接迁移到人类全网络干预。区分适应性轻度神经元激活与损伤性过度兴奋是干预前提，盲目抑制早期超连接可能破坏机体自身认知代偿机制。</p>
+<p>这封评述纠正了领域内将DMN早期超连接视作独立上游致病标记的单一化解读思路，明确网络改变是淀粉样、tau病理与脑内适应性重构共同作用的动态结果，提醒研究者不能只依靠淀粉样PET划分病程，血浆多组学联合多模态脑成像才能完整捕捉极早期病变。同时指出当前AD分期框架对非典型亚型、合并共病人群适用性不足，后续开发网络类生物标志物需分层纳入不同临床表型，也为早期神经调控干预划定了前提条件，只有先分清超连接是代偿还是病理性失衡，才能设计安全有效的网络靶向疗法。</p>
+<p>Sodaei F, Knudsen LV. Interpreting early default mode network dysfunction across the Alzheimerʼs disease spectrum. Brain. 2026.https://doi.org/10.1093/brain/awag253</p>
+<p>AD，default mode network（默认模式网络），amyloid（淀粉样蛋白），tau，hyperconnectivity（超连接），mild cognitive impairment（轻度认知障碍）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-Dk_7TPFc_kFoIDyTyNhMWA">
+<h2>NLRP3炎症小体在阿尔茨海默病中的作用与靶向治疗综述</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/Dk_7TPFc_kFoIDyTyNhMWA" target="_blank" rel="noopener">阅读原文</a></div>
+<p>现有AD临床药物仅能短期缓解认知症状，抗Aβ单抗又存在ARIA风险、疗效个体差异大等短板，神经炎症作为AD早期持续驱动因素，NLRP3炎症小体通路成为亟待深挖的治疗突破口。2026年7月中日友好医院、北京中医药大学hejun、xujiekun、zhangweiku团队共同通讯的综述《Targeting the NLRP3 Inflammasome in Alzheimer’s Disease: Mechanistic Insights and Therapeutic Advances》（中文译名《靶向NLRP3炎症小体治疗阿尔茨海默病：机制解析与治疗进展》）发表于Ageing Research Reviews（JCR Q1，IF 15.5），文章整合人脑组织、脑脊液与多类AD动物模型证据，完整梳理Aβ、tau激活NLRP3的上下游通路，系统汇总直接抑制剂、老药重利用及天然产物三类靶向策略，核心结论明确NLRP3是连接Aβ/tau沉积、胶质活化与神经元损伤的核心炎症枢纽，为修饰性AD新药开发提供完整机制框架与候选分子清单。</p>
+<p>NLRP3炎症小体组装与三条激活通路NLRP3由PYD、NACHT、LRR三结构域构成，依靠ASC衔接caspase-1形成功能复合物，NEK7是组装必需辅助蛋白。通路分经典、非经典、替代三类，经典通路需要NF-κB介导的预刺激与K+外流、线粒体损伤等二次刺激两步信号，也是AD脑内最主要激活方式；非经典通路由胞内LPS激活caspase4/5启动GSDMD切割；替代通路仅依赖caspase8，不发生焦亡。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvsM59G4m6wuicL34BWSGadBM64uMB0NAQrJGicYndA0A4fD65urT5E8hj57AribEdGY5KNWiaajK6ISVsGGFM0jqicIO15eUib8ODlVY.webp" alt="NLRP3炎症小体在阿尔茨海默病中的作用与靶向治疗综述 配图 1" loading="lazy" decoding="async"></figure>
+<p>图 1 NLRP3 炎症小体结构与组装过程</p>
+<p>图注：A 部分展示 NLRP3、ASC、caspase-1、NEK7 各蛋白结构域与互作方式；B 部分呈现 NLRP3 从无活性笼状构象，结合 NEK 后活化，再招募 ASC、caspase-1 形成完整炎症小体的全过程。</p>
+<p>人样本与动物模型验证NLRP3参与AD病变AD患者颞叶、海马小胶质细胞内NLRP3、ASC、caspase-1、IL-1β显著升高，脑脊液炎症因子同步上调，外周血液标志物波动大，无法反映中枢炎症状态。APP/PS1、3×Tg、tau过表达、衰老诱导小鼠中均观测到NLRP3过度活化，敲除NLRP或ASC能同时降低Aβ负荷、tau过度磷酸化并恢复小鼠空间记忆，直接证明炎症小体是AD病理推进的必要环节。</p>
+<p>小胶质细胞是NLRP介导损伤核心效应细胞单细胞测序显示疾病相关小胶质细胞（DAM）吞噬Aβ纤维后溶酶体破裂、ATP释放触发P2X7受体介导K+外流，持续激活NLRP并分泌大量IL-1β、IL-18；星形胶质细胞NLRP表达存在物种、脑区差异，仅作为次级响应细胞放大炎症信号，两类胶质相互作用形成持续炎症恶性循环。</p>
+<p>Aβ与tau共用多条上游损伤通路激活NLRP3Aβ寡聚体、纤维可同步触发四条损伤信号：P2X7介导钾离子外流、线粒体ROS与mtDNA释放、溶酶体组织蛋白酶B渗漏、自噬降解受阻无法清除NLRP蛋白；tau缠结会放大这套级联反应，自噬是天然负向调控通路，AD脑内自噬功能缺失会持续维持炎症小体活性。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuGsfia8ibmvfjB8ckyj38Bm2kic0GctYgicOmApCdvEPBEB4SoGwwlrlauibY9Jia2FKiaNEsiaW2AEyJiaHnP4mj2icDl6wLARFiaGvMiceA.webp" alt="NLRP3炎症小体在阿尔茨海默病中的作用与靶向治疗综述 配图 2" loading="lazy" decoding="async"></figure>
+<p>图 2 NLRP3 炎症小体三条激活通路</p>
+<p>图注：A 为经典双信号激活通路（预刺激 + 激活信号）；B 为非经典通路，胞内 LPS 激活 caspase4/5 切割 GSDMD，间接触发 NLRP；C 为替代通路，TLR4-TRIF-caspase8 轴诱导 IL-1β 释放，无焦亡发生。</p>
+<p>靶向NLRP多类药物作用机制汇总直接小分子抑制剂如MCC950、OLT1177结合NACHT结构域阻断ATP水解，VX-765抑制caspase-1，双硫仑阻断GSDMD成孔；多类上市老药（多奈哌齐、依达拉奉）、内源性物质（褪黑素、β-羟丁酸）、中药天然多酚均能间接抑制通路，文章整理全部化合物动物实验数据与作用靶点，对比不同分子脑穿透、抗炎能力差异。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvvtjMkdtV5jtC42FcFJ03gRaKfa3W3GVzxLeTicBfBHTEhkDkmullaSZziaIYWdnPOU45EKdP5oxSPmuVtZSricL40VV4xyFc1Cv8.webp" alt="NLRP3炎症小体在阿尔茨海默病中的作用与靶向治疗综述 配图 3" loading="lazy" decoding="async"></figure>
+<p>图 4 靶向 NLRP 通路小分子药物作用位点示意图</p>
+<p>图注：展示各类抑制剂的作用靶点，MCC950、CY-09、OLT1177 阻断 NLRP ATP 酶活性，JC124、冬凌草甲素、曲尼司特抑制炎症小体组装，VX-765 阻断 caspase-1，双硫仑、坏死磺酰胺抑制 GSDMD 寡聚成孔。</p>
+<p>这篇综述整合了近十年人临床样本与多种AD模型的分层证据，厘清小胶质/星形胶质在炎症通路中的分工，打通Aβ、tau两种核心病理蛋白到焦亡、突触损伤的完整分子链条；同时把靶向分子按直接抑制、老药复用、天然产物三类系统归类，补齐此前综述缺少天然药物与已上市神经保护剂汇总的短板，明确早期AD干预NLRP是最优时间窗口，为后续联合Aβ清除、神经保护的组合疗法设计提供清晰理论支撑，也给中药单体、老药重定位类AD预临床研究提供完整靶点参考。</p>
+<p>Wenwen Lian, Fulin Zhou, Zhuohang Tong, Congyuan Xia, Yu Yan, Jun He, Jiekun Xu, Weiku Zhang. Targeting the NLRP3 Inflammasome in Alzheimer’s Disease: Mechanistic Insights and Therapeutic Advances[J]. Ageing Research Reviews, 2026.https://doi.org/10.1016/j.arr.2026.103273</p>
+<p>AD，NLRP3 inflammasome（NLRP3炎症小体），pyroptosis（焦亡），P2X7 receptors（P2X7受体），mitochondrial damage（线粒体损伤），lysosome（溶酶体），autophagy（自噬）</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-eUB2pxSzRBDGRwCmSfHQfQ">
+<h2>NeuroTherapia NTRX-07为CB2受体激动剂，靶向小胶质细胞神经炎症</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/eUB2pxSzRBDGRwCmSfHQfQ" target="_blank" rel="noopener">阅读原文</a></div>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtxx2MiakknnIn4nbOXkqGyicgltzHpRLNAGB19uPibrd246iarO9D1AoiaRytBVIyhxUOvjZCGVPIT4Fz6hnacVSpGjj4RpDiacTOibU.webp" alt="NeuroTherapia NTRX-07为CB2受体激动剂，靶向小胶质细胞神经炎症 配图 1" loading="lazy" decoding="async"></figure>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtIZPEcfveA2Ogia98ZszvOBicPpqA26lA3TMwJrULJwJW9VOhzyCP4oxoHUZEdvLXs9ChgRaR07wqcRz5iaTakojFsw56jE3VbV0.webp" alt="NeuroTherapia NTRX-07为CB2受体激动剂，靶向小胶质细胞神经炎症 配图 2" loading="lazy" decoding="async"></figure>
+<p>一、企业基础信息</p>
+<p>NeuroTherapia, Inc.（官网：https://neurotherapia.com），美国俄亥俄州克利夫兰临床阶段生物医药企业，由高校科研成果转化成立。阿尔茨海默病相关临床试验以NeuroTherapia作为申办方登记于ClinicalTrials.gov，管线信息收录于AlzForum阿尔茨海默病药物数据库。企业聚焦中枢神经炎症疾病，开发口服小分子创新疗法。</p>
+<p>二、研发整体布局</p>
+<p>核心管线NTRX-07为口服选择性CB2大麻素2型受体激动剂。CB2受体主要表达于活化小胶质细胞，靶点机制为重塑小胶质细胞稳态，抑制慢性神经炎症，促进Aβ清除，恢复突触可塑性。临床开发规划：</p>
+<p>I期单次爬坡试验完成，验证老年人群安全性与药代特征；</p>
+<p>IIa期随机双盲安慰剂对照试验（匈牙利、波兰、捷克5家中心）于2026年完成全部48例早期AD受试者入组给药，为期28天；试验主要终点为安全性耐受性，同步开展MRI、脑脊液、qEEG、血浆神经退行标志物探索性分析。</p>
+<p>企业同步布局肌萎缩侧索硬化、多发性硬化、神经痛等适应症拓展研究，AD管线为现阶段核心推进资产。</p>
+<p>三、核心管线NTRX-07详细介绍</p>
+<p>NTRX-07可穿透血脑屏障，临床前AD模型证实能够降低脑内促炎因子、减少Aβ沉积，改善认知功能。IIa期研究结果显示药物整体安全性良好，无治疗相关严重不良事件；影像初步数据提示治疗组脑结构退变趋势趋于稳定。企业联合Oxford Brain Diagnostics使用CDM平台深度分析影像数据，计划基于IIa期结果推进后续II期确证研究。</p>
+<p>四、最新项目动态</p>
+<p>临床开发层面，NTRX-07 IIa期临床试验完成随访，完整数据计划于AAIC 2026大会公布；企业持续开展后续II期试验方案设计。产业端持续推进中欧临床网络搭建。学术端持续在老年神经疾病国际会议发布CB2调控小胶质细胞与AD病理相关机制研究成果。</p>
+<p>五、管线发展关键时间线</p>
+<p>时间节点</p>
+<p>研发进展</p>
+<p>资本与商务动作</p>
+<p>团队调整</p>
+<p>2018–2022年</p>
+<p>完成NTRX-07全套临床前药效、毒理评价；开展I期临床试验申报</p>
+<p>获得阿尔茨海默病协会Part the Cloud项目资助</p>
+<p>组建中枢神经炎症新药研发专班</p>
+<p>2023年</p>
+<p>NTRX-07阿尔茨海默病I期单次爬坡临床试验完成</p>
+<p>搭建东欧多国AD临床研究合作网络</p>
+<p>扩充临床法规、转化医学人员</p>
+<p>2025年</p>
+<p>NTRX-07 IIa期临床试验正式启动入组</p>
+<p>推进中欧临床试验中心运营落地</p>
+<p>完善脑脊液、血浆神经炎症标志物配套检测体系</p>
+<p>2026年4月</p>
+<p>IIa期临床试验完成全部受试者随访；启动影像学数据深度挖掘</p>
+<p>持续研判全球多中心后续临床开发路径</p>
+<p>筹备AAIC大会IIa期完整数据公布工作</p>
+<p>六、综合评述</p>
+<p>NTRX-07是AD赛道推进至IIa期的代表性CB2受体激动剂口服小分子，依托调控小胶质细胞稳态、抑制神经炎症开展疾病修饰开发。阿尔茨海默病领域尚无CB2靶点上市药物，IIa期探索性影像、生物标志物信号具备较高参考价值，后续大型确证临床将验证该靶点路线用于早期AD人群的治疗潜力。</p>
+<p>参考文献</p>
+<p>NeuroTherapia官方网站：https://neurotherapia.comNTRX-07 IIa期临床试验官方公告：https://www.prnewswire.com/news-releases/neurotherapia-announces-completion-of-its-phase-2a-trial-of-a-novel-treatment-for-alzheimers-disease-302735337.htmlAlzForum NTRX-07管线页面：https://www.alzforum.org/therapeutics/ntrx-07CB2受体调控小胶质细胞与阿尔茨海默病机制综述文献：https://alzres.biomedcentral.com/articles/10.1186/s13195-024-01741-y</p>
+<p>关键词：NeuroTherapia, Inc.，NTRX-07，CB2受体激动剂，小胶质细胞，阿尔茨海默病AD，IIa期临床试验keyword：NeuroTherapia, Inc., NTRX-07, CB2 receptor agonist, microglia, Alzheimer’s disease, Phase 2a trial</p>
+<p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
+<p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
+<p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>
+</article>
+<article id="a-Vn1h0cvRMPHcfXkSn71Y1w">
+<h2>86年，首次tau单克隆抗体明确tau是AD神经原纤维缠结的主要蛋白组分</h2>
+<div class="meta">2026-08-12 · <a href="https://mp.weixin.qq.com/s/Vn1h0cvRMPHcfXkSn71Y1w" target="_blank" rel="noopener">阅读原文</a></div>
+<p>上世纪80年代，AD标志性病理结构神经原纤维缠结（NFT）的分子组分始终没有统一结论，既往免疫染色只发现胞体、树突骨架蛋白定位于缠结，轴突富集的tau蛋白是否参与病变一直缺乏直接证据，同时老年斑（NP）与tau的关联也存在抗体实验结果冲突。这篇Neurofibrillary tangles of Alzheimer disease share antigenic determinants with the axonal microtubule-associated protein tau（阿尔茨海默病神经原纤维缠结与轴突微管相关蛋白tau共有抗原决定簇），由Lester I. Binder通信，埃默里大学医学院团队完成，1986年6月发表于Proc. Natl. Acad. Sci. USA（JCR Q1，IF 9.4），研究用τ-1单克隆抗体结合蛋白电泳、光/电镜免疫组化证实tau是NFT核心组分，异常磷酸化会遮蔽tau抗原表位，是AD tau病理研究里程碑式工作，直接奠定tau蛋白在阿尔茨海默病病理机制中的核心地位。</p>
+<p>τ-1抗体特异性识别人脑正常及AD组织全部tau亚型实验提取同龄对照、AD患者海马脑组织做蛋白免疫印迹，等量组织湿重上样后，τ-1抗体在两组样本均识别5条主tau条带，同时检出3-4条低分子量tau降解片段。AD样本条带染色强度显著高于对照，提示病变脑内tau蛋白总量上调，这套抗体体系可以稳定用于人脑组织tau的定位检测。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvuchzs6dEMADrdicBNnfXxYVqBkYiaxdibLftrnzWCrgw9PCw0PHXplGktice6JXJeQOGeZO7CxjeDhUacZ7tVGicUgJLFUL99iakMqc.webp" alt="86年，首次tau单克隆抗体明确tau是AD神经原纤维缠结的主要蛋白组分 配图 1" loading="lazy" decoding="async"></figure>
+<p>图1（Figure 1）tau脑匀浆免疫印迹泳道1-4为非痴呆对照脑组织，6、7为AD脑组织，5为分子量Marker；AD样本tau条带显色更深，提示tau蛋白表达升高。</p>
+<p>tau正常仅分布于轴突，AD神经元胞体缠结大量富集tau正常老年对照脑切片中，τ-1仅标记轴突纤维，神经元胞体、树突无特异性染色；AD海马锥体细胞内NFT能被抗体强标记，电镜下信号完全附着于缠结内成对螺旋丝（PHF），缠结内平行微管结构也可见tau阳性信号。阴性对照腹水组无任何显色，排除非特异性结合干扰，原本只存在于轴突的tau异常蓄积在神经元胞体形成病理缠结。</p>
+<figure><img src="https://img.cognimap.top/8Bv8qvAAbvtNgO6r6s3Sy2dxuTLoawgOWVezxibsJL4XX0evoj4f6CmFZXYxxWRrsVA21DvlyLYXdSicfGH7mYsGjdC0BM2yBhfuXq7XjIknY.webp" alt="86年，首次tau单克隆抗体明确tau是AD神经原纤维缠结的主要蛋白组分 配图 2" loading="lazy" decoding="async"></figure>
+<p>图2（Figure 2）NFT与老年斑tau免疫染色A、C、D为AD海马NFT光镜染色；E-G为NFT电镜标记，箭头示PHF表面tau显色；H为磷酸酶缓冲液对照组，I、J为碱性磷酸酶消化后切片，老年斑出现明显tau阳性信号。</p>
+<p>tau磷酸化修饰遮蔽抗原表位，去磷酸化暴露老年斑tau信号未做酶处理的AD切片仅少量NFT显色，老年斑几乎无tau阳性；用碱性磷酸酶消化去除蛋白磷酸基团后，阳性NFT数量大幅增加，斑块外周异常突起出现强tau染色。这说明tau上磷酸基团会封闭τ-1识别位点，AD脑内tau过度磷酸化是阻碍抗体结合、掩盖斑块tau信号的关键因素。</p>
+<p>该研究第一次用特异性tau单克隆抗体明确tau是AD神经原纤维缠结的主要蛋白组分，推翻此前仅胞体骨架蛋白参与病变的认知，解释了不同实验室tau染色结果不一致的根源——tau磷酸化水平差异会直接影响抗体结合效率。轴突蛋白在胞体异常蓄积的现象，提示tau转运、修饰缺陷会破坏轴突微管稳定，阻滞轴浆运输，最终诱发神经元退行性病变，为后续tau过度磷酸化、tau蛋白病全套研究搭建了核心实验框架，也为后续脑脊液tau生物标志物开发、tau靶向治疗提供了分子依据。</p>
+<p>Wood JG, Mirra SS, Pollock NJ, Binder LI. Neurofibrillary tangles of Alzheimer disease share antigenic determinants with the axonal microtubule-associated protein tau. Proc Natl Acad Sci U S A. 1986;83(11):4040-4043.https://doi.org/10.1073/pnas.83.11.4040</p>
+<p>AD，tau（微管相关蛋白tau），NFT（神经原纤维缠结），PHF（成对螺旋丝），hyperphosphorylation（过度磷酸化），immunohistochemistry（免疫组织化学）</p>
 <p>本文内容来自公开信息及研究文献，不代表临床建议。</p>
 <p>如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。</p>
 <p>辅助编辑：腾讯元宝or（GPT、Gemini、Claude等）</p>

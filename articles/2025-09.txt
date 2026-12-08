@@ -1,4 +1,4 @@
-# 阿尔茨海默病研究 · 2025-09（72 篇）
+# 阿尔茨海默病研究 · 2025-09（70 篇）
 
 来源：微信公众号「阿尔茨海默病研究」，作者 Archie_AD。
 用途：供检索与引用；每篇保留原文链接，引用请回到原文。
@@ -2056,7 +2056,7 @@ PET结果直接改变了247例（19.3%）患者的最终诊断，其中：
 - 日期：2025-09-12
 - 原文：https://mp.weixin.qq.com/s/clZwWViyk_c1PhX76nAV5Q
 
-
+（原文正文为视频或图片，没有可提取的文字；请点上面的原文链接查看）
 
 ## 6000万元AD大项目，花落陆军军医大学
 
@@ -2099,14 +2099,14 @@ PET结果直接改变了247例（19.3%）患者的最终诊断，其中：
 - 日期：2025-09-12
 - 原文：https://mp.weixin.qq.com/s/NUQhRC-CPaNjcXfcEQ2wbw
 
-
+（原文正文为视频或图片，没有可提取的文字；请点上面的原文链接查看）
 
 ## 阿尔茨海默病·科普视频《阿尔茨海默病预防与干预核心信息》
 
 - 日期：2025-09-12
 - 原文：https://mp.weixin.qq.com/s/nLKXXcuzF-tkbwguIEhLkA
 
-
+（原文正文为视频或图片，没有可提取的文字；请点上面的原文链接查看）
 
 ## 研究揭秘，阿尔茨海默病患者左右脑病变程度不同原因
 
@@ -3443,167 +3443,6 @@ keyword: AD, biological aging, plasma proteomics, inflammation pathways, Mendeli
 [3] Singh-Manoux A. Midlife adiposity and dementia risk. BMJ378:e071620 (2022)
 
 [4] McGrath R. Muscle mass and cognitive decline. JAMDA24:1353 (2023)
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-## 【资讯】强生推进AuTonomy：抗p‑tau单抗posdinemab在早期AD开展IIb期验证
-
-- 日期：2025-09-19
-- 原文：https://mp.weixin.qq.com/s/95BVBc_tkzJ1nhV2m83BTQ
-
-关键词：AD、抗tau单抗、磷酸化tau、早期阿尔茨海默病、iADRS、随机双盲
-
-keyword: AD, anti-tau monoclonal antibody, phosphorylated tau, early Alzheimer's disease, iADRS, randomized double-blind
-
-强生创新药物（Janssen）在早期阿尔茨海默病开展的IIb期AuTonomy试验，评估抗磷酸化tau单抗posdinemab（JNJ‑63733657）相较安慰剂对临床衰退的影响，主要终点为iADRS，入组人群为记忆受损但仍处早期、且tau‑PET阳性的受试者，计划样本量约420例，采用多中心、随机、双盲、并行分组设计169。药物靶向p‑tau217表位，旨在拦截细胞间tau播散，被寄望于补齐Aβ路径之外的变革性疗法版图。
-
-该项目获FDA快速通道认定，开发节奏与监管沟通更为紧密，潜在缩短关键节点时间。方法学看点包括以影像学确定病理负荷、iADRS捕捉认知与功能联合变化，以及利用血浆p‑tau217等生物标志物提升预筛效率，从筛查实践已获得可操作经验。当前尚无有效性读出，需警惕tau通路临床转化的不确定性，关注中期安全性和顶线结果时间窗及与标准照护并行的风险收益评估。
-
-相关内容
-
-FDA已授予posdinemab及同公司tau主动免疫项目快速通道资格，显示监管层面对tau靶点的未满足需求与潜在加速路径的认可。
-
-I期研究提示posdinemab总体耐受性良好，并证实其对p‑tau217的高亲和力及抑制tau播散的生物学依据，为IIb期验证提供药理支撑。
-
-AuTonomy筛查阶段的经验显示，结合血浆p‑tau217的预筛策略与影像学阳性标准，可显著优化入组效率与一致性。
-
-强生创新药物（Janssen Research & Development）为强生旗下的处方药业务，聚焦神经退行性疾病等领域，posdinemab为其抗tau管线核心分子之一。
-
-ClinicalTrials.gov为全球公开临床试验登记与结果披露平台，AuTonomy试验在该平台公布研究设计、入组标准与终点信息。
-
-NeurologyLive为神经领域专业媒体，曾报道AuTonomy在筛查阶段的实践要点，为同类抗tau研究提供借鉴
-
-药物介绍补充：posdinemab（JNJ‑63733657）
-
-分子与靶点：posdinemab 是一款人源化 IgG1/κ 单克隆抗体，选择性结合 tau 蛋白的磷酸化位点 pT217，对非磷酸化 tau 结合弱，旨在更聚焦病理性 tau、降低脱靶干扰
-
-作用机制：通过中和胞外病理性 tau、抑制其“播散/种子化（seeding）”，以阻断神经元间的 tau 病理传播；该抗体对配对螺旋丝（PHF）tau 具有高亲和力，契合 AD 中晚期 tau 病理的关键构象特征 。
-
-临床阶段与定位：I 期单次与多次递增剂量研究显示总体耐受性良好，药代呈典型 IgG 类抗体特征，由此进入早期 AD 人群的 IIb 期验证研究（AuTonomy）。AuTonomy 以 iADRS 为主要终点、要求受试者 tau‑PET 阳性、计划入组约 420 例，采用多中心、随机、双盲、安慰剂对照并行分组设计，聚焦临床衰退的减缓效果。
-
-生物标志物策略：以血浆 p‑tau217 作为预筛与探索性药效指标，并与影像学（tau‑PET）阳性标准结合，提升筛查效率和入组一致性，这一点在 AuTonomy 的筛查实践中已有报道与经验总结。
-
-给药与研究框架：IIb 期研究为周期性给药、长期随访的设计框架，具体剂量与间隔以注册登记与方案更新为准；研究终点同时覆盖认知‑功能联合量表（iADRS）与生物标志物读数，以支撑临床‑生物学一体化验证路径。
-
-命名与对外沟通：posdinemab 为 JNJ‑63733657 的国际非专利名/通用名，现有媒体与学术报道常以“posdinemab（原 JNJ‑63733657）”并列表述 。
-
-参考文献
-
-ClinicalTrials.gov｜A Study of JNJ-63733657 in Participants With Early Alzheimer's Disease (NCT04619420) 1
-
-Johnson & Johnson Media Center｜Johnson & Johnson’s Posdinemab and Tau Active Immunotherapy Receive U.S. FDA Fast Track Designations for the Treatment of Alzheimer’s Disease 3
-
-NeurologyLive｜Screening Experience of Phase 2 Autonomy Study Provides Insights Into Anti-tau Trials in Alzheimer’s 5
-
-PubMed Central (PMC)｜Phase 1 Studies of the Anti-Tau Monoclonal Antibody JNJ-63733657 in Healthy Participants and Participants with Alzheimer’s Disease 2
-
-Psychiatric Times｜FDA Grants Fast Track Designation to Posdinemab for Early Alzheimer Disease 10
-
-Alzheimer Europe｜AUTONOMY 4
-
-DrugBank｜Alzheimer’s Disease (Condition page) — includes NCT04619420 and posdinemab entry 9
-
-SpringerMedizin｜Phase 1 Studies of the Anti-Tau Monoclonal Antibody JNJ-63733657（镜像收录） 8
-
-ResearchGate｜Phase 1 Studies of the Anti-Tau Monoclonal Antibody JNJ-63733657（文献共享页） 6
-
-Patsnap Synapse｜Posdinemab - Drug Targets, Indications, Patents（管线与情报页） 7
-
-本文内容来自公开信息及研究文献，不代表临床建议。
-
-如需投稿、转载、商务合作后台留言，回复有一定延迟敬请谅解。
-
-## 【治疗】lecanemab与donanemab开启AD修饰治疗新纪元，疗效与安全性如何权衡？唐毅解答
-
-- 日期：2025-09-19
-- 原文：https://mp.weixin.qq.com/s/OKbQqiHYOnR7aoIU9X_1Ow
-- 配图：3 张
-
-关键词：AD, 痴呆-阿尔茨海默综合征, 疾病修饰疗法, 单克隆抗体, lecanemab, donanemab, ARIA
-
-keyword：AD, dementia-Alzheimer syndrome, disease-modifying therapy, monoclonal antibody, lecanemab, donanemab, ARIA
-
-〔图 1〕
-
-期刊名：《Science Bulletin》影响因子（IF）：18.9，分区（JCR）：Q1
-
-标题：中文：痴呆-阿尔茨海默病综合征疾病修饰干预的曙光：有前景候选药物的安全性和有效性评估（英文：Dawn of disease modifying interventions for dementia-Alzheimer syndrome: an assessment of safety and efﬁcacy of promising candidates）
-
-第一作者及单位：Liyang Liu, Chaofan Geng, Yi Tang（首都医科大学宣武医院神经病学系和神经疾病创新中心，国家神经疾病中心；中华人民共和国教育部神经变性病学重点实验室）；Stefan J. Teipel（罗斯托克大学医学和德国神经退行性疾病中心心身医学系）；Zaven Khachaturian（2020年预防阿尔茨海默病运动）
-
-发表时间：2024年12月15日
-
-主要结论概要：该综述文章系统评估了以lecanemab和donanemab为代表的抗Aβ单克隆抗体作为阿尔茨海默病（AD）疾病修饰疗法（DMT）的现状。作者指出，这些药物的批准是AD治疗领域的历史性转折点，首次证实了延缓疾病进展的可行性。文章深入探讨了这些药物在临床试验中展现的延缓功能衰退的里程碑式疗效，同时也详细分析了其在安全性（如淀粉样蛋白相关影像学异常ARIA）和有效性（临床获益有限）方面面临的挑战，并展望了未来DMT的发展方向，强调了联合治疗和精准医疗的重要性。」
-
-抗Aβ单抗开启AD疾病修饰治疗新时代
-
-阿尔茨海默病（AD）是一种复杂的、进行性的神经退行性疾病，长期以来，AD的治疗仅限于短期症状缓解，无法阻止疾病的根本进程。然而，随着lecanemab和donanemab这两种抗Aβ单克隆抗体的获批，AD治疗迎来了历史性的转折点。这些药物被归类为疾病修饰疗法（DMT），旨在减缓甚至阻止作为AD核心病理特征之一的Aβ斑块的累积，标志着延缓疾病进展的长期愿望已成为可实现的目标。这两种药物的成功，不仅为患者带来了新的希望，也促使整个领域重新审视AD的干预策略，从单纯的症状控制转向对疾病本质的修饰。研究团队指出，更准确地将这种疾病称为“痴呆-阿尔茨海默综合征”，以反映其并非单一疾病，而是一个综合征集群[1]。
-
-里程碑式的疗效与数据
-
-Lecanemab和donanemab的III期临床试验证实了其延缓疾病进展的里程碑式意义。在lecanemab的研究中，采用临床痴呆评定量表（CDR-SB）作为评估工具，结果显示，治疗18个月后，治疗组的CDR-SB评分增加了1.21分，而安慰剂组增加了1.66分，表明疾病进展相对减缓了27%，相当于将病程延缓了约5个月[2]。Donanemab的试验则使用综合性阿尔茨海默病评定量表（iADRS）作为主要终点，在72周的治疗后，治疗组与安慰剂组在iADRS评分上出现显著差异（联合人群：donanemab组-10.19 vs. 安慰剂组-13.11），显示donanemab将疾病进展减缓了22.3%[3]。尤其在tau蛋白病理负担较低的患者中，观察到了更显著的延缓效果。如图1-a所示，这些抗Aβ抗体成功地将治疗窗口前移至轻度认知障碍（MCI）阶段，与传统的症状缓解药物相比，有效地延缓了疾病进程。这些数据为Aβ假说提供了强有力的支持，并为DMT的确立奠定了坚实的基础。
-
-〔图 2〕
-
-图1. 抗Aβ单克隆抗体开启了痴呆-阿尔茨海默综合征的疾病修饰干预时代
-
-(a) 与症状缓解药物相比，抗Aβ抗体将治疗窗口提前至轻度认知障碍，并成功延缓了疾病进展。尽管抗Aβ治疗取得了里程碑式的成就，但其安全性和有效性问题仍需在真实世界中进一步监测和检验。(b) 对风险因素（如APOE基因e4等位基因、病史和MRI检测到的微出血）的系统性筛查以及治疗期间的常规MRI随访应成为常规临床实践。(c) III期临床试验证明了其在延缓疾病进展方面具有统计学上显著的益处。在lecanemab和donanemab获批后，研究应关注延缓疾病进展是否具有显著的临床相关性，以及治疗对照顾者负担和经济成本的影响。
-
-安全性与有效性的双重挑战
-
-尽管取得了突破，抗Aβ抗体疗法仍面临严峻的挑战。最主要的安全问题是淀粉样蛋白相关影像学异常（ARIA），包括由血管通透性增加引起的水肿（ARIA-E）和由脆弱血管导致的出血（ARIA-H）[4]。ARIA的临床表现从无症状到头痛、意识模糊甚至死亡不等。APOE e4等位基因携带者，特别是纯合子携带者，发生ARIA的风险显著更高。因此，如图1-b所示，治疗前对APOE基因型等风险因素进行评估，并在治疗期间进行常规MRI监测至关重要。在有效性方面，尽管lecanemab和donanemab能够显著清除脑内Aβ负荷，但其延缓功能衰退的临床获益相对有限，在18个月内仅减缓了不到30%的认知和功能下降。研究显示，即使Aβ负荷大幅降低，疾病仍在进展，治疗组与安慰剂组在ADAS-Cog等量表上的评分差异虽然有统计学意义，但其临床意义仍显模糊[5]，尤其是在考虑到高昂的治疗成本和潜在的不良事件时。
-
-对临床实践和未来研究的启示
-
-抗Aβ单抗的出现，推动AD的诊疗进入了基于生物标志物的精准医疗时代[6]。如图1-c所示，这要求临床医生不仅要掌握新的治疗方法，更要建立早期、精准的诊断体系，包括利用PET和脑脊液等生物标志物检测手段。治疗窗口的前移强调了在MCI等早期阶段进行干预的重要性。同时，临床实践中必须仔细权衡DMT的风险与获益。对于未来的研究，该论文指出，AD是多因素共同作用的复杂疾病，涉及tau蛋白毒性、突触丢失、神经炎症和代谢功能障碍等多种病理机制。因此，单一靶向Aβ可能不足以产生显著的治疗效果。未来的方向可能是开发针对不同病理机制的联合疗法。此外，利用lecanemab和donanemab这类“Aβ敲低”模型，可以深入研究Aβ在AD发病机制中的作用，以及其他病理过程（如tau蛋白扩散）与Aβ清除之间的相互关系，从而为发现新的治疗靶点提供线索。
-
-〔图 3〕
-
-唐毅，首都医科大学宣武医院神经内科主任医师、教授、博士生导师。教育部长江学者，神经变性病教育部重点实验室副主任，中华医学会神经病学分会青年委员会副主任委员，中国医师协会神经内科医师分会青年委员会副主任委员，中国医师协会神经内科医师分会脑与脊髓学组副组长，北京医学会神经病学分会痴呆与认知障碍学组组长。
-
-现任首都医科大学宣武医院常务副院长 、国家神经疾病医学中心（首都医科大学宣武医院）常务副主任、神经内科党总支书记。
-
-国内学术任职
-
-中华医学会神经病学分会青年委员会副主任委员
-
-中华医学会神经病学分会痴呆与认知障碍学组委员
-
-中国医师协会神经内科医师分会脑与脊髓学组副组长
-
-中国医师协会神经内科医师分会青年委员会副主任委员
-
-北京医学会神经病学分会痴呆与认知障碍学组组长
-
-中华医学杂志编委
-
-中华神经科杂志编委
-
-国际学术任职
-
-Alzheimer’s Association Non-Pharmacological Intervention PIA Program Chair（2015-2019）
-
-Alzheimer’s & Dementia Review Editor
-
-Journal of Alzheimer’s disease Associate Editor
-
-介绍来源于百度百科
-
-参考文献
-
-[1] Khachaturian ZS, Mesulam MM, Khachaturian AS, et al. The special topics section of Alzheimer’s & Dementia. Alzheimers Dement 2015;11:1261–4.
-
-[2] Van Dyck CH, Swanson CJ, Aisen P, et al. Lecanemab in early Alzheimer’s disease. New Engl J Med 2023;388:9–21.
-
-[3] Sims JR, Zimmer JA, Evans CD, et al. Donanemab in early symptomatic Alzheimer disease: the trailblazer-alz 2 randomized clinical trial. JAMA 2023;330:512–27.
-
-[4] Hampel H, Elhage A, Cho M, et al. Amyloid-related imaging abnormalities (aria): radiological, biological and clinical characteristics. Brain 2023;146:4414–24.
-
-[5] Söderberg L, Johannesson M, Gkanatsiou E, et al. Amyloid-beta antibody binding to cerebral amyloid angiopathy ﬁbrils and risk for amyloid-related imaging abnormalities. Sci Rep 2024;14:10868.
-
-[6] Pang M, Gabelle A, Saha-Chaudhuri P, et al. Precision medicine analysis of heterogeneity in individual-level treatment response to amyloid beta removal in early Alzheimer’s disease. Alzheimers Dement 2024;20:1102–11.
 
 本文内容来自公开信息及研究文献，不代表临床建议。
 
