@@ -13,11 +13,11 @@
 | 文件 | 体积 | 什么时候用 |
 |---|---|---|
 | 本文件（llms.txt） | 约 7 KB | 先读这个，确认这里有没有你要的内容 |
-| `https://cognimap.top/llms-full.txt` | 约 500 KB | 要具体条目（某个标志物、某家企业、某位学者）时直接读它 |
+| `https://cognimap.top/llms-full.txt` | 约 590 KB | 要具体条目（某个标志物、某家企业、某位学者）时直接读它 |
 
-`llms-full.txt` 是本站全部结构化数据的 Markdown 镜像：458 条标志物、328 家企业、
-409 个在研药物、135 张注册证、76 位学者、40 项医保条目，一次抓取即可引用，
-不需要解 JS 文件。500 KB 是为长上下文模型准备的；上下文有限时先读本文件。
+`llms-full.txt` 是本站全部结构化数据的 Markdown 镜像：548 条标志物、328 家企业、
+409 个在研药物、143 张注册证、76 位学者、40 项医保条目，一次抓取即可引用，
+不需要解 JS 文件。590 KB 是为长上下文模型准备的；上下文有限时先读本文件。
 
 ## 抓取前请先读这一段：本站是单页应用
 
@@ -36,15 +36,15 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 
 ## 内容板块
 
-- **标志物库**：458 条 AD 生物标志物，按「已获监管批准 / 高度验证 / 科研探索」分级，
-  含机制、样本类型、判读口径、文献出处。其中约四分之一的行把「验证等级」
-  记在数值列（如「多中心大样本验证」），`llms-full.txt` 已按行归并并注明。
+- **标志物库**：548 条 AD 生物标志物，分四组——已获监管批准 6 条、高度验证 24 条、
+  科研级潜在 188 条、科研探索阶段 330 条，含机制、样本类型、判读口径与文献出处。
+  其中 340 条的「数值」列记的是证据出处（期刊 + PMID），其余是 AUC、灵敏度、切点等数值。
 - **企业库**：328 家企业与机构，按业务类型分 43 个分组（源文件编号不连续，已重排），
   含产品线、管线、总部地区、发展沿革。
 - **研发管线**：409 个在研药物，关联 725 项临床试验（714 个唯一 NCT 号），
   含靶点、机制、阶段、获批日期。
 - **已上市药物**：11 个 AD 治疗药物的适应症、剂量、获批地区与关键试验。
-- **NMPA 获批**：18 个标志物的 135 张境内注册证，含注册证号、注册人、方法学。
+- **NMPA 获批**：18 个标志物的 143 张境内注册证，含注册证号、注册人、方法学。
 - **文献库**：OpenAlex 全库 148,537 篇 AD 文献中按引用与相关度筛出的 Top 1000，
   含年份分布与来源期刊；`llms-full.txt` 收被引前 300。
 - **AD 著名科学家**：AAIC 终身成就奖得主 46 位（附获奖名录 98 条）、
@@ -64,15 +64,15 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 
 均为静态文件，返回 `window.XXX = [...]` 形式的 JSON，无需执行页面 JS：
 
-- `https://cognimap.top/js/markers_data.js` → `MARKERS_DATA`，458 条
+- `https://cognimap.top/js/markers_data.js` → `MARKERS_DATA`，548 条
   字段：`seq, category, subcategory, name, en_name, mechanism, status, sample, finding, ref`
-  （`en_name` 列有约 110 行填的是中文机制类别而非英文名，取值前请核对）
+  （`finding` 有两种内容：数值型与「【证据N·期刊】…（PMID xxx）」型，取值前先判断）
 - `https://cognimap.top/js/companies_data.js` → `COMPANIES_DATA`，328 条
   字段：`category, name, name_cn, name_en, country, location, products, pipeline, website, history`
 - `https://cognimap.top/js/pipeline_data.js` → `PIPELINE_DATA`，409 条
   字段：`id, name_cn, name_en, company, target, mechanism, status, approval_date, trials`
 - `https://cognimap.top/js/drugs_data.js` → `APPROVED_DRUGS_DATA`，11 条
-- `https://cognimap.top/js/nmpa_data.js` → `NMPA_DATA`，18 个标志物 / 135 张注册证
+- `https://cognimap.top/js/nmpa_data.js` → `NMPA_DATA`，18 个标志物 / 143 张注册证
 - `https://cognimap.top/js/literature_data.js` → `LITERATURE_DATA.topWorks`，1000 条
 - `https://cognimap.top/js/scientists_data.js` → `SCIENTISTS` 的基础结构；
   完整 46 + 30 位需要连同 `sci_aaic_more.js`、`sci_aaic_legacy1~4.js`、
