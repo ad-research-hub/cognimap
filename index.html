@@ -434,6 +434,17 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC'
 .hero::after { content:''; position:absolute; bottom:-30%; left:10%; width:300px; height:300px; background:radial-gradient(circle, rgba(139,92,246,0.2) 0%, transparent 70%); border-radius:50%; }
 .hero h2 { font-size:32px; font-weight:800; margin-bottom:8px; position:relative; }
 .hero .subtitle { font-size:16px; opacity:0.85; margin-bottom:24px; position:relative; }
+/* 2026-12-08 A5：时效条。数据站最容易被误引的是"这个数字是哪天的"，
+   所以版本与数据日期放在首屏第一段，和页脚由同一段脚本填同一个来源，不各写一份 */
+.hero-fresh { display:flex; align-items:center; gap:8px; flex-wrap:wrap; position:relative;
+  margin:-10px 0 22px; font-size:13px; line-height:1.6; color:rgba(255,255,255,0.9); }
+.hero-fresh .dot { width:7px; height:7px; border-radius:50%; background:#4ade80; flex:0 0 auto;
+  box-shadow:0 0 0 3px rgba(74,222,128,0.22); }
+.hero-fresh b { font-weight:700; }
+.hero-fresh .sep { opacity:0.45; }
+.hero-fresh a { color:#fff; text-decoration:none; border-bottom:1px solid rgba(255,255,255,0.35);
+  padding-bottom:1px; }
+.hero-fresh a:hover { border-bottom-color:#fff; }
 .hero-stats { display:flex; gap:32px; position:relative; flex-wrap:wrap; }
 .hero-stat .num { font-size:28px; font-weight:800; }
 .hero-stat .label { font-size:12px; opacity:0.7; }
@@ -445,6 +456,11 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC'
 .module-card .mod-icon { width:56px; height:56px; border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:28px; margin-bottom:16px; }
 .module-card h3 { font-size:18px; font-weight:700; margin-bottom:8px; color:var(--primary); }
 .module-card p { font-size:13px; color:var(--text-light); margin-bottom:12px; }
+/* 2026-12-08 A1：栏目卡加一行"能回答什么"。
+   原来的 <p> 说的是"有多少条数据"，读者要点进去才知道这栏目能干什么；
+   这一行写的是它能回答的具体问题，选栏目时不用猜。 */
+.module-card .mod-ask { font-size:12.5px; line-height:1.65; color:var(--accent);
+  margin:-4px 0 12px; padding-left:9px; border-left:2px solid var(--accent); opacity:0.92; }
 .module-card .mod-count { font-size:12px; color:var(--accent); font-weight:600; }
 .module-card .mod-status { position:absolute; top:16px; right:16px; font-size:10px; padding:3px 10px; border-radius:20px; font-weight:600; }
 .status-done { background:#d1fae5; color:#065f46; }
@@ -1507,6 +1523,15 @@ window.addEventListener('unhandledrejection', function(e) {
     <div style="flex:1;min-width:300px;">
       <h2>阿尔茨海默病研究全景导航</h2>
       <div class="subtitle">整合标志物、企业、指南、药物、量表、医疗资源的一站式AD研究平台</div>
+      <div class="hero-fresh">
+        <span class="dot"></span>
+        <span>数据版本 <b id="heroFreshVer">v374</b></span>
+        <span class="sep">·</span>
+        <span>数据更新至 <b id="heroFreshDate">2026-11-04</b></span>
+        <span class="sep">·</span>
+        <a href="VERSION.md" target="_blank" rel="noopener">逐次变更记录</a>
+        <a href="llms-full.txt" target="_blank" rel="noopener">全量数据文本版</a>
+      </div>
       <div class="hero-stats">
         <div class="hero-stat"><div class="num" id="stat-markers">548</div><div class="label">生物标志物</div></div>
         <div class="hero-stat"><div class="num" id="stat-companies">328</div><div class="label">企业机构</div></div>
@@ -1581,13 +1606,15 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#dbeafe;">🧬</div>
       <h3>AD生物标志物数据库</h3>
       <p>548个标志物，411个详情页，涵盖ELISA/Simoa双平台性能数据、NMPA获批信息</p>
-      <div class="mod-count" id="modCountMarkers">548 标志物 · 135 获批证</div>
+      <div class="mod-ask">能回答：某个标志物批了没有、准到什么程度、CSF 还是血浆、怎么判读</div>
+      <div class="mod-count" id="modCountMarkers">548 标志物 · 143 获批证</div>
     </div>
     <div class="module-card" onclick="navigate('companies')">
       <div class="mod-status status-done">已完成</div><span class="mod-date" data-mod="companies" style="font-size:11px;color:#94a3b8;margin-left:6px;">更新 —</span>
       <div class="mod-icon" style="background:#d1fae5;">🏢</div>
       <h3>企业信息库</h3>
-      <p>AD相关企业，覆盖治疗药物、检测诊断、医疗器械、数字疗法等32个分类</p>
+      <p>AD相关企业，覆盖治疗药物、检测诊断、医疗器械、数字疗法等43个分类</p>
+      <div class="mod-ask">能回答：某家企业做什么产品、管线走到哪一步、总部在哪、官网是哪个</div>
       <div class="mod-count" id="modCountCompanies">328 企业 · 43 分类</div>
     </div>
     <div class="module-card" onclick="navigate('knowledge')">
@@ -1595,12 +1622,14 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#ede9fe;">📚</div>
       <h3>疾病知识库</h3>
       <p>指南发展、历史、重要突破、鉴别诊断，双IMA知识库5.9万+文献；附 AD探索星图入口</p>
+      <div class="mod-ask">能回答：AD 到底是什么、诊断标准怎么演变、和别的痴呆怎么区分</div>
     </div>
     <div class="module-card" onclick="navigate('pipeline')">
       <div class="mod-status status-done">已上线</div><span class="mod-date" data-mod="pipeline" style="font-size:11px;color:#94a3b8;margin-left:6px;">更新 —</span>
       <div class="mod-icon" style="background:#dbeafe;">💊</div>
       <h3>药物研发管线</h3>
       <p>十年AD药物研发管线甘特图，按阶段着色，点击查看药物详情与临床试验</p>
+      <div class="mod-ask">能回答：某个靶点有几家在研、进展到几期、试验号是多少、什么时候批的</div>
       <div class="mod-count" id="modCountPipeline">409 药物 · 725 试验</div>
     </div>
     <div class="module-card" onclick="navigate('drugs')">
@@ -1608,6 +1637,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fef3c7;">💊</div>
       <h3>已上市药物库</h3>
       <p>全球已获批AD治疗药物详解，含用法用量、不良反应、说明书链接与权威来源</p>
+      <div class="mod-ask">能回答：某个药怎么用、剂量怎么调、批在哪些地区、关键试验结果是什么</div>
       <div class="mod-count" id="modCountDrugs">11 药物 · 9 在市</div>
     </div>
     <div class="module-card" onclick="navigate('literature')">
@@ -1615,6 +1645,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#f0fdf4;">📚</div>
       <h3>AD领域重要文献</h3>
       <p>AD领域被引用最多的文献排行榜，多源数据切换，支持关键词/时间/作者/单位/期刊检索排序</p>
+      <div class="mod-ask">能回答：这个领域被引最多的是哪几篇、哪一年开始起量、发在哪些刊</div>
       <div class="mod-count" id="modCountLiterature">Top200 文献 · 多源数据</div>
     </div>
     <div class="module-card" onclick="navigate('scales')">
@@ -1622,6 +1653,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fce7f3;">🧠</div>
       <h3>认知筛查小助手</h3>
       <p>经典模式(MMSE/MoCA) + 自创趣味模式 + ADAS-Cog/CDR/GDS专业量表，在线测评</p>
+      <div class="mod-ask">能回答：MMSE、MoCA、AD8 分别测什么、怎么算分、结果怎么读（仅科普）</div>
       <div class="mod-count" id="modCountScales">5 量表 + 6 互动游戏</div>
     </div>
     <div class="module-card" onclick="navigate('science')">
@@ -1629,6 +1661,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#e0e7ff;">📚</div>
       <h3>专家科普库</h3>
       <p>转载权威机构与专家公开科普，所有观点附出处；支持模糊检索；可提交待核实观点，定期专业查证后更新</p>
+      <div class="mod-ask">能回答：家属最常问的那些问题——会不会遗传、怎么照护、早期有什么表现</div>
       <div class="mod-count" id="modScienceCount">已验证科普 · 待核实分区</div>
     </div>
     <!-- AD 著名科学家 -->
@@ -1637,6 +1670,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fef3c7;">🏅</div>
       <h3>AD 著名科学家</h3>
       <p>AAIC 终身成就奖得主 46 位中英文对照档案（1988–2026），另设中国科学家专栏 30 位、覆盖 18 个省市（高校 AD 教授 + 三甲神经内科认知方向主任）；任职机构与主要贡献均链接官网可逐条核对，附 98 条完整获奖名录</p>
+      <div class="mod-ask">能回答：AAIC 终身成就奖都有谁、中国哪些团队在做 AD、各自研究方向</div>
       <div class="mod-count">76 位中英对照档案 · 98 条获奖记录</div>
     </div>
     <div class="module-card" onclick="navigate('insurance')">
@@ -1644,6 +1678,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#d1fae5;">🏥</div>
       <h3>医保与支付政策小站</h3>
       <p>对症药医保报销、仑卡奈单抗/多奈单抗等疾病修饰药的商保创新药目录、各地惠民保覆盖列表，全部数据来自国家医保局与官方公告</p>
+      <div class="mod-ask">能回答：某个药在哪个省或城市的惠民保能报、DRG 下住院大概怎么结算</div>
       <div class="mod-count" id="modInsuranceCount">对症药+DMT · 33 项惠民保责任 · 18 条官方来源</div>
     </div>
     <div class="module-card" onclick="navigate('sitemap')">
@@ -1651,6 +1686,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#cffafe;">🗺️</div>
       <h3>常用网站地图</h3>
       <p>学术数据库、监管机构、临床试验、患者组织、专利检索、AD专门数据库、影像数据库、照护者资源、药物数据库等精选导航</p>
+      <div class="mod-ask">按主题列出全站入口，不知道东西在哪个栏目时从这里找</div>
       <div class="mod-count">10大类 · 60个网站</div>
     </div>
     <div class="module-card" onclick="navigate('epidemiology')">
@@ -1658,6 +1694,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#d1fae5;">🌍</div>
       <h3>流行病学地图</h3>
       <p>全球54国AD患病率/发病率/死亡率/经济负担交互式世界地图与国家详情</p>
+      <div class="mod-ask">能回答：某个国家患病率多少、2050 年预计多少、和邻国差几倍</div>
       <div class="mod-count">54 国家 · 6 维度数据</div>
     </div>
     <div class="module-card" data-patient="1" onclick="window.open('https://ccmap.ncme.org.cn/','_blank')">
@@ -1665,6 +1702,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fee2e2;">🏥</div>
       <h3>认知中心地图</h3>
       <p>全国认知中心、记忆门诊分布地图，按地区筛选，医院详情与导航</p>
+      <div class="mod-ask">国家认知中心地图（外部站点），按省市查记忆门诊与认知中心</div>
       <div class="mod-count">国家神经疾病医学中心 · 全国记忆门诊地图</div>
     </div>
     <div class="module-card" onclick="navigate('pathway')">
@@ -1672,6 +1710,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fef3c7;">🔗</div>
       <h3>靶点互作关系图</h3>
       <p>KEGG AD总通路(44热点)+TNF炎症通路(48热点)可交互分子 + CST Aβ/Tau完整通路图(点击跳转官网)</p>
+      <div class="mod-ask">能回答：Aβ、tau、神经炎症通路上有哪些节点，各自对应哪些在研药物</div>
       <div class="mod-count">20关键靶点 · 4通路图</div>
     </div>
     <div class="module-card" onclick="navigate('brain3d')">
@@ -1679,6 +1718,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#ede9fe;">🧠</div>
       <h3>大脑3D解剖图谱</h3>
       <p>交互式3D人脑解剖图谱，JHU白质图谱189个脑区，支持旋转缩放、爆炸视图、区域高亮</p>
+      <div class="mod-ask">能回答：某个脑区在什么位置、萎缩之后对应哪类症状</div>
       <div class="mod-count">189 脑区 · 3D交互 · 专业来源</div>
     </div>
     <!-- AD鉴别诊断与共病 -->
@@ -1687,6 +1727,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fce7f3;">🔬</div>
       <h3>鉴别诊断与共病</h3>
       <p>12种需与AD鉴别的痴呆及神经退行性疾病（VaD/FTD/DLB/PDD/NPH/CJD/PSP/CBD/MSA/HD/抑郁假性痴呆/谵妄），含症状、诊断标准、鉴别要点；6种AD常见共病管理指南</p>
+      <div class="mod-ask">能回答：AD 与额颞叶痴呆、路易体痴呆、血管性痴呆在哪些点上不一样</div>
       <div class="mod-count">12种鉴别诊断 · 6种共病管理 · 权威指南</div>
     </div>
 
@@ -1696,6 +1737,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#d1fae5;">📅</div>
       <h3>AD学术会议日历</h3>
       <p>全球AD领域重要学术会议时间地点汇总，含AAIC/CTAD/ADPD/ADI及中国本土会议，按年份和状态筛选</p>
+      <div class="mod-ask">能回答：领域内主要学术会议一年开几次、什么时候、在哪开</div>
       <div class="mod-count">13场会议 · 2025-2027</div>
     </div>
     <!-- 全球AD研究热力图 -->
@@ -1704,6 +1746,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fef3c7;">🌍</div>
       <h3>全球AD研究热力图</h3>
       <p>交互式世界地图展示各国AD研究产出，可切换论文产出/临床试验/企业数量/标志物研究指标，含TOP10排行榜</p>
+      <div class="mod-ask">能回答：各个研究方向之间怎么连起来、哪个方向的人最多</div>
       <div class="mod-count">30+国家 · 4项指标</div>
     </div>
     <!-- AD基因数据库 -->
@@ -1712,6 +1755,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#dbeafe;">🧬</div>
       <h3>AD基因数据库</h3>
       <p>3个常染色体显性致病基因、20个高置信度因果基因、101个风险位点（76个经典GWAS位点+25个2021-2025年新发现），链接NCBI/OMIM/ClinVar/GWAS Catalog</p>
+      <div class="mod-ask">能回答：某个基因位点的风险方向、证据强度、在哪个染色体位置</div>
       <div class="mod-count">124个基因 · 权威来源</div>
     </div>
     <!-- PET示踪剂数据库 -->
@@ -1720,6 +1764,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#fce7f3;">📡</div>
       <h3>PET示踪剂数据库</h3>
       <p>Aβ淀粉样蛋白、Tau蛋白、脑代谢、神经炎症、突触等5大类18种PET分子显像示踪剂，含4种FDA获批产品</p>
+      <div class="mod-ask">能回答：某个 PET 示踪剂靶向什么、批没批、半衰期多长</div>
       <div class="mod-count">18种示踪剂 · 5大类</div>
     </div>
     <!-- AD模型数据库 -->
@@ -1728,6 +1773,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="mod-icon" style="background:#dcfce7;">🐭</div>
       <h3>AD模型数据库</h3>
       <p>16种小鼠模型、6种其他动物模型、8种细胞模型、5种类器官模型，含基因型、病理表型和应用场景</p>
+      <div class="mod-ask">能回答：某个动物或细胞模型是什么基因型、什么病理表型、适合验证什么</div>
       <div class="mod-count">35种模型 · 4大类</div>
     </div>
   </div>
@@ -7088,6 +7134,22 @@ function escHtml(s){
     访客数 <span id="busuanzi_value_site_uv" style="color:#93c5fd;font-weight:600;">--</span> 人次<span id="pvBaseNote" style="color:#94a3b8;"></span>
   </div>
   <div>版本 <span id="footerVer">v374</span> · 数据更新至 <span id="footerLatestDate">2026-11-04</span></div>
+  <!-- 2026-12-08 A3：数据开放说明。本站的数据本来就是公开的 JSON，
+       只是从来没人写清楚"在哪、什么格式、怎么引"，所以外面引用时只能凭印象。
+       这段把路径、格式、引用格式一次说清，并在每个页面底部都出现（爬虫从任意页进来都能读到）。 -->
+  <div style="max-width:760px;margin:12px auto 0;padding-top:12px;border-top:1px dashed var(--border);line-height:1.9;text-align:left;">
+    <b style="color:#64748b;">数据开放</b>：本站全部表格的原始数据都是公开的 JSON，
+    以 <code>window.XXX = [...]</code> 的形式放在
+    <code>js/markers_data.js</code>、<code>js/companies_data.js</code>、<code>js/pipeline_data.js</code>、
+    <code>js/nmpa_data.js</code>、<code>js/literature_data.js</code>、<code>js/insurance_data.js</code>、
+    <code>js/ptau217_data.js</code>、<code>js/scientists_data.js</code> 等文件里，可直接抓取，无需执行页面脚本。
+    <br>给人和给模型的两份整理版：
+    <a href="llms.txt" target="_blank" rel="noopener">llms.txt</a>（索引与字段说明，8 KB）、
+    <a href="llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a>（全量数据文本，500 KB）；
+    逐步变更见 <a href="VERSION.md" target="_blank" rel="noopener">VERSION.md</a>；
+    版本更新订阅 <a href="feed.xml" target="_blank" rel="noopener">feed.xml</a>。
+    <br>引用请同时给出三样：来源名「脑智图谱 CogniMap」、站点地址、数据版本日期（见上一行）。
+  </div>
 <script>
 /* ================= 访问统计 v360：云数据库 + 隐藏中转 =================
 
@@ -7442,11 +7504,13 @@ function escHtml(s){
     }).then(function(txt){
       var v=/\u5f53\u524d\u7248\u672c\s*[:：]\s*(v\d+)/.exec(txt);
       var d=/\u6570\u636e\u66f4\u65b0\u81f3\s*[:：]\s*(\d{4}-\d{2}-\d{2})/.exec(txt);
-      if(v) setText('footerVer', v[1]);
-      if(d) setText('footerLatestDate', d[1]); else setText('footerLatestDate', latestDate());
+      if(v){ setText('footerVer', v[1]); setText('heroFreshVer', v[1]); }
+      if(d){ setText('footerLatestDate', d[1]); setText('heroFreshDate', d[1]); }
+      else { setText('footerLatestDate', latestDate()); setText('heroFreshDate', latestDate()); }
     }).catch(function(){
       // 取不到（离线、file:// 直开、部署漏传 VERSION.md）就退回模块 meta
       setText('footerLatestDate', latestDate());
+      setText('heroFreshDate', latestDate());
       var f=document.getElementById('footerLatestDate');
       if(f) f.title='未能读取 VERSION.md，此处为各模块数据文件的最晚日期';
     });
