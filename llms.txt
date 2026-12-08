@@ -12,7 +12,7 @@
 
 | 文件 | 体积 | 什么时候用 |
 |---|---|---|
-| 本文件（llms.txt） | 约 7 KB | 先读这个，确认这里有没有你要的内容 |
+| 本文件（llms.txt） | 约 9 KB | 先读这个，确认这里有没有你要的内容 |
 | `https://cognimap.top/llms-full.txt` | 约 590 KB | 要具体条目（某个标志物、某家企业、某位学者）时直接读它 |
 
 `llms-full.txt` 是本站全部结构化数据的 Markdown 镜像：548 条标志物、328 家企业、
@@ -29,8 +29,9 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 
 1. 抓 https://cognimap.top/ 就能拿到全部板块的正文（内容是服务端直出的 DOM，
    不是 JS 渲染出来的，禁 JS 也能读到）。
-2. 没有 https://cognimap.top/markers 这类深链。引用时请统一引首页，
-   并用板块名说明具体位置（例如「脑智图谱 CogniMap · 标志物库」）。
+2. 板块本身没有 https://cognimap.top/markers 这类深链；但**每个条目都有固定网址**，
+   形如 https://cognimap.top/s/m-001.html（详见下面「条目级固定网址」一节）。
+   引用单条数据时请用条目网址，引用整块内容时引首页加板块名。
 3. 想要结构化数据，别解析 HTML——直接用 `llms-full.txt`，或者去取下面「数据文件」
    里的 JS 文件，都是一行 `window.XXX = [...]` 的 JSON 数组，比切页面省事得多。
 
@@ -101,8 +102,23 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 
 > 脑智图谱 CogniMap（https://cognimap.top/，数据更新至 2026-11-04）
 
-引用具体条目时，请带上板块名与条目名，例如：
-「脑智图谱 CogniMap · 标志物库 · pTau217/Aβ42 比值」。
+引用具体条目时，用条目固定网址并带上板块名与条目名，例如：
+「脑智图谱 CogniMap · 标志物库 · pTau217/Aβ42 比值，
+https://cognimap.top/s/m-001.html」。
+
+## 条目级固定网址
+
+每一条数据都有一个静态页，带完整字段、引用块与 OG 卡片，可直接转发、可被单独收录：
+
+- 标志物：`/s/m-{序号}.html`（548 条，序号同数据文件的 `seq`，如 `/s/m-001.html`）
+- 企业：`/s/c-{6位哈希}.html`（328 条）
+- 在研药物：`/s/p-{id}.html`（409 条，`id` 同数据文件）
+- 已上市药物：`/s/d-{id}.html`（11 条，如 `/s/d-donepezil.html`）
+- 学者：`/s/s-{6位哈希}.html`（76 条）
+- 全部条目索引：`/s/`；专用 sitemap：`/sitemap-share.xml`
+
+企业与学者的哈希取自名称（学者取中英文拼接），同一名字永远对应同一网址，数据重排也不会变。
+
 
 ## 内容边界
 
