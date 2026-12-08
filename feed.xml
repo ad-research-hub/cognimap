@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>脑智图谱 CogniMap · 数据版本更新</title>
+<link>https://cognimap.top/</link>
+<atom:link href="https://cognimap.top/feed.xml" rel="self" type="application/rss+xml"/>
+<description>阿尔茨海默病结构化科研数据库的版本更新记录。每次发布一个新版本，条目摘要说明这一版改了什么。</description>
+<language>zh-CN</language>
+<lastBuildDate>Tue, 17 Nov 2026 01:00:00 GMT</lastBuildDate>
+<generator>gen_feed.cjs</generator>
+  <item>
+    <title>v373　页眉收紧：右上角四个控件从竖排四行改成一行，页眉 177px → 70px</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v373-2026-11-17</guid>
+    <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 触发：用户截图圈住右上角，指出按钮太多、竖着堆，把蓝色页眉撑得太高。   · 根因不是&quot;按钮太多&quot;，是 .nav-actions 这条规则从来就没写过——它是个没有样式的 div，     而里面的搜索按钮和主题按钮都带 display:flex（块级），块级元素各占一行；     论坛按钮是 inline-flex 才跟它们错行。四个控件于是摞成四行，一行 34px 加内边距，</description>
+  </item>
+  <item>
+    <title>v372　科学家卡片改成两层：点开原位扩展、再次点击缩回</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v372-2026-11-04</guid>
+    <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 触发：用户看完 v371 的页面提了四条——外国专家名字要本国语言或英文名在前、中文译名在后；     姓名和单位职务这些基础信息放第一层，点开才看详细介绍；用&quot;原卡片扩展&quot;而不是跳转；     扩展和缩回都得有动画，别的卡片顺着扩展方向让开，缩回时归位保持紧密排列，中外两栏都要。   · 姓名顺序按两栏分开处理，不是一刀切。外国专家 h3 是「Adesola Ogunniyi + 阿德索拉·奥贡尼伊</description>
+  </item>
+  <item>
+    <title>v371　同日补丁：把 61 条来源链接逐条点了一遍</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v371-2026-11-04</guid>
+    <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 起因：v370 写完就上线，链接只是&quot;从搜索结果里摘下来的&quot;，没人保证点得开。     这次把 30 位中国科学家的 61 条来源链接全部用 curl 逐条打了一遍（带浏览器 UA），     异常的去查原因，能换的换、能修的修。   · 改掉的 5 条：</description>
+  </item>
+  <item>
+    <title>v370　中国科学家从 8 位扩到 30 位，覆盖 18 个省市</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v370-2026-11-04</guid>
+    <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 触发：用户看过 v369 的 8 位之后说&quot;中国专家人数不够，增加高校 AD 教授、各省大三甲     神经内科认知方向的主任&quot;。这一轮照这句话补人，不再往 AAIC 那一栏加。   · 新增 22 位（括号内为其官方页上的现职）：     北京 高晶（协和神经科）、彭丹涛（中日神经科主任）、王华丽（北大六院记忆障碍诊疗</description>
+  </item>
+  <item>
+    <title>v369　AD 著名科学家模块上线</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v369-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 新页面 page-scientists，首页入口在「专家科普库」卡片之后（同一排卡片，点进去是整页）。     内容两块：AAIC 终身成就奖得主 46 位中英对照档案 + 单列的「中国科学家」8 位；     顶部另有一张 1988–2026 获奖名录（98 条记录），底色高亮的那 47 行点一下会跳到对应档案卡。   · 条目写法按用户定的体例：姓名 / 机构 / 国籍 / 获奖年份中英对照并排，</description>
+  </item>
+  <item>
+    <title>v368　论坛色块改成&quot;从卡片底下抽出来的抽屉&quot;，点卡片可来回切换</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v368-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 用户反馈：&quot;这个位置太丑了&quot;。上一版虽然做了推挤，但色块浮在卡片下方二十几像素处，     是一张独立的小卡片，和上面那张大卡片没有关系，看着像&quot;另塞了一个按钮进去&quot;。   · 改的是空间关系，不是配色：     ① page-home .hero 的下外边距归零，抽屉紧贴卡片底边；</description>
+  </item>
+  <item>
+    <title>v367　论坛色块：收回之后还能用悬停叫出来</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v367-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 用户反馈：&quot;看到了 bbs 标签但是悬停没有重新出现&quot;。v366 只做了自动露出 6 秒，     错过那一瞬就没有第二次机会——收回后色块高度为 0，页面上根本没有可悬停的目标。   · 补一条交互：鼠标在全景导航卡片范围内移动，色块重新伸出；移开约 0.26 秒后收回。   · 为什么绑 mousemove 而不是只绑 mouseenter：鼠标停在那儿不动时，色块收起之后</description>
+  </item>
+  <item>
+    <title>v366　论坛入口从导航条挪到全景导航卡片下方，改成会推挤内容的伸缩色块</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v366-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 用户反馈：提示要出现在「全景导航」卡片下面，而不是「首页」两个字下面；伸出后要把下面的     内容挤下去；打开主站自动显示、几秒后收回；色块要和全景导航同一套配色。   · 撤掉 v363 那套挂在导航上的 .nav-bbs-wrap / .nav-bbs-tip（连同它的 :hover、     :focus-visible、桥接区、bbs-peek 脉冲动画和 localStorage 门），导航恢复成普通的「首页」。</description>
+  </item>
+  <item>
+    <title>v365　悬停标签为什么&quot;看不到&quot;：一次真实的根因修复 + 首次到访自动露出</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v365-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 现象：v363 的悬停标签上线后，用户两次反馈&quot;鼠标放上去没变化&quot;。本次用 CDP 真的把鼠标     移到「首页」上实测，结论分两半——     ① 提示本身是好的：触发后 opacity 0→1、visibility hidden→visible、标签矩形 y=113 正好在        导航下沿，elementFromPoint 命中的就是标签本身，点得中、没被遮挡。</description>
+  </item>
+  <item>
+    <title>v364　右上角常驻论坛入口</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v364-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 承 v363：悬停标签是&quot;顺带发现&quot;，但它只在桌面端存在——≤768px 整条 .nav-links 是隐藏的，     手机上没有任何进论坛的路。所以在 .nav-actions 里加一个常驻按钮「💬 CogniMap学术论坛」，     新窗口打开 bbs.cognimap.top，配色用青→蓝渐变与右上角另外三个白色半透明控件区分开。   · ≤980px 收起按钮文字、只留图标（title 仍是全名）：右上角已有搜索、主题、家属版三个控件，</description>
+  </item>
+  <item>
+    <title>v363　首页论坛入口 + 页脚日期改为真抓取</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v363-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· 首页导航第一项「首页」下方加悬停标签「CogniMap学术论坛」，点击新窗口进 bbs.cognimap.top。     做法：把「首页」用一个 .nav-bbs-wrap 的 span 包起来定位，标签是同级 &lt;a，     用 :hover 出、::after 补 8px 桥接区（鼠标从「首页」往下挪的途中不能断），     200ms 渐变 + visibility 过渡，避免&quot;闪出来&quot;。键盘 Tab 到标签时同样展开（:focus-visible）。</description>
+  </item>
+  <item>
+    <title>v362　星图数据补充 + 天际线手势指引</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v362-2026-11-03</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· starmap.html 换成 11-02 夜间版：6,361,041 字节。原文件 6,359,695 字节，     1,735 行里依旧只有第 246 行（内嵌 const DATA）变化——模板和脚本这次也没动，     唯一的例外是下面第 2 条我自己加的手势指引。   · 数据实增：星 536→537、行星 1606→1620、连线 552→553，节点 2,478→2,493（+15），</description>
+  </item>
+  <item>
+    <title>v361　星图数据同步</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v361-2026-11-02</guid>
+    <pubDate>Mon, 02 Nov 2026 01:00:00 GMT</pubDate>
+    <description>· starmap.html 换成 11-02 版：6,292,765 字节，比上一版多 1,135 字节，     整个文件 1,735 行里只有第 246 行（内嵌 const DATA）发生变化，模板与脚本一字未动。   · 结构没变：2,478 个节点 / 552 条连线 / 1,604 条题录 / 22 张图 / 13 座天际线，     与上一版按 id 逐个比对完全一致，无新增、无删除；edge、refs、figs、meta 也全等。</description>
+  </item>
+  <item>
+    <title>v359–v360　统计链路修通</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v359–v360-2026-10-31</guid>
+    <pubDate>Sat, 31 Oct 2026 01:00:00 GMT</pubDate>
+    <description>· v359 引入「隐藏中转」：云服务的 CORS 预检只放行应用自己的发布域名和 localhost，     从 github.io 直连过去连 OPTIONS 都是 403（实测，无任何 Access-Control- 头），     所以让发布在云服务域名下的一个中转页代为调用，站点用隐藏 iframe 递数据。     但 v359 本身是坏的：思路是「等中转站发 ready 再发，没 ready 先排队」，</description>
+  </item>
+  <item>
+    <title>v357–v358　自建访问统计</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v357–v358-2026-10-31</guid>
+    <pubDate>Sat, 31 Oct 2026 01:00:00 GMT</pubDate>
+    <description>· 起因：用户要求「能否自己做个统计功能」。abacus 只能给一个数字，     回答不了哪天多少人、看了哪页、从哪来、停多久。   · 走过的弯路（记下来，省得以后再试一遍）     1. 先按 Cloudflare Worker + D1 做：代码跑通、D1 建好、本地三个端点实测全过</description>
+  </item>
+</channel>
+</rss>
