@@ -7227,6 +7227,14 @@ function escHtml(s){
     访客数 <span id="busuanzi_value_site_uv" style="color:#93c5fd;font-weight:600;">--</span> 人次<span id="pvBaseNote" style="color:#94a3b8;"></span>
   </div>
   <div>版本 <span id="footerVer">v376</span> · 数据更新至 <span id="footerLatestDate">2026-11-04</span></div>
+  <!-- 2026-12-09：页脚加一行站内导航。站主要的是「每个页面下面都有网站地图」，
+       所以只放三个入口，第 1 个是人看的站点地图，第 3 个是机器看的索引。
+       别再往这里加说明文字——v376 撤掉「数据开放」那段的理由同样适用。 -->
+  <div style="margin-top:9px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:12.5px;">
+    <a href="/sitemap.html" style="color:#7dd3fc;text-decoration:none;">网站地图</a>
+    <a href="https://bbs.cognimap.top/a" style="color:#7dd3fc;text-decoration:none;">文章存档</a>
+    <a href="/llms.txt" style="color:#7dd3fc;text-decoration:none;">llms.txt</a>
+  </div>
   <!-- 2026-12-08 v376：撤掉页脚「数据开放」说明块。
        原来那段把 js/*.js 的路径、llms.txt、引用格式全列在页脚，是给爬虫和外部引用者看的。
        站主反馈：普通读者读到这一大段技术说明没有任何用处，只是把页脚撑长。
