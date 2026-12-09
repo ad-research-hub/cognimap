@@ -138,6 +138,13 @@
     <div id="trend"></div>
   </section>
 
+  <section>
+    <h2>AI 智能助手 <span class="tag" id="aiTag">调用量与响应耗时</span></h2>
+    <div class="cards" id="aiCards"></div>
+    <div id="aiDays" style="margin-top:14px"></div>
+    <div id="aiRecent" style="margin-top:16px"></div>
+  </section>
+
   <div class="grid2">
     <section>
       <h2>热门页面</h2>
@@ -541,9 +548,119 @@
   }
 
   /* ------------------------------------------------------------ 启动 */
-  function open(keyStr){
+  /* ------------------------------------------------------------ AI 助手
+     数据来自论坛 Worker 的 /api/asklog（D1 里的 ask_log 表），和上面的访问统计
+     不是同一个库：访问数据在云库，AI 调用在 D1。所以这一段单独取、单独渲染，
+     它失败时上面的访问数字照常显示，不会连带空白。
+     聚合数字公开；提问原文要 key，key 存在本机，不写进页面。 */
+  var AI_EP = 'https://bbs.cognimap.top/api/asklog';
+  var AI_STORE = 'cognimap_asklog_key';
+  function aiKey(){ try { return localStorage.getItem(AI_STORE) || ''; } catch (e){ return ''; } }
+  function setAiKey(v){ try { v ? localStorage.setItem(AI_STORE, v) : localStorage.removeItem(AI_STORE); } catch (e){} }
+
+  function ago(ts){
+    if (!ts) return '—';
+    var s = Math.max(0, Math.floor(Date.now() / 1000) - ts);
+    if (s < 60) return s + ' 秒前';
+    if (s < 3600) return Math.floor(s / 60) + ' 分钟前';
+    if (s < 86400) return Math.floor(s / 3600) + ' 小时前';
+    return Math.floor(s / 86400) + ' 天前';
+  }
+
+  function renderAI(daysN){
+    var k = aiKey();
+    var url = AI_EP + '?days=' + daysN + '&detail=1' + (k ? '&key=' + encodeURIComponent(k) : '');
+    $('aiTag').textContent = '近 ' + daysN + ' 天，每 60 秒自动刷新';
+    fetch(url, {cache: 'no-store'}).then(function(r){ return r.json(); }).then(function(d){
+      if (!d || !d.ok) throw new Error((d && d.err) || '接口返回异常');
+
+      var rate = d.total ? Math.round(d.okN / d.total * 100) : 0;
+      $('aiCards').innerHTML = ''
+        + card('pv', '期间调用', fmtNum(d.total), '次')
+        + card('uv', '独立提问者', fmtNum(d.uniq), '人')
+        + card('t', '平均响应', d.avgMs ? fmtSec(Math.round(d.avgMs / 1000)) : '—', '')
+        + card('t', '成功率', d.total ? rate + '%' : '—', '')
+        + card('t', '失败', fmtNum(d.failN), '次')
+        + card('t', '最近一次', d.last ? ago(d.last) : '—', '');
+
+      /* 每日调用：只取最近 10 天，多了看不出形状 */
+      var rows = (d.byDay || []).slice(-10).reverse();
+      if (!rows.length){
+        $('aiDays').innerHTML = '<div class="empty">这段时间还没有 AI 调用</div>';
+      } else {
+        var h = '<div class="muted" style="margin:0 0 6px">每日调用</div>'
+              + '<table><thead><tr><th>日期</th><th class="num">调用</th>'
+              + '<th class="num sec">成功</th><th class="num sec">平均耗时</th></tr></thead><tbody>';
+        rows.forEach(function(r){
+          h += '<tr><td>' + esc(r.d) + '</td>'
+             + '<td class="num">' + fmtNum(r.n) + '</td>'
+             + '<td class="num sec">' + fmtNum(r.okn) + '</td>'
+             + '<td class="num sec">' + (r.ms ? fmtSec(Math.round(r.ms / 1000)) : '—') + '</td></tr>';
+        });
+        $('aiDays').innerHTML = h + '</tbody></table>';
+      }
+
+      /* 提问原文需要 key。没填就只给一个输入框，并说明为什么挡着。 */
+      if (!d.detailAllowed){
+        $('aiRecent').innerHTML = '<div class="empty" style="padding:18px 0 8px;text-align:left">'
+          + '提问原文涉及用户写的内容，需要查询密钥才能看。</div>'
+          + '<div style="display:flex;gap:8px;align-items:center">'
+          + '<input id="aiPw" type="password" placeholder="填入 AI 记录查询密钥"'
+          + ' style="flex:1;min-width:0;background:#0c1526;border:1px solid var(--line);color:var(--tx);'
+          + 'border-radius:8px;padding:7px 10px;font-size:12.5px">'
+          + '<button class="btn" id="aiGo">查看</button></div>';
+        $('aiGo').addEventListener('click', function(){
+          var v = $('aiPw').value.trim();
+          if (!v) return;
+          setAiKey(v);
+          renderAI(days);
+        });
+        return;
+      }
+
+      var rec = d.recent || [];
+      if (!rec.length){
+        $('aiRecent').innerHTML = '<div class="empty">还没有调用明细</div>';
+        return;
+      }
+      var t = '<div class="muted" style="margin:0 0 6px">最近提问</div>'
+            + '<table><thead><tr><th>时间</th><th>提问</th>'
+            + '<th class="num sec">字数</th><th class="num sec">耗时</th></tr></thead><tbody>';
+      rec.forEach(function(r){
+        var tm = new Date(r.ts * 1000);
+        var hh = ('0' + tm.getHours()).slice(-2) + ':' + ('0' + tm.getMinutes()).slice(-2);
+        t += '<tr><td style="white-space:nowrap;color:var(--dim)">' + esc(hh) + '</td>'
+           + '<td style="max-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="'
+           + esc(r.q) + '">' + (r.ok ? '' : '<span style="color:#f87171">失败 </span>') + esc(r.q) + '</td>'
+           + '<td class="num sec">' + (r.ok ? fmtNum(r.alen) : '—') + '</td>'
+           + '<td class="num sec">' + (r.ms ? (r.ms / 1000).toFixed(1) + 's' : '—') + '</td></tr>';
+      });
+      $('aiRecent').innerHTML = t + '</tbody></table>'
+        + '<div class="muted" style="margin-top:8px">显示最近 ' + rec.length + ' 条。'
+        + ' <a href="#" id="aiClr" style="color:#64748b">清除本机密钥</a></div>';
+      var clr = $('aiClr');
+      if (clr) clr.addEventListener('click', function(e){
+        e.preventDefault(); setAiKey(''); renderAI(days);
+      });
+    }).catch(function(e){
+      $('aiCards').innerHTML = '';
+      $('aiDays').innerHTML = '<div class="empty">AI 调用数据取不到：' + esc(String(e && e.message || e)) + '</div>';
+      $('aiRecent').innerHTML = '';
+    });
+  }
+
+  /* 自动刷新：只重取数据，不重新过口令门，所以失败时也不该把门弹回来 */
+  var autoT = null, busy = false;
+  function startAuto(){
+    if (autoT) return;
+    autoT = setInterval(function(){ if (key && !busy) open(key, true); }, 60000);
+  }
+
+  function open(keyStr, silent){
     key = keyStr;
-    $('gerr').textContent = '正在读取…';
+    if (busy && silent) return;
+    busy = true;
+    if (!silent) $('gerr').textContent = '正在读取…';
     load(key, days).then(function(res){
       if (res.status === 403 || (res.body && res.body.err === 'key')){
         throw new Error('口令不对');
@@ -557,15 +674,24 @@
          这时读 clientWidth 会拿到 0 或旧值，折线图的 viewBox 就会算错，
          画出来的图比容器高，直接压到下面几个表格上。 */
       requestAnimationFrame(function(){
-        requestAnimationFrame(function(){ render(res.body); });
+        requestAnimationFrame(function(){
+          /* 两段数据来自两个不同的库，必须互不牵连：
+             访问统计渲染抛错时，AI 那一段仍要照常出数，反之亦然。 */
+          try { render(res.body); } catch (e) { console.error('render_fail', e); }
+          renderAI(days);
+        });
       });
+      startAuto();
     }).catch(function(e){
+      /* 静默刷新失败不弹门：否则每分钟闪一次口令框，正常用都会被打断。
+         首次进入失败仍然要弹，否则用户看到一个空白页不知道发生了什么。 */
+      if (silent) return;
       var msg = String(e && e.message || e);
       if (msg === '口令不对'){ $('gerr').textContent = '口令不对，再试一次'; }
       else { $('gerr').textContent = '取不到数据：' + msg + '（中转站或数据库没有响应）'; }
       $('gate').hidden = false;
       $('app').hidden = true;
-    });
+    }).then(function(){ busy = false; }, function(){ busy = false; });
   }
 
   $('go').addEventListener('click', function(){ open($('pw').value.trim()); });
