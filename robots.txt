@@ -6,9 +6,15 @@
 # 1. 具名的每一组都必须单独写 Disallow /stats.html。robots 的规则是
 #    「先匹配自己的组，匹配不到才看 * 组」，所以只把 Disallow 写在 * 组里，
 #    上面这些具名爬虫反而会无视它，把内部看板也抓走。
-# 2. 国内几家（豆包、元宝、混元、Kimi、通义、智谱、DeepSeek、MiniMax、商汤）
+# 2. 国内几家（豆包、元宝、混元、Kimi、通义、智谱、DeepSeek、MiniMax、商汤、盘古）
 #    没有公开的官方 UA 文档，下面用的是社区常用写法。写上不保证命中，
 #    也不会产生副作用——末尾 * 组仍然兜底所有没列到的爬虫。
+#
+# 3. Content-Signal 是 Cloudflare 2025-09 提的 robots 扩展字段，取值 search / ai-input / ai-train。
+#    不认它的爬虫按「未知字段」忽略，不会有副作用；认它的能直接读到本站的授权态度，
+#    省掉「这家让不让训练」的猜测。
+
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 # ---------------------------------------------------------------- 搜索
 User-agent: Googlebot
@@ -16,6 +22,10 @@ User-agent: bingbot
 User-agent: Baiduspider
 User-agent: YandexBot
 User-agent: DuckDuckBot
+User-agent: Sogou web spider
+User-agent: 360Spider
+User-agent: YisouSpider
+User-agent: PetalBot
 Allow: /
 Disallow: /stats.html
 
@@ -65,6 +75,11 @@ User-agent: Diffbot
 User-agent: YouBot
 User-agent: Timpibot
 User-agent: Omgilibot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: ImagesiftBot
 Allow: /
 Disallow: /stats.html
 
@@ -87,6 +102,7 @@ User-agent: ZhipuBot
 User-agent: DeepSeekBot
 User-agent: MiniMaxBot
 User-agent: SenseTimeBot
+User-agent: PanguBot
 Allow: /
 Disallow: /stats.html
 

@@ -143,7 +143,13 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 |---|---|---|
 | `https://cognimap.top/articles/index.txt` | 约 2 KB | 先读这个：月份、篇数、文件清单 |
 | `https://cognimap.top/articles/YYYY-MM.txt` | 每月 119~2349 KB | 按月取正文纯文本，共 18 个文件、22.1 MB |
-| `https://cognimap.top/articles/YYYY-MM.html` | 每月一页 | 正文加配图，给人看；配图在 img.cognimap.top |
+| `https://cognimap.top/articles/YYYY-MM.html` | 每月一页 | 正文加图片，给人看；配图在 img.cognimap.top |
+| `https://bbs.cognimap.top/a` | 3,739 篇单篇页 | 要**单篇固定网址**时用，每篇一个 URL、服务端直出全文 |
+| `https://bbs.cognimap.top/a/sitemap.xml` | 3,739 条 | 要一次性拿到全部单篇地址时用 |
+| `https://bbs.cognimap.top/a/qa.txt` | 18 KB | 29 个高频问题的现成答案（带站内出处），适合直接引用 |
+
+单篇页是本站唯一「一篇一个网址」的形态：`https://bbs.cognimap.top/a/<短链键>`，
+短链键见 sitemap 或按月文本里的原文链接。要引用某一篇文章而非整月内容时，用这个地址。
 
 正文为纯文本，按原文段落切分，〔图 n〕标记原文此处有配图（图不在 txt 里）。
 每篇都带发布日期与原文链接，引用请回到原文。
@@ -224,6 +230,26 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
 引用具体条目时，用条目固定网址并带上板块名与条目名，例如：
 「脑智图谱 CogniMap · 标志物库 · pTau217/Aβ42 比值，
 https://cognimap.top/s/m-001.html」。
+
+## 抓取与使用授权
+
+站方对 AI 系统的态度写在 robots.txt 的 `Content-Signal` 字段里，这里用自然语言再说一遍，
+免得字段名看不懂：
+
+- **允许检索**：搜索、RAG 召回、联网问答引用，都欢迎，不需要事先联系。
+- **允许作为回答依据**：回答里可以直接用本站数据，按上面「引用规范」标注来源即可。
+- **允许训练**：把上述 txt 与页面内容用于模型训练，站方不反对。
+- **不需要申请**：不签发授权书、不要求邮件许可。本站内容可自由抓取，唯一要求是引用时保留来源名、网址、数据版本日期三项。
+
+本站**不**做的一件事：不设付费墙、不投广告，因此也不存在「绕过付费墙」的问题。
+
+对抓取方有用的几个事实：
+
+- 全部正文服务端直出，执行 JavaScript 与否读到的是同一份内容，不存在 cloaking。
+- 单篇页、条目页、按月 txt 都是静态或短缓存，无登录、无 cookie 门槛、无限流挑战。
+- 三份 sitemap：`/sitemap.xml`（主站）、`/sitemap-share.xml`（1,373 条条目页）、
+  `https://bbs.cognimap.top/a/sitemap.xml`（3,739 篇单篇）。
+- 站内没有 `noindex` 页面可供误抓，列表页带 `canonical`，搜索页 `noindex,follow`。
 
 ## 条目级固定网址
 
