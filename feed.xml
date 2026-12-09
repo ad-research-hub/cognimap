@@ -9,6 +9,13 @@
 <lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
 <generator>gen_feed.cjs</generator>
   <item>
+    <title>v381　文章存档进论坛、AI 调用可查：存档共 3,737 篇</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v381-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+    <description>三件事一起做：AI 调用留痕、文章搬上 Cloudflare、存档在论坛可读并可被 AI 抓。 一、AI 调用留痕。此前 ask 只在 iphit 表里做限流计数（k/n/exp 三列）， 回答得了「今天用了几次」，回答不了「谁问了什么、慢在哪、失败多少」，所以站长在 任何面板都查不到调用记录——不是记录丢了，是根本没有这张表。</description>
+  </item>
+  <item>
     <title>v380　文章存档复核：正文判重去掉 114 条重复，修 1 处残留标签</title>
     <link>https://cognimap.top/</link>
     <guid isPermaLink="false">cognimap-v380-2026-12-09</guid>
@@ -105,13 +112,6 @@
     <guid isPermaLink="false">cognimap-v367-2026-11-03</guid>
     <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
     <description>· 用户反馈：&quot;看到了 bbs 标签但是悬停没有重新出现&quot;。v366 只做了自动露出 6 秒，     错过那一瞬就没有第二次机会——收回后色块高度为 0，页面上根本没有可悬停的目标。   · 补一条交互：鼠标在全景导航卡片范围内移动，色块重新伸出；移开约 0.26 秒后收回。   · 为什么绑 mousemove 而不是只绑 mouseenter：鼠标停在那儿不动时，色块收起之后</description>
-  </item>
-  <item>
-    <title>v366　论坛入口从导航条挪到全景导航卡片下方，改成会推挤内容的伸缩色块</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v366-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 用户反馈：提示要出现在「全景导航」卡片下面，而不是「首页」两个字下面；伸出后下方的     内容挤下去；打开主站自动显示、几秒后收回；色块要和全景导航同一套配色。   · 撤掉 v363 那套挂在导航上的 .nav-bbs-wrap / .nav-bbs-tip（连同它的 :hover、     :focus-visible、桥接区、bbs-peek 脉冲动画和 localStorage 门），导航恢复成普通的「首页」。</description>
   </item>
 </channel>
 </rss>
