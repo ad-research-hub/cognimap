@@ -8,11 +8,41 @@
 <!-- 2026-12-08 补：此前 head 里没有 description，也没有 robots。
      摘要长度限制放宽（max-snippet:-1），否则搜索引擎只给一句截断摘要，
      长表格类页面的可引用段落会被砍掉。 -->
-<meta name="description" content="阿尔茨海默病结构化科研数据库：458 条生物标志物、328 家企业、409 个在研药物与 725 项临床试验、135 张 NMPA 注册证、76 位中外学者档案、医保支付政策与 p-tau217 厂商横评，中英对照并标注文献出处。">
+<meta name="description" content="阿尔茨海默病结构化科研数据库：548 条生物标志物、328 家企业、409 个在研药物与 725 项临床试验、143 张 NMPA 注册证、76 位中外学者档案、医保支付政策与 p-tau217 厂商横评，中英对照并标注文献出处。">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <meta name="author" content="阿尔茨海默病研究（公众号）">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="本站的 AI 可读索引">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="脑智图谱 CogniMap 更新">
+<!-- 2026-12-09：实体标注。AI 检索在做交叉验证时要先认出「这是谁」，
+     缺了这三个对象，同一批内容在不同平台会被当成三个不相关的站点。
+     只写能核对的事实（名称、站点、作者、语种），不写自评式描述——
+     对不上的结构化数据比没有更糟。 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cognimap.top/#website",
+      "url": "https://cognimap.top/",
+      "name": "脑智图谱 CogniMap",
+      "alternateName": ["CogniMap", "脑智图谱"],
+      "inLanguage": "zh-CN",
+      "description": "阿尔茨海默病结构化科研数据库：生物标志物、企业、在研药物、临床试验、监管批件、学者档案与医保支付政策。",
+      "publisher": { "@id": "https://cognimap.top/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cognimap.top/#org",
+      "name": "阿尔茨海默病研究",
+      "alternateName": "Archie_AD",
+      "url": "https://cognimap.top/",
+      "description": "微信公众号「阿尔茨海默病研究」的运营方，持续做 AD 领域文献解读与行业数据整理。",
+      "knowsAbout": ["阿尔茨海默病", "生物标志物", "p-tau217", "体外诊断", "认知障碍"]
+    }
+  ]
+}
+</script>
 
 
 <style>
