@@ -788,7 +788,24 @@ v382（2026-12-17 药物临床信息逐条对齐 ClinicalTrials.gov）
   说明文字里「时间轴2009-2026」「示例版本（6个抗Aβ单抗）」「后续将扩充至全部在研药物」
   三处过期文案一并改掉；详情页页脚「后续将扩充至全部158种在研药物」改成按数据实时计数。
 
-四、新增脚本（_work/）
+四、复查后补的修正（同日）
+- 状态中文标签原先新旧不一致：老数据写「邀请入组」「尚未招募」「未知」，新写入的写
+  「仅限受邀入组」「尚未开始招募」「状态未知」，同一含义两套写法。统一为后者，改 88 条。
+- 试验表补 CT.gov 简题（title，751 个 NCT 全取到）——原先 16 行都只显示「Lecanemab（III期）」，
+  分不清哪行是哪项；详情页与 /s/ 条目页都改成显示简题。
+- 终止原因标注为「CT.gov 原文」（111 条全是英文，原先直接接在中文标签后面）。
+- /s/ 的 409 个管线页是 15:53 生成的，比数据刷新早，内容已过期 → 用 gen_share_pages.cjs 重建；
+  表格加「入组」「更新」两列、去掉「前 12 项」截断（最多 16 项）、页脚日期按分组走（管线页 2026-12-17），
+  sitemap-share.xml 的 lastmod 也按分组区分。
+
+五、SEO：把 /s/ 这棵孤立子树接回主站
+- 首页页脚加第 2 个入口「条目索引」→ /s/index.html；sitemap.html 加条目索引与 sitemap-share.xml 两条。
+  原先 1,372 个条目页只有 sitemap 能发现、站内零内链，Google 14 天只抓到 2 个。
+- Cloudflare 动态重定向加 1 条：旧版 robots.txt 粘连出来的 404 地址
+  /sitemap-share.xml%20https://bbs.cognimap.top/a/sitemap.xml → 301 到 /sitemap-share.xml（实测 301）。
+
+六、新增脚本（_work/）
 - ct_refresh.cjs：按 NCT 批量拉 CT.gov → 比对 → --write 写回（只改试验字段，不碰药名机制）。
 - ct_discover.cjs：逐个药物检索候选新试验 → _work/ct_discover.json（只读，不写库）。
 - ct_merge_new.cjs：人工否决表 EXCLUDE 在脚本里，--write 才并入。
+- ct_add_titles.cjs：补试验简题。push_list.cjs：按清单文件单次提交推送（412 文件一个 commit）。
