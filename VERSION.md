@@ -809,3 +809,10 @@ v382（2026-12-17 药物临床信息逐条对齐 ClinicalTrials.gov）
 - ct_discover.cjs：逐个药物检索候选新试验 → _work/ct_discover.json（只读，不写库）。
 - ct_merge_new.cjs：人工否决表 EXCLUDE 在脚本里，--write 才并入。
 - ct_add_titles.cjs：补试验简题。push_list.cjs：按清单文件单次提交推送（412 文件一个 commit）。
+
+七、清理被污染的字段（历史遗留）
+- 复查时发现 46 个药物的「作用机制」字段写的是试验标题/摘要原文（如 donanemab 的 mechanism 是
+  "A Study of Donanemab (LY3002813) Compared With Aducanumab..."），不是机制描述。这些文字在
+  详情页挂在「🔬 作用机制」下面，属于错误信息。已清空这 46 条；试验标题本来就在「临床试验」列表里，
+  信息没丢。另 26 条 mechanism、25 条 target 本来就是空的，界面改为空字段不渲染（原先会显示空白卡片）。
+- /s/ 管线页的 description 拼串在 mechanism/target 为空时会出现空逗号，一并修掉；80 个页面重建。
