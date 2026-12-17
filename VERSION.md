@@ -1,12 +1,12 @@
 脑智图谱 CogniMap 部署记录
 ===========================
 
-- 当前版本: v381（2026-12-09 文章存档进论坛共 3,737 篇、AI 调用可查）
-- 数据更新至: 2026-11-04
+- 当前版本: v382（2026-12-17 药物临床信息逐条对齐 ClinicalTrials.gov）
+- 数据更新至: 2026-12-17
 - 企业数: 328
 - 标志物: 548
 - 管线: 409
-- 临床试验: 725
+- 临床试验: 766
 - 部署方式: GitHub Pages (ad-research-hub/cognimap)
 - 线上地址: https://ad-research-hub.github.io/cognimap/
 
@@ -17,7 +17,7 @@
 | 标志物库 | js/markers_data.js | MARKERS_DATA | 548 条 |
 | 标志物详情 | js/details_data.js | DETAILS_DATA | 411 个标志物 / 11,508 条参数 |
 | 企业库 | js/companies_data.js | COMPANIES_DATA | 328 家（名称唯一，无重复） |
-| 研发管线 | js/pipeline_data.js | PIPELINE_DATA | 409 药物 / 725 试验 / 714 唯一 NCT |
+| 研发管线 | js/pipeline_data.js | PIPELINE_DATA | 409 药物 / 766 试验 / 751 唯一 NCT |
 | 已上市药物 | js/drugs_data.js | APPROVED_DRUGS_DATA | 11 条 |
 | NMPA 获批 | js/nmpa_data.js | NMPA_DATA | 18 个标志物 / 143 张注册证 |
 | 文献库 | js/literature_data.js | LITERATURE_DATA | Top1000（OpenAlex 全库 148,537 篇，抓取 2026-10-02） |
@@ -752,3 +752,43 @@ IP 不存明文，存加盐哈希前 16 位：数得出独立提问者，看不�
 3. 文献板块支持 OpenAlex / Europe PMC / Semantic Scholar 三源切换与实时抓取。
    星图为独立页面，与本站主体是两套内容体系（源自「AD探索」项目），通过浮层 iframe 隔离加载。
 4. 数据来源：OpenAlex、Europe PMC、Semantic Scholar、KEGG、CST、NIA-AA、GBD、FDA、NMPA 等公开权威来源。
+
+
+v382（2026-12-17 药物临床信息逐条对齐 ClinicalTrials.gov）
+--------------------------------------------------------
+一、数据层：714 个 NCT 全量重拉，不是抽查
+- 用 ClinicalTrials.gov API v2 按 NCT 批量取回，逐条比对后写回 js/pipeline_data.js：
+  官方状态变了 17 条、起止时间变了 36 条、最后更新日期变了 115 条、
+  725 条全部补上入组人数（原来 n 字段是空的，详情页那段「入组X人」从来没显示过）。
+- 另有 2 条（NCT03036280、NCT02513706）批量接口漏返，已逐条补取；它们原来连
+  status_official / last_update 都没有，页面显示为「undefined」。
+- 状态字段顺带统一：原来有 1 条写「招募中」、1 条写 not_yet_recruiting（小写），
+  现在一律由官方 overallStatus 映射出 status_cn 与粗粒度 status。
+
+二、新增试验：41 条（试验总数 725 → 766，唯一 NCT 714 → 751）
+- 做法：对 409 个在研药物逐个用「干预措施 + 条件=Alzheimer」检索，只收本地没有的 NCT。
+- 纳入线：开始时间 ≥ 2024-01（更早的老试验属于当年没收录，不算「新实验」）；
+  药名必须是研究主体，不是背景用药/对照药。多奈哌齐、美金刚常被写成别的干预研究的
+  背景治疗（针灸、星状神经节阻滞、颈淋巴静脉吻合术、E2511 等），逐条看标题后剔掉 7 条。
+- 5 个药名带方括号的显影剂（[18F]-FEOBV 等）直接进 query.intr 会 400，加双引号后可查，
+  查完确认没有新试验。
+
+三、展示层：把「有数据但不显示」的字段接出来
+- 管线详情每项试验：状态改用官方中文（招募中 / 进行中（停止招募）/ 仅限受邀入组 /
+  尚未开始招募 / 已完成 / 已终止 / 已撤回 / 已暂停 / 状态未知），并补「更新于 YYYY-MM」
+  「申办方」「终止原因」。这些字段数据里一直有，界面原来只显示粗粒度的进行中/已完成。
+- 已上市药物详情：新增「在研 / 上市后临床试验」一节，把管线库里同名药物的试验挂过来
+  （多奈哌齐、美金刚、仑卡奈单抗、多奈单抗、阿杜卡奴单抗），按开始时间倒序，带 NCT 链接。
+  已上市药物也有新剂型、新适应症、上市后研究，原先这块完全看不到。
+- 修一个渲染 bug：drugs_data.js 的 references 混着两种写法——对象 {source,url} 和
+  「标题。https://…」整串字符串，代码一律按 ref.source 取，6 个药的参考文献渲染成
+  「1. undefined」。现在两种都能拆出文字和链接。
+- 甘特图时间轴 2006–2026 → 2006–2030。原来 725 条试验里 192 条结束时间在 2026 年之后
+  （最晚 2037-03），monthToPercent 被 clamp 到 100%，这些条全部挤在右边缘，长度是错的。
+  说明文字里「时间轴2009-2026」「示例版本（6个抗Aβ单抗）」「后续将扩充至全部在研药物」
+  三处过期文案一并改掉；详情页页脚「后续将扩充至全部158种在研药物」改成按数据实时计数。
+
+四、新增脚本（_work/）
+- ct_refresh.cjs：按 NCT 批量拉 CT.gov → 比对 → --write 写回（只改试验字段，不碰药名机制）。
+- ct_discover.cjs：逐个药物检索候选新试验 → _work/ct_discover.json（只读，不写库）。
+- ct_merge_new.cjs：人工否决表 EXCLUDE 在脚本里，--write 才并入。
