@@ -56,7 +56,7 @@ https://cognimap.top/ 这一份 HTML 里**，靠 JavaScript 切换显示，没�
   其中 340 条的「数值」列记的是证据出处（期刊 + PMID），其余是 AUC、灵敏度、切点等数值。
 - **企业库**：328 家企业与机构，按业务类型分 43 个分组（源文件编号不连续，已重排），
   含产品线、管线、总部地区、发展沿革。
-- **研发管线**：409 个在研药物，关联 725 项临床试验（714 个唯一 NCT 号），
+- **研发管线**：409 个在研药物，关联 766 项临床试验（751 个唯一 NCT 号），
   含靶点、机制、阶段、获批日期。
 - **已上市药物**：11 个 AD 治疗药物的适应症、剂量、获批地区与关键试验。
 - **NMPA 获批**：18 个标志物的 143 张境内注册证，含注册证号、注册人、方法学。
@@ -247,7 +247,7 @@ https://cognimap.top/s/m-001.html」。
 
 - 全部正文服务端直出，执行 JavaScript 与否读到的是同一份内容，不存在 cloaking。
 - 单篇页、条目页、按月 txt 都是静态或短缓存，无登录、无 cookie 门槛、无限流挑战。
-- 三份 sitemap：`/sitemap.xml`（主站）、`/sitemap-share.xml`（1,373 条条目页）、
+- 三份 sitemap：`/sitemap.xml`（主站）、`/sitemap-share.xml`（1,372 条条目页）、
   `https://bbs.cognimap.top/a/sitemap.xml`（3,739 篇单篇）。
 - 站内没有 `noindex` 页面可供误抓，列表页带 `canonical`，搜索页 `noindex,follow`。
 
