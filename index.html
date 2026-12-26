@@ -1650,9 +1650,9 @@ window.addEventListener('unhandledrejection', function(e) {
       <div class="subtitle">整合标志物、企业、指南、药物、量表、医疗资源的一站式AD研究平台</div>
       <div class="hero-fresh">
         <span class="dot"></span>
-        <span>数据版本 <b id="heroFreshVer">v376</b></span>
+        <span>数据版本 <b id="heroFreshVer">v384</b></span>
         <span class="sep">·</span>
-        <span>数据更新至 <b id="heroFreshDate">2026-11-04</b></span>
+        <span>数据更新至 <b id="heroFreshDate">2026-12-26</b></span>
         <span class="sep">·</span>
         <a href="VERSION.md" target="_blank" rel="noopener">逐次变更记录</a>
         <a href="llms-full.txt" target="_blank" rel="noopener">全量数据文本版</a>
@@ -1802,7 +1802,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <h3>AD领域重要文献</h3>
       <p>AD领域被引用最多的文献排行榜，多源数据切换，支持关键词/时间/作者/单位/期刊检索排序</p>
       <div class="mod-ask">能回答：这个领域被引最多的是哪几篇、哪一年开始起量、发在哪些刊</div>
-      <div class="mod-count" id="modCountLiterature">Top200 文献 · 多源数据</div>
+      <div class="mod-count" id="modCountLiterature">Top1000 文献 · 多源数据</div>
     </div>
     <div class="module-card" onclick="navigate('scales')">
       <div class="mod-status status-done">已上线</div><span class="mod-date" data-mod="scales" style="font-size:11px;color:#94a3b8;margin-left:6px;">更新 —</span>
@@ -1843,7 +1843,7 @@ window.addEventListener('unhandledrejection', function(e) {
       <h3>常用网站地图</h3>
       <p>学术数据库、监管机构、临床试验、患者组织、专利检索、AD专门数据库、影像数据库、照护者资源、药物数据库等精选导航</p>
       <div class="mod-ask">按主题列出全站入口，不知道东西在哪个栏目时从这里找</div>
-      <div class="mod-count">10大类 · 60个网站</div>
+      <div class="mod-count">18 类 · 60 个网站</div>
     </div>
     <div class="module-card" onclick="navigate('epidemiology')">
       <div class="mod-status status-done">已上线</div><span class="mod-date" data-mod="epidemiology" style="font-size:11px;color:#94a3b8;margin-left:6px;">更新 —</span>
@@ -1946,10 +1946,10 @@ window.addEventListener('unhandledrejection', function(e) {
     <div class="page-content">
       <div style="display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap;align-items:center;">
         <span style="font-weight:600;color:#374151;">年份：</span>
-        <button class="year-btn active" onclick="filterConfYear(2025,this)" style="padding:6px 16px;border-radius:20px;border:1px solid #d1d5db;background:white;cursor:pointer;font-size:13px;">2025</button>
+        <button class="year-btn" onclick="filterConfYear(2025,this)" style="padding:6px 16px;border-radius:20px;border:1px solid #d1d5db;background:white;cursor:pointer;font-size:13px;">2025</button>
         <button class="year-btn" onclick="filterConfYear(2026,this)" style="padding:6px 16px;border-radius:20px;border:1px solid #d1d5db;background:white;cursor:pointer;font-size:13px;">2026</button>
         <button class="year-btn" onclick="filterConfYear(2027,this)" style="padding:6px 16px;border-radius:20px;border:1px solid #d1d5db;background:white;cursor:pointer;font-size:13px;">2027</button>
-        <button class="year-btn" onclick="filterConfYear('all',this)" style="padding:6px 16px;border-radius:20px;border:1px solid #d1d5db;background:white;cursor:pointer;font-size:13px;">全部</button>
+        <button class="year-btn active" onclick="filterConfYear('all',this)" style="padding:6px 16px;border-radius:20px;border:1px solid #059669;background:#059669;color:white;cursor:pointer;font-size:13px;">全部</button>
         <div style="flex:1;"></div>
         <span style="font-size:12px;color:#6b7280;">数据来源：各会议官网公开信息</span>
       </div>
@@ -4849,13 +4849,15 @@ const CONFERENCE_DATA = [
   {name:"ADI 2026",nameCn:"国际阿尔茨海默病协会全球会议",date:"2026-04-14 ~ 16",location:"里昂, 法国",year:2026,status:"已结束",url:"https://www.alzint.org/",desc:"第37届ADI全球会议，来自90多个国家1500余名代表，聚焦痴呆照护与政策"},
   {name:"全国AD学术大会 2026",nameCn:"第十二届全国阿尔茨海默病及相关病学术大会",date:"2026-07-03 ~ 05",location:"海口, 中国",year:2026,status:"已结束",url:"http://www.caad.org.cn/",desc:"由阿尔茨海默病防治协会主办，汇聚中美英意澳等多国专家，聚焦基础突破与临床诊疗"},
   {name:"AAIC 2026",nameCn:"阿尔茨海默病协会国际会议",date:"2026-07-12 ~ 15",location:"伦敦, 英国",year:2026,status:"已结束",url:"https://aaic.alz.org/",desc:"在伦敦举行，WHO发布更新版痴呆风险降低指南，多项重要研究结果公布"},
-  {name:"老年痴呆学术大会 2026",nameCn:"第二十届老年痴呆与认知障碍相关疾病学术大会",date:"2026-10-16 ~ 19",location:"武汉, 中国",year:2026,status:"即将开始",url:"http://www.bjphars.org.cn/",desc:"中国药理学会抗衰老与老年痴呆专业委员会主办，主题：衰老与痴呆基础研究、临床转化与AI协同创新"},
-  {name:"WDC China Summit 2026",nameCn:"世界痴呆理事会中国峰会",date:"2026-11-14 ~ 15",location:"广州, 中国",year:2026,status:"即将开始",url:"https://www.worlddementiacouncil.org/china2026",desc:"世界痴呆理事会主办，聚焦科学研究向临床实践转化，汇聚中外临床与政策决策者"},
-  {name:"CTAD 2026",nameCn:"阿尔茨海默病临床试验会议",date:"2026-11-16 ~ 19",location:"波士顿, 美国",year:2026,status:"即将开始",url:"https://www.ctad-alzheimer.org/",desc:"第19届CTAD，在美国波士顿举行，摘要提交截止2026年4月11日"},
+  {name:"老年痴呆学术大会 2026",nameCn:"第二十届老年痴呆与认知障碍相关疾病学术大会",date:"2026-10-16 ~ 19",location:"武汉, 中国",year:2026,status:"已结束",url:"http://www.bjphars.org.cn/",desc:"中国药理学会抗衰老与老年痴呆专业委员会主办，主题：衰老与痴呆基础研究、临床转化与AI协同创新"},
+  {name:"WDC China Summit 2026",nameCn:"世界痴呆理事会中国峰会",date:"2026-11-14 ~ 15",location:"广州, 中国",year:2026,status:"已结束",url:"https://www.worlddementiacouncil.org/china2026",desc:"世界痴呆理事会主办，聚焦科学研究向临床实践转化，汇聚中外临床与政策决策者"},
+  {name:"CTAD 2026",nameCn:"阿尔茨海默病临床试验会议",date:"2026-11-16 ~ 19",location:"波士顿, 美国",year:2026,status:"已结束",url:"https://www.ctad-alzheimer.org/",desc:"第19届CTAD，在美国波士顿举行，摘要提交截止2026年4月11日"},
   // 2027
-  {name:"AAIC Neuroscience Next 2027",nameCn:"AAIC下一代神经科学会议",date:"2027-02-15 ~ 19",location:"线上混合",year:2027,status:"即将开始",url:"https://www.alz.org/neurosciencenext",desc:"免费混合会议，支持和展示下一代AD与痴呆研究者，以中心形式呈现"},
+  {name:"AAIC Neuroscience Next 2027",nameCn:"AAIC下一代神经科学会议",date:"2027-02-15 ~ 18",location:"线上 + 4 个中心（尼科西亚 / 开罗 / 卢布尔雅那 / 曼谷）",year:2027,status:"即将开始",url:"https://www.alz.org/neurosciencenext",desc:"免费混合会议，支持和展示下一代AD与痴呆研究者，本届为期 4 天（2 月 15–18 日）在四个 Hub 同步举行"},
   {name:"AD/PD 2027",nameCn:"国际阿尔茨海默病与帕金森病会议",date:"2027-03-16 ~ 20",location:"巴塞罗那, 西班牙",year:2027,status:"即将开始",url:"https://adpd.com/",desc:"第21届AD/PD，在西班牙巴塞罗那举行，神经退行性疾病领域年度盛会"},
-  {name:"AAIC 2027",nameCn:"阿尔茨海默病协会国际会议",date:"2027-07-18 ~ 21",location:"芝加哥, 美国",year:2027,status:"即将开始",url:"https://aaic.alz.org/",desc:"在芝加哥McCormick Place举行，教育研讨会7月10-11日，摘要提交2026年秋季开放"},
+  {name:"CAAD 2027",nameCn:"第十三届全国阿尔茨海默病及相关病学术大会",date:"2027-07-09 ~ 12",location:"沈阳, 中国",year:2027,status:"即将开始",url:"http://www.caad.org.cn/",desc:"阿尔茨海默病防治协会主办，第 13 届，会期 7 月 9–12 日"},
+  {name:"AAIC 2027",nameCn:"阿尔茨海默病协会国际会议",date:"2027-07-18 ~ 21",location:"芝加哥, 美国",year:2027,status:"即将开始",url:"https://aaic.alz.org/",desc:"在芝加哥McCormick Place举行，教育研讨会7月16-17日，AAIC For All 7月22日，摘要提交2026年秋季开放"},
+  {name:"CTAD 2027",nameCn:"阿尔茨海默病临床试验会议",date:"2027-12-07 ~ 10",location:"巴塞罗那, 西班牙",year:2027,status:"即将开始",url:"https://www.ctad-alzheimer.org/",desc:"第20届CTAD，在西班牙巴塞罗那举行，聚焦AD临床试验设计与最新结果发布"},
 ];
 
 // 会议日历渲染
@@ -7289,7 +7291,7 @@ function escHtml(s){
     本站总访问量 <span id="busuanzi_value_site_pv" style="color:#93c5fd;font-weight:600;">--</span> 次 · 
     访客数 <span id="busuanzi_value_site_uv" style="color:#93c5fd;font-weight:600;">--</span> 人次<span id="pvBaseNote" style="color:#94a3b8;"></span>
   </div>
-  <div>版本 <span id="footerVer">v376</span> · 数据更新至 <span id="footerLatestDate">2026-11-04</span></div>
+  <div>版本 <span id="footerVer">v384</span> · 数据更新至 <span id="footerLatestDate">2026-12-26</span></div>
   <!-- 2026-12-09：页脚加一行站内导航。站主要的是「每个页面下面都有网站地图」，
        所以只放入口链接，第 1 个是人看的站点地图，第 4 个是机器看的索引。
        2026-12-17：加了第 2 个「条目索引」(/s/index.html)——那 1372 个条目页原先只有
@@ -10545,12 +10547,12 @@ window.MODULE_META = {
   drugs:        {date:'2026-12-17', src:'2026 版国家医保目录 + NMPA'},
   scales:       {date:'2026-08-28', src:'人工登记'},
   science:      {date:'2026-10-14', src:'人工登记'},
-  sitemap:      {date:'2026-09-08', src:'人工登记'},
+  sitemap:      {date:'2026-12-26', src:'常用网站地图复核'},
   epidemiology: {date:'2026-09-06', src:'人工登记'},
   pathway:      {date:'2026-09-06', src:'人工登记'},
   brain3d:      {date:'2026-09-08', src:'人工登记'},
   differential: {date:'2026-09-10', src:'人工登记'},
-  conference:   {date:'2026-09-08', src:'人工登记'},
+  conference:   {date:'2026-12-26', src:'官网会期核对'},
   researchmap:  {date:'2026-09-08', src:'人工登记'},
   genes:        {date:'2026-09-08', src:'人工登记'},
   pet:          {date:'2026-09-08', src:'人工登记'},

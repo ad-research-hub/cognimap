@@ -6,8 +6,29 @@
 <atom:link href="https://cognimap.top/feed.xml" rel="self" type="application/rss+xml"/>
 <description>阿尔茨海默病结构化科研数据库的版本更新记录。每次发布一个新版本，条目摘要说明这一版改了什么。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 09 Dec 2026 01:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
 <generator>gen_feed.cjs</generator>
+  <item>
+    <title>v384　会议日历与全站元信息校准：会期 / 状态 / 口径 / 版本落款</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v384-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+    <description>这轮扫的是首页、模块、药物、医保之外的部分：会议日历、模块卡片日期、首屏落款、口径文案、 llms 与 feed。数据文件本身（548 标志物 / 328 企业 / 409 管线 / 143 NMPA / 1000 文献）逐项复核无过期，未动。 一、会议日历（index.html · CONFERENCEDATA） - 3 条已开完的 2026 年会议状态「即将开始」→「已结束」：老年痴呆学术大会 2026（2026-10-16~19 武汉）、</description>
+  </item>
+  <item>
+    <title>v383　首页 / 模块 / 药物页与医保模块按 2026 版医保目录同步</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v383-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+    <description>上一轮只改了管线与试验数据，没回头查首页、模块卡片与已上市药物页，结果这些位置还挂着旧数字与旧医保结论。逐项过了一遍： 一、首页与模块卡片 - meta description / og:description 两处「725 项临床试验」→ 766；首屏数字 stat-trials 725 → 766；   模块卡片 modCountPipeline「409 药物 · 725 试验」→ 766 试验。</description>
+  </item>
+  <item>
+    <title>v382　药物临床信息逐条对齐 ClinicalTrials.gov</title>
+    <link>https://cognimap.top/</link>
+    <guid isPermaLink="false">cognimap-v382-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+    <description>一、数据层：714 个 NCT 全量重拉，不是抽查 - 用 ClinicalTrials.gov API v2 按 NCT 批量取回，逐条比对后写回 js/pipelinedata.js：   官方状态变了 17 条、起止时间变了 36 条、最后更新日期变了 115 条、   725 条全部补上入组人数（原来 n 字段是空的，详情页那段「入组X人」从来没显示过）。</description>
+  </item>
   <item>
     <title>v381　文章存档进论坛、AI 调用可查：存档共 3,737 篇</title>
     <link>https://cognimap.top/</link>
@@ -91,27 +112,6 @@
     <guid isPermaLink="false">cognimap-v370-2026-11-04</guid>
     <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
     <description>· 触发：用户看过 v369 的 8 位之后说&quot;中国专家人数不够，增加高校 AD 教授、各省大三甲     神经内科认知方向的主任&quot;。这一轮照这句话补人，不再往 AAIC 那一栏加。   · 新增 22 位（括号内为其官方页上的现职）：     北京 高晶（协和神经科）、彭丹涛（中日神经科主任）、王华丽（北大六院记忆障碍诊疗</description>
-  </item>
-  <item>
-    <title>v369　AD 著名科学家模块上线</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v369-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 新页面 page-scientists，首页入口在「专家科普库」卡片之后（同一排卡片，点进去是整页）。     内容两块：AAIC 终身成就奖得主 46 位中英对照档案 + 单列的「中国科学家」8 位；     顶部另有一张 1988–2026 获奖名录（98 条记录），底色高亮的那 47 行点一下会跳到对应档案卡。   · 条目写法按用户定的体例：姓名 / 机构 / 国籍 / 获奖年份中英对照并排，</description>
-  </item>
-  <item>
-    <title>v368　论坛色块改成&quot;从卡片底下抽出来的抽屉&quot;，点卡片可来回切换</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v368-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 用户反馈：&quot;这个位置太丑了&quot;。上一版虽然做了推挤，但色块浮在卡片下方二十几像素处，     是一张独立的小卡片，和上面那张大卡片没有关系，看着像&quot;另塞了一个按钮进去&quot;。   · 改的是空间关系，不是配色：     ① page-home .hero 的下外边距归零，抽屉紧贴卡片底边；</description>
-  </item>
-  <item>
-    <title>v367　论坛色块：收回之后还能用悬停叫出来</title>
-    <link>https://cognimap.top/</link>
-    <guid isPermaLink="false">cognimap-v367-2026-11-03</guid>
-    <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-    <description>· 用户反馈：&quot;看到了 bbs 标签但是悬停没有重新出现&quot;。v366 只做了自动露出 6 秒，     错过那一瞬就没有第二次机会——收回后色块高度为 0，页面上根本没有可悬停的目标。   · 补一条交互：鼠标在全景导航卡片范围内移动，色块重新伸出；移开约 0.26 秒后收回。   · 为什么绑 mousemove 而不是只绑 mouseenter：鼠标停在那儿不动时，色块收起之后</description>
   </item>
 </channel>
 </rss>
