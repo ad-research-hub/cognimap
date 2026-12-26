@@ -3,6 +3,7 @@
 
 - 当前版本: v384（2026-12-26 会议日历与全站元信息校准：会期 / 状态 / 口径 / 版本落款）
 - 数据更新至: 2026-12-26
+- 版本号/日期同步: node _work/sync_version.cjs（单一来源为本文件最后一条版本记录）
 - 企业数: 328
 - 标志物: 548
 - 管线: 409
@@ -898,3 +899,20 @@ llms 与 feed。数据文件本身（548 标志物 / 328 企业 / 409 管线 / 1
 - 外链体检：常用网站地图 60 条链接并发探测，40 条直连 200，20 条为 403 / 412 / DNS 超时
   （多为反爬拦截：curealz、alzheimers.org.uk、omim、drugbank、espacenet、nhc.gov.cn 等），
   判定为反爬而非死链，未删除，留待人工抽检。
+
+四、版本号与日期改为单一来源自动同步（维护方式变更）
+- 单一来源 = VERSION.md 最后一条 `vNNN（YYYY-MM-DD …）` 记录。发版只写这一处，然后跑
+  `node _work/sync_version.cjs`，它会把以下位置全部对齐：
+  · VERSION.md 头部两行（当前版本 / 数据更新至）
+  · index.html 首屏与页脚落款的静态兜底值、MODULE_META 各模块日期、
+    `<script src="js/*.js?v=…">` 缓存串（改为文件内容 md5 前 8 位，内容未变就不换 URL，无需再手工升 353/383）
+  · llms.txt 版本行与引用日期、医保基准日与来源条数（取自 insurance_data.js）
+  · llms-full.txt、feed.xml（由生成脚本重出，脚本已改为读 VERSION.md 而非写死常量）
+  · sitemap.xml 的 / 与 /sitemap.html lastmod、sitemap-share.xml 全部 lastmod、sitemap.html 生成日期
+  · s/ 下 1373 个条目页的「数据更新至 …，站点版本 …」、meta dateUpdate、JSON-LD dateModified
+- 模块卡片日期自动跟进：有独立数据文件的模块（标志物 / 企业 / 管线 / 药物 / 科普 / 科学家）
+  按文件内容 hash 是否变化判断，变了才把日期记为本次 DATA_DATE；医保 / p-tau217 / 文献直接读数据文件内置日期；
+  其余无独立文件的模块（量表、星图、会议日历等）固定在 `_work/module_dates.json` 一处维护。
+  状态存 `_work/module_state.json`，重复运行结果不变（幂等）。
+- 顺带修掉的历史不一致：953 个条目页（标志物/企业/科学家）页脚停在 v374 / 2026-11-04，
+  409 个管线页与 11 个药物页版本号停在 v374，本次统一为 v384 / 2026-12-26。
